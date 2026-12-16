@@ -70,7 +70,7 @@ def evaluate(candidate_code, original_code, cfg=None, parse_status=None):
 
     # Empty or parser-invalid outputs score zero with the fixed denominator.
     # The lexical components use JavaScript tokens.
-    from codebleu import calc_codebleu
+    from evallib.dataflow_order import calc_codebleu
 
     upstream = calc_codebleu(
         references=[original_code], predictions=[candidate_code],

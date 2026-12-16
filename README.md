@@ -8,21 +8,23 @@ Every module is bundled with first-party dependencies and paired with its develo
 
 The final paper compares **eleven systems**: webcrack and JSimplifier; four static LLMs (GPT-5.6-sol, GLM-5.2, DeepSeek-V4-Pro-0813, Kimi-K2.5); and five coding agents (OpenHands, Claude Code, OpenCode, Kimi Code, Codex) configured with the GPT-5.6-sol model family. Every system has one output for each of 93 modules under both **JSO/full** source-level obfuscation and **VM** protection, giving 2,046 paper cells. The older Synchrony runs are retained only as historical material.
 
-The primary metric, **Execution correctness**, is binary per module: the candidate must pass the complete nonempty developer workload, with a successful exit and no failed, cancelled, or missing tests. Trace comparisons and partial test counts are diagnostics. **Syntax correctness** requires a parseable, loadable program with the statically resolvable export surface. **CodeBLEU-R** and **ROUGE-L** measure source recovery over all 93 outputs, including failed executions. CodeBLEU-R uses JavaScript-token BLEU, candidate-precision weighted n-grams, and clipped-multiset F1 for AST subtrees and normalized data flow. The reference-guided **Readability** score is exploratory: DeepSeek-V4-Pro-0813 rates four dimensions from 1 to 10, summed to 4–40. It is available for 2,037 of the 2,046 JADeBench cells; missing ratings are excluded and shown with their denominators.
+The primary metric, **Execution correctness**, is binary per module: the candidate must pass the complete nonempty developer workload, with a successful exit and no failed, cancelled, or missing tests. Trace comparisons and partial test counts are diagnostics. **Syntax correctness** in the table uses the archived labels. Section 3.5 also specifies an export check. **CodeBLEU-R** and **ROUGE-L** measure source recovery over all 93 outputs, including failed executions. CodeBLEU-R uses JavaScript-token BLEU, candidate-precision weighted n-grams, and clipped-multiset F1 for AST subtrees and normalized data flow. The reference-guided **Readability** score is exploratory: DeepSeek-V4-Pro-0813 rates four dimensions from 1 to 10, summed to 4–40. It is available for 2,037 of the 2,046 JADeBench cells; missing ratings are excluded and shown with their denominators.
 
 ## Results
 
 The paper's execution pass counts under JSO/full and VM, respectively, include webcrack **86/93 and 93/93**, OpenHands **78/93 and 54/93**, and static GPT-5.6-sol **17/93 and 3/93**. Under VM, webcrack's output preserves behavior while leaving the interpreter in place, with mean ROUGE-L **0.055**. See the [complete generated leaderboard](results/leaderboard.md), [per-output records](results/paper/ja93.jsonl), and [result provenance](results/paper/manifest.json).
 
-**Metric provenance:** all 2,046 per-output JADeBench records have numeric CodeBLEU-R and ROUGE-L scores, and their aggregates reproduce the final manuscript table at its published precision. CodeBLEU-R scores parser-valid outputs even when the broader Syntax check fails on loading or exports; parser-invalid and empty outputs score zero. Readability means use each system's paired JSO/full–VM rated subjects; original rating coverage is reported separately. See [the scoring provenance](results/paper/README.md).
+**Metric provenance:** all 2,046 per-output JADeBench records have numeric CodeBLEU-R and ROUGE-L scores, and their aggregates reproduce the final manuscript table at its published precision. The archive includes parser-valid outputs that received similarity credit despite failing the recorded Syntax check. Invalid or empty programs score zero. Readability means use each system's paired JSO/full–VM rated subjects; original rating coverage is reported separately. See [the scoring provenance](results/paper/README.md).
 
 RQ1 uses a **separate fixed set of 93 JsDeObsBench competitive-programming programs** and seven of the systems above. The comparison is in [results/paper/jsdeobsbench93.md](results/paper/jsdeobsbench93.md); the 100-program CodeNet material in `benchmark/codenet100` is a historical reference archive, not the paper's RQ1 denominator.
 
 RQ4's manuscript resource summaries for the nine model-based systems are in [results/paper/rq4_cost.json](results/paper/rq4_cost.json), with the [per-attempt resource records](results/paper/rq4_attempts.jsonl). Input tokens include prompt and cache tokens. The resource summaries use the recorded token cohorts and runtime observations; their exact denominators are given with the results.
 
+**Syntax reproduction.** After installing the evaluator dependencies, run `python3 scripts/reproduce_syntax.py` to check all 2,046 Table 2 candidates and 651 RQ1 candidates. The [reconstruction](docs/REPRODUCING.md#syntax-and-export-checks) uses mixed rules, including an inferred v7 export check for all JSimplifier outputs. The original processing of 19 JSimplifier labels remains unverified. For new evaluations, the uniform v4 default matches 1,987 of 2,046 Table 2 verdicts.
+
 ## Verify
 
-Python 3.9+ validates the committed records and candidate hashes:
+Python 3.9+ validates the committed records and candidate hashes. These checks use the stored scores.
 
 ```bash
 python3 scripts/reproduce_results.py --check
@@ -31,25 +33,42 @@ python3 scripts/check_repository.py
 python3 scripts/check_release_safety.py
 ```
 
-For evaluator development, install Node.js 22 and the pinned Python dependencies:
+Run the evaluator from the repository root with 64-bit CPython and Node.js 22. The default CodeBLEU-R audit was tested on Debian 13 with Python 3.10.22 and 3.13.5. Keep the pinned dependencies and set `PYTHONHASHSEED=0`.
 
 ```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 --version
 python3 -m pip install -r evaluators/requirements.txt
 npm ci --prefix corpus/tools
 PYTHONHASHSEED=0 python3 scripts/audit_codebleu_r.py
+python3 scripts/reproduce_syntax.py --jobs 3
 ```
 
-The public 93-module data is under `benchmark/realworld93`. Score a new JSO/full prediction set with:
+The default audit recomputes 70 scores (69 parser-valid outputs with a failing archived Syntax label and one JSX case). It also verifies the 100 zero scores for invalid or empty programs. The optional `--all` check uses strict six-decimal equality and stops at the first difference among 1,946 eligible outputs. A full comparison found 74 VM differences of 0.000001 each. All 22 CodeBLEU-R means agree at the paper's three-decimal precision. See [full-audit details](docs/REPRODUCING.md#strict-per-output-audit).
+
+The Syntax check independently parses all 2,697 candidates before loading the archived labels. The expected summary is `Matched JADeBench 2046/2046 and JsDeObsBench 651/651`. These counts measure agreement with archived scores, including failed candidates.
+
+### Score the released OpenHands predictions
+
+Run this example from the repository root in the same environment. It reads the bundled JSO/full predictions and writes to a new temporary directory.
 
 ```bash
+score_dir=$(mktemp -d) &&
 ADB_CORPUS="$PWD/benchmark/realworld93" PYTHONHASHSEED=0 \
 python3 evaluators/score.py \
   --manifest benchmark/realworld93/manifest.jsonl \
   --builds benchmark/realworld93/builds-jsob.jsonl \
-  --predictions path/to/predictions.jsonl \
-  --out path/to/scores.jsonl \
+  --predictions results/runs/openhands/jsob-full/predictions.jsonl \
+  --out "$score_dir/scores.jsonl" \
   --no-execution
 ```
+
+The first run writes 93 static scores. The scorer recognizes the bundled Table 2 prediction paths and uses the paper reconstruction for those runs. New prediction paths use uniform v4. The scorer resumes by prediction ID, so using the same output file twice adds zero rows on the second run. Use a fresh output path for each independent run. To score your own predictions, change `--predictions` to an existing JSONL file. Use `builds-vm.jsonl` for VM predictions.
+
+The example reproduces 92 Syntax passes out of 93 and all 93 archived CodeBLEU-R and ROUGE-L pairs.
+
+The [reproduction guide](docs/REPRODUCING.md) explains the reconstructed Syntax batches, stable data-flow ordering and the separate strict full-audit diagnostic.
 
 Full execution scoring requires the project-specific oracle environments; see [reproduction details](docs/REPRODUCING.md). The released paper records are frozen outputs from the original experiment. Re-running models or an LLM judge can produce different results.
 

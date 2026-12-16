@@ -23,12 +23,19 @@ class ToolchainError(RuntimeError):
 
 
 def esbuild_bin(root=None):
-    root = Path(root) if root else corpus.corpus_root()
-    path = root / _TOOLS / "esbuild"
-    if not path.exists():
-        raise ToolchainError(
-            "esbuild not found at %s — run `npm install` in %s" % (path, root / "tools"))
-    return path
+    roots = [Path(root)] if root is not None else [corpus.corpus_root(), corpus.DEFAULT_CORPUS]
+    for tools_root in roots:
+        if os.name == "nt":
+            # The extensionless .bin shim is a shell script on Windows.
+            import platform
+            arch = {"amd64": "x64", "x86_64": "x64", "arm64": "arm64",
+                    "x86": "ia32"}.get(platform.machine().lower())
+            path = tools_root / "tools/node_modules/@esbuild" / ("win32-%s" % arch) / "esbuild.exe"
+        else:
+            path = tools_root / _TOOLS / "esbuild"
+        if path.is_file():
+            return path
+    raise ToolchainError("esbuild not found. Run npm ci --prefix corpus/tools from the repository root.")
 
 
 def node_bin():
@@ -148,7 +155,7 @@ def node_check(path, timeout=30):
     """
     try:
         proc = subprocess.run([node_bin(), "--check", str(path)],
-                              capture_output=True, text=True, timeout=timeout)
+                              capture_output=True, encoding="utf-8", errors="replace", timeout=timeout)
     except subprocess.TimeoutExpired:
         return False, "node --check timed out"
     except ToolchainError as exc:

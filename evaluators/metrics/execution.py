@@ -9,7 +9,6 @@ restored in a finally block, with a repair journal for interrupted runs.
 """
 import atexit
 import errno
-import fcntl
 import hashlib
 import json
 import os
@@ -211,6 +210,9 @@ class _ScopeLock(object):
         self.handle = None
 
     def __enter__(self):
+        # Static scoring does not require POSIX process locks.
+        import fcntl
+
         self.thread_lock.acquire()
         path = self.scope / oracleview.SCRATCH_DIRNAME / ".lock"
         try:
@@ -224,6 +226,8 @@ class _ScopeLock(object):
         return self
 
     def __exit__(self, *exc):
+        import fcntl
+
         try:
             if self.handle is not None:
                 fcntl.flock(self.handle, fcntl.LOCK_UN)

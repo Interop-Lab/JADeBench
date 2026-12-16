@@ -1,5 +1,5 @@
 # Pin JavaScript parsing and the four-component CodeBLEU implementation used
-# by JsDeObsBench. Score with PYTHONHASHSEED=0 for stable dataflow matching.
+# by JsDeObsBench. Tested with CPython 3.10.22 and 3.13.5, PYTHONHASHSEED=0.
 tree-sitter==0.22.3
 tree-sitter-javascript==0.21.1
 codebleu==0.7.0

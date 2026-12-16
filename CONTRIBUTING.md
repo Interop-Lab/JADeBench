@@ -9,8 +9,11 @@ python3 scripts/check_repository.py
 python3 scripts/check_release_safety.py
 python3 scripts/reproduce_results.py --check
 python3 evaluators/tests/test_metrics.py
-python3 evaluators/tests/test_suite_recall.py
-python3 evaluators/tests/test_trace_mask.py
+python3 evaluators/tests/test_full_suite_score.py
+python3 evaluators/tests/test_paper_syntax.py
+python3 evaluators/tests/test_cli.py
+PYTHONHASHSEED=0 python3 evaluators/tests/test_codebleu_recovery.py
+python3 scripts/reproduce_syntax.py
 ```
 
 Do not commit credentials, local configuration, logs, transcripts, package

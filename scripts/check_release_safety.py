@@ -63,6 +63,9 @@ MACHINE_PATHS = (
 
 
 def release_files() -> list[Path]:
+    # ZIP distributions have no Git metadata and may be inside another checkout.
+    if not (ROOT / ".git").exists():
+        return archive_files()
     try:
         output = subprocess.check_output(
             [
@@ -73,29 +76,31 @@ def release_files() -> list[Path]:
                 "--exclude-standard",
                 "-z",
             ],
-            cwd=ROOT,
+            cwd=ROOT, stderr=subprocess.PIPE,
         )
     except (OSError, subprocess.CalledProcessError):
-        files: list[Path] = []
-        for directory, names, filenames in os.walk(ROOT, followlinks=False):
-            base = Path(directory)
-            files.extend(
-                base / name for name in names if (base / name).is_symlink()
-            )
-            names[:] = [
-                name
-                for name in names
-                if name not in IGNORED_GENERATED_DIRS
-                and not name.startswith(".venv")
-            ]
-            files.extend(base / filename for filename in filenames)
-        return sorted(set(files))
+        return archive_files()
     paths = [
         ROOT / value
         for value in output.decode("utf-8").split("\0")
         if value
     ]
     return sorted(path for path in paths if path.exists() or path.is_symlink())
+
+
+def archive_files() -> list[Path]:
+    files: list[Path] = []
+    for directory, names, filenames in os.walk(ROOT, followlinks=False):
+        base = Path(directory)
+        files.extend(base / name for name in names if (base / name).is_symlink())
+        names[:] = [
+            name
+            for name in names
+            if name not in IGNORED_GENERATED_DIRS
+            and not name.startswith(".venv")
+        ]
+        files.extend(base / filename for filename in filenames)
+    return sorted(set(files))
 
 
 def safe_symlink(path: Path) -> bool:

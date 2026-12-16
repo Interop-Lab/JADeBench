@@ -1,10 +1,8 @@
 #!/usr/bin/env python3
 """Score returned programs against the AgentDeobfBench evaluators (paper §3.2).
 
-Every evaluated system — static prompting, the controlled agent ladder, a
-shipped agent, a traditional deobfuscator — returns one JavaScript program and is
-scored here by the same evaluators, which is what makes a difference between two
-conditions attributable to the manipulated factor rather than to the scoring.
+New runs use a uniform Syntax rule. The bundled Table 2 predictions replay
+the archived batch rules by default. Pass --syntax-policy v4 for a uniform check.
 
 Usage:
     python3 score.py --predictions runs/gpt-x-L2/predictions.jsonl \\
@@ -29,19 +27,24 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from evallib import corpus, schema  # noqa: E402
+from evallib import corpus, paper_syntax, schema  # noqa: E402
 from metrics import execution, similarity, simplification, syntax  # noqa: E402
 
 
 def score_one(prediction, subject, build, cfg, skip_execution=False,
               skip_similarity=False,
-              refresh_reference=False, keep=False):
+              refresh_reference=False, keep=False, paper_run=None):
     """Apply every evaluator to one prediction."""
     candidate_code = prediction.code()
     reference_code = subject.bundle.read_text(encoding="utf-8", errors="replace")
     obfuscated_code = build.code() if build is not None else None
 
-    syntax_score = syntax.evaluate(candidate_code, reference_code, cfg["syntax"])
+    if paper_run is None:
+        syntax_score = syntax.evaluate(candidate_code, reference_code, cfg["syntax"])
+    else:
+        rule, batch = paper_syntax.policy(*paper_run, prediction.subject_id)
+        syntax_score = syntax.evaluate(candidate_code, reference_code, cfg["syntax"], rule=rule)
+        paper_syntax.annotate(syntax_score, rule, batch)
     similarity_score = ({} if skip_similarity else
                         similarity.evaluate(candidate_code, reference_code,
                                             cfg["similarity"],
@@ -155,6 +158,8 @@ def main():
     parser.add_argument("--out", default="results/scores.jsonl",
                         help="where scores are written (default: results/scores.jsonl)")
     parser.add_argument("--manifest", help="override the corpus manifest path")
+    parser.add_argument("--syntax-policy", choices=("auto", "v4", "paper"), default="auto",
+                        help="auto replays bundled Table 2 runs and uses v4 for new predictions")
     parser.add_argument("--jobs", type=int, default=1,
                         help="parallel predictions; runs of one project are serialised regardless")
     parser.add_argument("--limit", type=int, help="score at most this many predictions")
@@ -173,13 +178,41 @@ def main():
     parser.add_argument("--verify-clean", action="store_true",
                         help="report any outstanding substitution or generated file")
     args = parser.parse_args()
+    if os.name == "nt" and (args.repair or args.verify_clean or
+                            (args.predictions and not args.no_execution)):
+        parser.error("workload execution needs a Linux sandbox. For static scoring use --no-execution")
 
     if (not args.no_similarity and not (args.repair or args.verify_clean)
             and os.environ.get("PYTHONHASHSEED") != "0"):
         parser.error("set PYTHONHASHSEED=0 for deterministic CodeBLEU-R data-flow scores")
 
     cfg = corpus.load_config()
-    subjects = dict((s.id, s) for s in corpus.load_manifest(path=args.manifest))
+    paper_run = None
+    root = None
+    if args.jobs < 1 or (args.limit is not None and args.limit < 1):
+        parser.error("--jobs and --limit must be positive")
+    bundled = paper_syntax.bundled_run(args.predictions)
+    if args.syntax_policy == "auto":
+        args.syntax_policy = "paper" if bundled else "v4"
+    public = corpus.ARTIFACTS / "benchmark" / "realworld93"
+    if (args.manifest and Path(args.manifest).resolve() == public / "manifest.jsonl") or (
+            bundled and not args.manifest):
+        root = public
+    if args.syntax_policy == "paper":
+        if not args.predictions or args.repair or args.verify_clean:
+            parser.error("paper mode requires a released Table 2 prediction set")
+        root = public
+        if args.manifest and Path(args.manifest).resolve() != root / "manifest.jsonl":
+            parser.error("paper mode requires the realworld93 manifest")
+        try:
+            paper_run = paper_syntax.released_run(args.predictions)
+            paper_syntax.check_tools()
+        except (ValueError, RuntimeError) as exc:
+            parser.error(str(exc))
+        print("Replaying the paper Syntax rules for %s/%s." % paper_run)
+        if paper_run[0] == "jsimplifier":
+            print("JSimplifier uses v7 by reconstruction assumption.")
+    subjects = dict((s.id, s) for s in corpus.load_manifest(root=root, path=args.manifest))
 
     if args.repair or args.verify_clean:
         if args.repair:
@@ -197,20 +230,39 @@ def main():
 
     if not args.predictions:
         parser.error("--predictions is required (or use --repair / --verify-clean)")
+    if not Path(args.predictions).is_file():
+        parser.error(f"--predictions must name an existing file: {args.predictions}")
 
     builds = schema.load_builds(args.builds) if args.builds else {}
     predictions = schema.load_predictions(args.predictions)
+    if not predictions:
+        parser.error(f"--predictions contains no records: {args.predictions}")
 
+    if paper_run and (len(predictions) != 93 or
+                      {p.subject_id for p in predictions} != set(subjects)):
+        parser.error("paper mode requires exactly the 93 released subjects")
     out_path = Path(args.out)
     done = set()
-    if out_path.exists() and not args.rescore:
-        done = set(r.get("prediction_id") for r in corpus.read_jsonl(out_path))
+    if out_path.exists():
+        prior = corpus.read_jsonl(out_path)
+        if any((r.get("syntax") or {}).get("policy", "v4") != args.syntax_policy for r in prior):
+            parser.error("different Syntax policy in --out. Use a fresh output file")
+        if not args.rescore:
+            done = set(r.get("prediction_id") for r in prior)
     todo = [p for p in predictions if p.id not in done]
+    already = len(predictions) - len(todo)
+    if not todo:
+        print("All %d predictions are already in %s. No scores were overwritten. "
+              "Use a new --out file for an independent run." % (already, out_path))
+        return 0
     if args.limit:
         todo = todo[:args.limit]
 
     print("%d prediction(s): %d to score, %d already in %s"
-          % (len(predictions), len(todo), len(predictions) - len(todo), out_path))
+          % (len(predictions), len(todo), already, out_path))
+    deferred = len(predictions) - already - len(todo)
+    if deferred:
+        print("%d prediction(s) deferred by --limit" % deferred)
 
     def work(prediction):
         subject = subjects.get(prediction.subject_id)
@@ -223,8 +275,11 @@ def main():
             return score_one(prediction, subject, builds.get(prediction.build_id),
                              cfg, skip_execution=args.no_execution,
                              skip_similarity=args.no_similarity,
-                             refresh_reference=args.refresh_reference, keep=args.keep)
+                             refresh_reference=args.refresh_reference, keep=args.keep,
+                             paper_run=paper_run)
         except Exception as exc:  # noqa: BLE001 — one bad prediction must not stop the run
+            if paper_run:
+                raise
             return schema.score_record(
                 prediction, status=schema.STATUS_ERROR,
                 note="%s: %s" % (type(exc).__name__, exc),

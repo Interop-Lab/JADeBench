@@ -2,8 +2,8 @@
 """Verify paper CodeBLEU-R scores against released candidates and references.
 
 By default, re-score the 69 parser-valid outputs that fail the broader Syntax
-axis. Use --all to re-score every one of the 2,046 JADeBench outputs. Both
-modes also check that parser-invalid/empty outputs have zero CodeBLEU-R.
+axis and one validated JSX output. Use --all to re-score all 1,946 eligible
+outputs. Both modes also check the 100 archived invalid/empty zero scores.
 """
 import argparse
 import json
@@ -67,6 +67,9 @@ def main():
             raise ValueError(f'CodeBLEU-R differs: {row["protection"]}/{row["system"]}/'
                              f'{row["subject_id"]}: {actual} != {row["codebleu_r"]}')
         checked += 1
+    required = 1946 if args.all else 70
+    if checked != required:
+        raise ValueError(f"expected {required} recomputed scores, got {checked}")
     if len(records) != 2046 or exceptional != 69:
         raise ValueError(f'unexpected cohort or exceptional score count: {len(records)}, {exceptional}')
     print(f'verified {checked} CodeBLEU-R scores; 69 parser-valid Syntax-axis failures retained')

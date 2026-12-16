@@ -1,0 +1,42 @@
+{
+  "_source": "The same 28 released modules appear in score_pending40.log in all eight static model runs. Membership uses prediction IDs only. The first batch for Kimi-K2.5 on JSO/full was rescored in score_full69.log. The separate RQ1 cohort omits seven programs from the 100-program archive.",
+  "static_pending_subjects": [
+    "LesterLyu__fast-formula-parser::grammar/dependency/hooks.js",
+    "agent-sh__agentsys::lib/collectors/docs-patterns.js",
+    "cli-table__cli-table3::src/cell.js",
+    "cli-table__cli-table3::src/table.js",
+    "cli-table__cli-table3::src/utils.js",
+    "confuser__graphql-constraint-directive::index.js",
+    "dropbox__dropbox-sdk-js::src/response.js",
+    "gulpjs__liftoff::lib/find_config.js",
+    "iuccio__csvToJson::index.js",
+    "iuccio__csvToJson::src/csvToJsonAsync.js",
+    "mapbox__pbf::index.js",
+    "metalsmith__metalsmith::lib/debug.js",
+    "mtth__avsc::lib/specs.js",
+    "octokatherine__readme.so::components/DownloadModal.js",
+    "octokatherine__readme.so::components/EditorColumn.js",
+    "octokatherine__readme.so::components/Nav.js",
+    "octokatherine__readme.so::components/SectionsColumn.js",
+    "octokatherine__readme.so::components/SortableItem.js",
+    "octokatherine__readme.so::components/Tabs.js",
+    "pompelmi__pompelmi::src/BufferScanner.js",
+    "repplus__rep-chrome::js/features/extractors/secrets.js",
+    "ryanlelek__Raneto::app/core/contents.js",
+    "ryanlelek__Raneto::app/core/page.js",
+    "ryanlelek__Raneto::app/core/search.js",
+    "ryanlelek__Raneto::app/functions/contentProcessors.js",
+    "seppevs__migrate-mongo::lib/actions/create.js",
+    "seppevs__migrate-mongo::lib/actions/up.js",
+    "spite__ccapture.js::src/createMotionBlur.js"
+  ],
+  "rq1_excluded_subjects": [
+    "p00592_1",
+    "p01117_1",
+    "p02385_1",
+    "p02443_1",
+    "p03369_1",
+    "p03643_1",
+    "p03805_1"
+  ]
+}

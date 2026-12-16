@@ -25,17 +25,22 @@ flattened filenames.
 
 A prediction file contains one JSON object per line with `prediction_id`,
 `sample_id`, `subject_id`, `build_id`, and either `path` or inline `code`.
-Static scoring does not require project checkouts or sandboxes:
+Static scoring does not require project checkouts or sandboxes.
+
+Run the bundled OpenHands example from the repository root after following [the setup instructions](../../docs/INSTALL.md).
 
 ```bash
-ADB_CORPUS="$PWD/benchmark/realworld93" \
+score_dir=$(mktemp -d) &&
+ADB_CORPUS="$PWD/benchmark/realworld93" PYTHONHASHSEED=0 \
 python3 evaluators/score.py \
   --manifest benchmark/realworld93/manifest.jsonl \
   --builds benchmark/realworld93/builds-jsob.jsonl \
-  --predictions path/to/predictions.jsonl \
-  --out path/to/scores.jsonl \
+  --predictions results/runs/openhands/jsob-full/predictions.jsonl \
+  --out "$score_dir/scores.jsonl" \
   --no-execution
 ```
+
+The first run writes 93 static scores. The scorer resumes by prediction ID, so using the same output file twice adds zero rows on the second run. Use a fresh output path for each independent run.
 
 Full execution scoring additionally requires the separately prepared project
 test environments described in [`../../docs/DATA_RELEASE.md`](../../docs/DATA_RELEASE.md).

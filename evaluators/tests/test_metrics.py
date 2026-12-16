@@ -61,7 +61,7 @@ def delete_a_branch(code):
 
 def main():
     cfg = corpus.load_config()
-    subjects = corpus.load_manifest()
+    subjects = corpus.load_manifest(root=corpus.ARTIFACTS / "benchmark/realworld93")
     subject = next(s for s in subjects if s.id == "websockets__ws::lib/extension.js")
     original = subject.bundle.read_text(encoding="utf-8")
 
@@ -80,11 +80,20 @@ def main():
     check("parses is False", broken["parses"] is False)
     check("node agrees", broken["node_check"] is False, broken["node_check"])
 
-    print("\ndropped export — parses, but cannot stand in for the subject")
+    print("\nempty output and Node rejection")
+    for missing in (None, "", "   \n"):
+        verdict = syntax.evaluate(missing, original, cfg["syntax"])
+        check("missing output fails", verdict["score"] == 0 and not verdict["parses"], verdict)
+    invalid_module = syntax.evaluate("return 1;", original, cfg["syntax"])
+    check("a Node rejection still fails when tree-sitter accepts",
+          invalid_module["parses"] and invalid_module["node_check"] is False
+          and invalid_module["score"] == 0, invalid_module)
+
+    print("\ndropped export — record missing names without changing Syntax")
     dropped = syntax.evaluate("export const unrelated = 1;", original, cfg["syntax"])
     expected = identity_syntax["exports_declared"]
     check("parses", dropped["parses"] is True)
-    check("score == 0 anyway", dropped["score"] == 0)
+    check("valid ESM passes Syntax", dropped["score"] == 1, dropped)
     # Asserted against the subject's actual surface rather than a literal. This
     # subject is a CommonJS bundle exporting `{format, parse}`; hardcoding
     # ["default"] dated from when every bundle was ESM, and the assertion went
@@ -98,7 +107,7 @@ def main():
     cjs_ok = syntax.evaluate("module.exports = { format, parse };", original, cfg["syntax"])
     cjs_bad = syntax.evaluate("module.exports = { format };", original, cfg["syntax"])
     check("a CommonJS answer covering the surface passes", cjs_ok["score"] == 1, cjs_ok)
-    check("a CommonJS answer dropping one export fails", cjs_bad["score"] == 0, cjs_bad)
+    check("valid CommonJS passes Syntax with a missing export", cjs_bad["score"] == 1, cjs_bad)
     check("and it names the one that is missing", cjs_bad["exports_missing"] == ["parse"],
           cjs_bad["exports_missing"])
 
@@ -115,8 +124,7 @@ def main():
     check("and it is recorded as unresolvable rather than as `default`",
           opaque["exports_declared"] == ["*"], opaque["exports_declared"])
 
-    # Resolvable locally: the name is bound in the module's own scope, so the
-    # surface is knowable and the check must still bite.
+    # A locally resolved name must still appear in export diagnostics.
     local = syntax.evaluate(
         "class W {}\nW.format = 1;\nW.parse = 2;\nmodule.exports = W;",
         original, cfg["syntax"])
@@ -124,8 +132,8 @@ def main():
           local["score"] == 1, local)
     local_short = syntax.evaluate(
         "class W {}\nW.format = 1;\nmodule.exports = W;", original, cfg["syntax"])
-    check("and a locally-bound export that drops a name still fails",
-          local_short["score"] == 0 and local_short["exports_missing"] == ["parse"],
+    check("a missing locally-bound export is diagnostic only",
+          local_short["score"] == 1 and local_short["exports_missing"] == ["parse"],
           local_short["exports_missing"])
 
     # The other direction: an unreadable *reference* surface is a defect of the

@@ -1,10 +1,9 @@
-"""Syntax correctness (paper §3.2).
+"""Syntax correctness with v4 as the uniform default.
 
-Two questions, both required. Does the returned program parse? And does it still
-present the module contract of the subject it replaces? The second is not
-pedantry: a program that parses but drops an export cannot be substituted for
-the subject, so the execution evaluator could never run it, and scoring it
-correct would credit a system for an artifact nobody can use.
+Keep the current empty-output and JSX handling. The parser and Node checks
+determine the score. Export names are diagnostics because computed names
+can be invisible to static analysis even when the program runs correctly.
+The optional v7 rule also requires the statically resolved export surface.
 """
 import subprocess
 import tempfile
@@ -13,8 +12,14 @@ from pathlib import Path
 from evallib import jsast, nodeenv
 
 
-def evaluate(candidate_code, reference_code=None, cfg=None):
+def evaluate(candidate_code, reference_code=None, cfg=None, *, rule="v4", module_format="esm"):
     cfg = cfg or {}
+    if rule not in ("v4", "v7"):
+        raise ValueError("unknown Syntax rule %r" % rule)
+    if module_format not in ("esm", "cjs"):
+        raise ValueError("unknown Syntax module format %r" % module_format)
+    if rule == "v7" and (reference_code is None or not cfg.get("require_export_surface", True)):
+        raise ValueError("v7 Syntax requires a reference and export diagnostics")
     result = {
         "parses": False,
         "jsx": False,
@@ -46,35 +51,22 @@ def evaluate(candidate_code, reference_code=None, cfg=None):
     else:
         result["parses"] = not errors
         if cfg.get("cross_check_with_node", True):
-            result["node_check"] = _node_check(candidate_code, timeout)
+            result["node_check"] = _node_check(candidate_code, timeout, module_format)
 
     declared = jsast.exported_names(tree)
     result["exports_declared"] = sorted(declared)
     if reference_code is not None and cfg.get("require_export_surface", True):
         expected = jsast.exported_names(jsast.parse(reference_code))
         result["exports_expected"] = sorted(expected)
-        # `*` means "an unknown set", and which side it appears on decides what
-        # can be concluded.
-        #
-        # On the candidate's side it covers anything, so nothing is missing:
-        # `export *` or `module.exports = <computed>` may well re-export the
-        # whole surface, and the run is what settles it.
-        #
-        # On the *reference's* side it is the opposite — the contract itself
-        # could not be determined, so there is no requirement to check against.
-        # It must not be carried into the required set: `expected - declared`
-        # would leave `*` outstanding and fail every candidate on a subject
-        # whose own surface is unreadable, which is a defect of the reference,
-        # not of the answer. Six bundles are in that state (`var WebSocket =
-        # require_websocket()` and friends), and `exports_unresolved` records
-        # it so the pass is visibly an abstention rather than a silent one.
+        # An unresolved candidate may expose any name. For an unresolved
+        # reference only the known names can be checked.
         required = expected - {"*"}
         result["exports_unresolved"] = "*" in expected
         missing = set() if "*" in declared else required - declared
         result["exports_missing"] = sorted(missing)
 
     parses_ok = result["parses"] and result["node_check"] is not False
-    result["score"] = 1 if parses_ok and not result["exports_missing"] else 0
+    result["score"] = int(parses_ok and (rule == "v4" or not result["exports_missing"]))
     return result
 
 
@@ -97,7 +89,7 @@ def _jsx_check(code, timeout):
         compiler = nodeenv.esbuild_bin()
         converted = subprocess.run(
             [str(compiler), "--loader=jsx", "--format=esm", "--log-level=error"],
-            input=code, capture_output=True, text=True, timeout=timeout)
+            input=code, capture_output=True, encoding="utf-8", timeout=timeout)
     except (nodeenv.ToolchainError, subprocess.TimeoutExpired, OSError):
         return None
     if converted.returncode != 0:
@@ -115,15 +107,16 @@ def _jsx_check(code, timeout):
             path.unlink(missing_ok=True)
 
 
-def _node_check(code, timeout):
+def _node_check(code, timeout, module_format="esm"):
     """Ask Node whether it would accept the program.
 
-    Written as `.mjs` because every subject bundle is ESM: checking it as a
-    script would reject valid top-level `import`.
+    JADeBench uses the existing .mjs check. The separate JsDeObsBench
+    programs use CommonJS, which permits a top-level return.
     """
     tmp = None
     try:
-        with tempfile.NamedTemporaryFile("w", suffix=".mjs", delete=False,
+        suffix = ".cjs" if module_format == "cjs" else ".mjs"
+        with tempfile.NamedTemporaryFile("w", suffix=suffix, delete=False,
                                          encoding="utf-8") as fh:
             fh.write(code)
             tmp = Path(fh.name)

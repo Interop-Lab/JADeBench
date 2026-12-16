@@ -10,12 +10,12 @@ from collections import Counter
 from pathlib import Path
 
 import codebleu
-from codebleu import bleu, dataflow_match
+from codebleu import bleu
 from codebleu.parser import remove_comments_and_docstrings
 from codebleu.utils import get_tree_sitter_language
 from tree_sitter import Parser
 
-from evallib import jsast
+from evallib import dataflow_order, jsast
 
 
 # The keyword set comes from the pinned CodeBLEU JavaScript implementation.
@@ -45,12 +45,10 @@ def _ast_subtrees(source):
 def _dataflows(source):
     parser = Parser()
     parser.language = get_tree_sitter_language("javascript")
-    raw = dataflow_match.get_data_flow(
-        _cleaned(source), [parser, dataflow_match.dfg_function["javascript"]]
-    )
+    flow = dataflow_order.normalized_javascript(_cleaned(source), parser)
     return Counter(
         (name, relation, tuple(parents))
-        for name, relation, parents in dataflow_match.normalize_dataflow(raw)
+        for name, relation, parents in flow
     )
 
 
