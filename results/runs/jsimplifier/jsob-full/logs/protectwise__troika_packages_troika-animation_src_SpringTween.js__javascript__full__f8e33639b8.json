@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8",
+  "sample_id": "adb-066",
+  "candidate_path": "outputs/protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8.cjs",
+  "candidate_sha256": "e0a1b0b0815994b7e640622b8a0afc7018b2b9af4364746d1f8c0f4ceffa0fbc",
+  "subject_id": "protectwise__troika::packages/troika-animation/src/SpringTween.js",
+  "build_id": "protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 5.3544,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8/deobfuscated_protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8.cjs/deobfuscated.js\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting dynamic analysis (includes code execution)...\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting mixed analysis (static + dynamic)...\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8/deobfuscated_protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8.cjs\n",
+  "stderr_tail": "Browserslist: browsers data (caniuse-lite) is 19 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: object null using gscope\n"
+}

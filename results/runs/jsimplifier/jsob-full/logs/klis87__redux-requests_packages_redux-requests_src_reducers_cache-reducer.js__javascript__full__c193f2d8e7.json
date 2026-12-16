@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7",
+  "sample_id": "adb-040",
+  "candidate_path": "outputs/klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7.cjs",
+  "candidate_sha256": "74e476220cdd6410099eb84e8ee9713a3c05b30af46443dd26c8ed84bf7d4a18",
+  "subject_id": "klis87__redux-requests::packages/redux-requests/src/reducers/cache-reducer.js",
+  "build_id": "klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 12.6027,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7/deobfuscated_klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7.cjs\n",
+  "stderr_tail": "webcrack processing error: Script execution timed out.\n"
+}

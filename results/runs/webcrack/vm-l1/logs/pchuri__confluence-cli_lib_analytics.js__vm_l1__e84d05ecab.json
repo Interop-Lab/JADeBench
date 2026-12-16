@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab",
+  "sample_id": "adb-060",
+  "candidate_path": "outputs/pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab.cjs",
+  "candidate_sha256": "8202146963cc3e170493e80e7ec3adef223259f33c304f6a2bf1bfb773363f81",
+  "subject_id": "pchuri__confluence-cli::lib/analytics.js",
+  "build_id": "pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 16.0164,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 283231,
+    "output_chars": 411264,
+    "milliseconds": 15459.176,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

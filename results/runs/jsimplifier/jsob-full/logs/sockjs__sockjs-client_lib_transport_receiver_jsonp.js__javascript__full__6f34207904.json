@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904",
+  "sample_id": "adb-082",
+  "candidate_path": "outputs/sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904.cjs",
+  "candidate_sha256": "6349729aa928172977df7beaeca12767d6b72294fc26ab731052ca9811e4c5a1",
+  "subject_id": "sockjs__sockjs-client::lib/transport/receiver/jsonp.js",
+  "build_id": "sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 13.7901,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904/deobfuscated_sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904.cjs\n",
+  "stderr_tail": "webcrack processing error: Script execution timed out.\n"
+}

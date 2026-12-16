@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450",
+  "sample_id": "adb-038",
+  "candidate_path": "outputs/jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450.cjs",
+  "candidate_sha256": "b4203694fb77bb1073c9bc5fe05b69a691001dbcf5f56ed0b01eff75ac6aac87",
+  "subject_id": "jatinkrmalik__LLMFeeder::extension/token-counter.js",
+  "build_id": "jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 4.6391,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 61759,
+    "output_chars": 5599,
+    "milliseconds": 4515.215,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

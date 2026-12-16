@@ -1,0 +1,152 @@
+=== L0 DeepSeek-V4-Pro-0813 VM start 2026-09-15T14:35:03+00:00 ===
+L0: 10 builds, 10 pending, workers=4, provider=sophnet, model=DeepSeek-V4-Pro-0813, dry_run=False
+[L0 04] ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 response=import fs from 'fs';  class FileService {   static write(path, content) {     fs.writeFileSync(path, content);   }    static load(path) {     return fs.readFileSync(path, 'utf8');   }    static fileExists(path) {     return fs.existsSync(pa
+[L0 1/10] #4 ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 status=ok truncated=False
+[L0 03] eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 response=import {     VisitNodeStep,     TextSourceCodeBase,     ConfigCommentParser,     Directive } from '@eslint/plugin-kit';  const lineEndingPattern = /\r\n|[\r\n]/u; const illegalShorthandTailPattern = /\]\[\s+\]$/u; const htmlCommentPattern =
+[L0 2/10] #3 eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 status=ok truncated=False
+[L0 02] agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa response=const fs = require('fs'); const path = require('path'); const { execFileSync } = require('child_process');  const CONFIDENCE_THRESHOLD = 0.9; const MAX_SUPPRESSIONS_PER_PROJECT = 100; const SUPPRESSION_EXPIRY_MS = 6 * 30 * 24 * 60 * 60 * 10
+[L0 3/10] #2 agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa status=ok truncated=False
+[L0 07] marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 response=const headingDivider = (() => {   var __defProp = Object.defineProperty;   var __getOwnPropDesc = Object.getOwnPropertyDescriptor;   var __getOwnPropNames = Object.getOwnPropertyNames;   var __hasOwnProp = Object.prototype.hasOwnProperty;
+[L0 4/10] #7 marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 status=ok truncated=False
+[L0 06] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 response=const SUCCESS_SUFFIX = '_SUCCESS'; const ERROR_SUFFIX = '_ERROR'; const ABORT_SUFFIX = '_ABORT'; const CLEAR_REQUESTS_CACHE = 'CLEAR_REQUESTS_CACHE'; const RESET_REQUESTS = 'RESET_REQUESTS'; const ABORT_REQUESTS = 'ABORT_REQUESTS'; const SE
+[L0 5/10] #6 klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 status=ok truncated=False
+[L0 05] jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 response=class TokenCounter {   constructor() {     this.encoding = 'cl100k_base';     this.version = '1';     this.cache = {};     this.baseUrl = 'https://tiktoken.pages.dev/js';     this.encoder = null;   }    init() {     return this;   }    coun
+[L0 6/10] #5 jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 status=ok truncated=False
+[L0 08] pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd response='use strict';  const { Verdict } = require('pompelmi');  function createMockScanner() {   return {     scan: async function* () {       yield Verdict.Clean;     }   }; }  function mockClean() {   return {     scan: async function* () {
+[L0 7/10] #8 pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd status=ok truncated=False
+[L0 09] seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 response=import { createRequire } from 'module'; import { pathToFileURL } from 'url'; import path from 'path'; import fs from 'fs/promises'; import path2 from 'path'; import url from 'url';  const DEFAULT_CONFIG_FILE_NAME = 'migrate-mongo-config.js'
+[L0 8/10] #9 seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 status=ok truncated=False
+[L0 01] LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 response=const require_collection = (() => {   class Collection {     constructor() {       this.items = [];     }     add(item) {       this.items.push(item);     }     get(index) {       return this.items[index];     }     size() {       return th
+[L0 9/10] #1 LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 status=ok truncated=False
+[L0 10] sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c response=const vm_0xadd5c3_342c3c = globalThis['vm_0xadd5c3_342c3c'] || (globalThis['vm_0xadd5c3_342c3c'] = {});  (function() {   if (!vm_0xadd5c3_342c3c['module']) try { vm_0xadd5c3_342c3c['module'] = module; } catch (_0xbea34d) {}   if (!vm_0xadd5
+[L0 10/10] #10 sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c status=ok truncated=False
+L0 complete: wrote 10 prediction(s) to /work/benchmark/results/L0_deepseek_vm/predictions.jsonl
+=== L0 DeepSeek VM done exit:0 2026-09-15T14:43:37+00:00 ===
+=== L0 DeepSeek-V4-Pro-0813 vm_corpus_l1_passed resume start 2026-09-18T06:41:19+00:00 ===
+skipping 10 existing predictions; 59 pending; workers=5
+L0: 69 builds, 59 pending, workers=5, provider=sophnet, model=DeepSeek-V4-Pro-0813, dry_run=False
+[L0 02] 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 response=const __commonJS = (callback) => callback();  const require_native = __commonJS(function () {   return {     isAvailable: false,     getError: () => null,   }; });  const require_formatter = __commonJS(function () {   function normalizeResu
+[L0 1/59] #2 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 status=ok truncated=False
+[L0 03] 0xranx__OpenContext_src_core_store-native__vm_l1 response=const __commonJS = (factory, module) => {   return factory(module, module.exports); };  const require_native = __commonJS((module, exports) => {   const native = {     isAvailable: false,     getError: null,   };   return native; });  const
+[L0 2/59] #3 0xranx__OpenContext_src_core_store-native__vm_l1 status=ok truncated=False
+[L0 01] 0xranx__OpenContext_src_core_config__vm_l1 response=const path = require('path'); const fs = require('fs'); const os = require('os');  const DEFAULT_BASE_ROOT = path.join(os.homedir(), '.opencontext'); const BASE_ROOT = process.env.OPENCONTEXT_ROOT || DEFAULT_BASE_ROOT; const CONFIG_PATH = p
+[L0 3/59] #1 0xranx__OpenContext_src_core_config__vm_l1 status=ok truncated=False
+[L0 05] CrazyTim__spin-wheel_src_util__vm_l1 response=const getRandomInt = function(min, max) {   min = Math.ceil(min);   max = Math.floor(max);   return Math.floor(Math.random() * (max - min + 1)) + min; };  const getRandomFloat = function(min, max) {   return Math.random() * (max - min) + mi
+[L0 4/59] #5 CrazyTim__spin-wheel_src_util__vm_l1 status=ok truncated=False
+[L0 08] Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 response='use strict';  const _ = require('lodash');  class ApiConfig {   getCoreApiBaseUrl() {     return 'https://api.sandbox.midtrans.com';   }    getSnapApiBaseUrl() {     return 'https://app.sandbox.midtrans.com/snap/v1';   }    getIrisApiBaseU
+[L0 5/59] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 status=ok truncated=False
+[L0 09] Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 response='use strict';  const axios = require('axios'); const querystring = require('querystring'); const MidtransError = require('../work/Midtrans__midtrans-nodejs-client/lib/midtransError.js');  class HttpClient {   constructor() {}    request(axi
+[L0 6/59] #9 Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 status=ok truncated=False
+[L0 10] agent-sh__agentsys_lib_adapter-transforms__vm_l1 response=const discovery = (() => {   const fs = require('fs');   const path = require('path');    function loadDiscovery() {     const discoveryPath = path.join(__dirname, '..', 'work', 'agent-sh__agentsys', 'lib', 'discovery', 'index.js');     if
+[L0 7/59] #10 agent-sh__agentsys_lib_adapter-transforms__vm_l1 status=ok truncated=False
+[L0 12] agent-sh__agentsys_lib_collectors_index__vm_l1 response='use strict';  const github = require('../work/agent-sh__agentsys/lib/collectors/github.js'); const documentation = require('../work/agent-sh__agentsys/lib/collectors/documentation.js'); const codebase = require('../work/agent-sh__agentsys/
+[L0 8/59] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=ok truncated=False
+[L0 11] agent-sh__agentsys_lib_collectors_github__vm_l1 response='use strict';  const { execFileSync } = require('child_process');  const DEFAULT_OPTIONS = {   issueLimit: 100,   prLimit: 50,   milestoneLimit: 100,   timeout: 10000,   cwd: process.cwd() };  function execGh(args) {   return execFileSync('
+[L0 9/59] #11 agent-sh__agentsys_lib_collectors_github__vm_l1 status=ok truncated=False
+[L0 14] agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 response='use strict';  const DEFAULT_OPTIONS = {   sources: ['github', 'docs', 'codebase'],   depth: 'thorough',   issueLimit: 100,   prLimit: 50,   timeout: 30000 };  module.exports = {   DEFAULT_OPTIONS,   scanGitHubState: async () => {     throw
+[L0 10/59] #14 agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 status=ok truncated=False
+[L0 11/59] #17 depjs__dep_lib_install_installer_bin__vm_l1 status=request_error truncated=False
+[L0 13] agent-sh__agentsys_lib_discovery_index__vm_l1 response=/**  * Plugin Discovery Module  *  * Convention-based filesystem scanning to discover plugins, commands,  * agents, and skills. Replaces all hardcoded registration lists.  *  * Convention:  * - plugins/<name>/.claude-plugin/plugin.json -> p
+[L0 12/59] #13 agent-sh__agentsys_lib_discovery_index__vm_l1 status=ok truncated=False
+[L0 15] agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 response=const __commonJS = (callback, module) => {   return callback(module, module.exports); };  const require_agent_patterns = __commonJS((module, exports) => {   const agentPatterns = {     patterns: [       {         name: "role",         patte
+[L0 13/59] #15 agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 status=ok truncated=False
+[L0 19] depjs__dep_lib_run__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs'; import path2 from 'path'; import fs2 from 'fs';  const list_default = (dir) => {   return fs.readdirSync(dir); };  const pathKey = () => {   return 'PATH';
+[L0 14/59] #19 depjs__dep_lib_run__vm_l1 status=ok truncated=False
+[L0 18] depjs__dep_lib_lock_locker__vm_l1 response=import { writeFileSync } from 'fs'; import path from 'path';  const globalObject = typeof globalThis !== 'undefined' ? globalThis :   typeof global !== 'undefined' ? global :   typeof window !== 'undefined' ? window :   typeof self !== 'und
+[L0 15/59] #18 depjs__dep_lib_lock_locker__vm_l1 status=ok truncated=False
+[L0 20] depjs__dep_lib_utils_cmd-shim__vm_l1 response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  const shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/;  function repl
+[L0 16/59] #20 depjs__dep_lib_utils_cmd-shim__vm_l1 status=ok truncated=False
+[L0 22] dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 response=const crypto = require('crypto');  const BLOCK_SIZE = 4 * 1024 * 1024;  class DropboxContentHasher {   constructor() {     this._overallHasher = crypto.createHash('sha256');     this._blockHasher = crypto.createHash('sha256');     this._blo
+[L0 17/59] #22 dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 status=ok truncated=False
+[L0 21] depjs__dep_lib_utils_lifecycle__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  const pathKey = () => {   const env = process.env;   const isWindows = process.platform === 'win32';   const PATH = 'PATH';   const delimiter = path.delim
+[L0 18/59] #21 depjs__dep_lib_utils_lifecycle__vm_l1 status=ok truncated=False
+[L0 06] CrazyTim__spin-wheel_src_wheel__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : void 0; const moduleContext = globalObject.__module
+[L0 19/59] #6 CrazyTim__spin-wheel_src_wheel__vm_l1 status=ok truncated=False
+[L0 23] errsole__errsole_js_lib_main_logs_index__vm_l1 response='use strict';  const stream = require('stream'); const stripAnsi = require('strip-ansi'); const os = require('os');  const pid = process.pid; const isBun = typeof Bun !== 'undefined';  const LogLevel = {   INFO: 'INFO',   ERROR: 'ERROR' };
+[L0 20/59] #23 errsole__errsole_js_lib_main_logs_index__vm_l1 status=ok truncated=False
+[L0 27] ferrislucas__promptr_src_services_TemplateLoader__vm_l1 response=import fs from 'fs'; import { Liquid } from 'liquidjs'; import path from 'path';  class FileService {   static write(filePath, content) {     fs.writeFileSync(filePath, content);   }    static read(filePath) {     return fs.readFileSync(fil
+[L0 21/59] #27 ferrislucas__promptr_src_services_TemplateLoader__vm_l1 status=ok truncated=False
+[L0 28] iuccio__csvToJson_src_util_fileUtils__vm_l1 response='use strict';  const FileOperationError = class FileOperationError extends Error {   constructor(message) {     super(message);     this.name = 'FileOperationError';   } };  const fs = require('fs');  const ENCODED_FILE_ENCODINGS = new Set(
+[L0 22/59] #28 iuccio__csvToJson_src_util_fileUtils__vm_l1 status=ok truncated=False
+[L0 32] koalazak__dorita980_index__vm_l1 response='use strict';  const cloudV1 = require('../work/koalazak__dorita980/lib/v1/cloud.js'); const cloudV2 = require('../work/koalazak__dorita980/lib/v2/cloud.js'); const localV1 = require('../work/koalazak__dorita980/lib/v1/local.js'); const loc
+[L0 23/59] #32 koalazak__dorita980_index__vm_l1 status=ok truncated=False
+[L0 24] eslint__markdown_src_language_markdown-language__vm_l1 response=import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit'; import { fromMarkdown } from 'mdast-util-from-markdown'; import { frontmatterFromMarkdown } from 'mdast-util-frontmatter'; import { gfmF
+[L0 24/59] #24 eslint__markdown_src_language_markdown-language__vm_l1 status=ok truncated=False
+[L0 30] jonschlinkert__gray-matter_index__vm_l1 response='use strict';  const yaml = require('js-yaml');  const engines = {   yaml: {     parse: yaml.safeLoad.bind(yaml),     stringify: yaml.safeDump.bind(yaml)   },   json: {     parse: JSON.parse.bind(JSON),     stringify: function(obj, options)
+[L0 25/59] #30 jonschlinkert__gray-matter_index__vm_l1 status=ok truncated=False
+[L0 33] marp-team__marpit_src_helpers_inline_style__vm_l1 response=const __defProp = Object.defineProperty; const __getOwnPropDesc = Object.getOwnPropertyDescriptor; const __getOwnPropNames = Object.getOwnPropertyNames; const __hasOwnProp = Object.prototype.hasOwnProperty;  const __export = (target, all) =
+[L0 26/59] #33 marp-team__marpit_src_helpers_inline_style__vm_l1 status=ok truncated=False
+[L0 37] marp-team__marpit_src_markdown_directives_yaml__vm_l1 response=const jsYaml = require('js-yaml');  const yamlSpecialChars = "[\"'{|>~&*";  const globals = Object.assign(Object.create(null), {   headingDivider: (value) => value,   style: (value) => value,   theme: (key, value) => value,   lang: (value)
+[L0 27/59] #37 marp-team__marpit_src_markdown_directives_yaml__vm_l1 status=ok truncated=False
+[L0 34] marp-team__marpit_src_markdown_comment__vm_l1 response=const globals = Object.assign(Object.create(null), {   headingDivider: (value) => value,   style: (value) => value,   theme: (value, fallback) => value,   lang: (value) => value, });  const locals = Object.assign(Object.create(null), {   ba
+[L0 28/59] #34 marp-team__marpit_src_markdown_comment__vm_l1 status=ok truncated=False
+[L0 38] marp-team__marpit_src_markdown_header_and_footer__vm_l1 response=const plugin = require('../work/marp-team__marpit/src/plugin.js');  function wrapTokens(tokens, options = {}) {   const { header = '', footer = '' } = options;   if (!header && !footer) return tokens;   const wrapped = [];   if (header) {
+[L0 29/59] #38 marp-team__marpit_src_markdown_header_and_footer__vm_l1 status=ok truncated=False
+[L0 40] marp-team__marpit_src_markdown_slide__vm_l1 response=const __commonJS = (cb, mod) => function __require() {   return cb((mod = { exports: {} }).exports, mod), mod.exports; };  const require_plugin = __commonJS((exports, module) => {   "use strict";   module.exports = (md) => {     md.core.rul
+[L0 30/59] #40 marp-team__marpit_src_markdown_slide__vm_l1 status=ok truncated=False
+[L0 36] marp-team__marpit_src_markdown_directives_parse__vm_l1 response=const __create = Object.create; const __defProp = Object.defineProperty; const __getOwnPropDesc = Object.getOwnPropertyDescriptor; const __getOwnPropNames = Object.getOwnPropertyNames; const __getProtoOf = Object.getPrototypeOf; const __has
+[L0 31/59] #36 marp-team__marpit_src_markdown_directives_parse__vm_l1 status=ok truncated=False
+[L0 42] octokatherine__readme_so_components_RawPreview__vm_l1 response=const RawPreview = ({ code }) => {   return React.createElement("pre", null, code); };  export default RawPreview;
+[L0 32/59] #42 octokatherine__readme_so_components_RawPreview__vm_l1 status=ok truncated=False
+[L0 44] pchuri__confluence-cli_lib_analytics__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis :   typeof global !== 'undefined' ? global :   typeof window !== 'undefined' ? window :   typeof self !== 'undefined' ? self : void 0;  const moduleCache = globalObject.__m
+[L0 33/59] #44 pchuri__confluence-cli_lib_analytics__vm_l1 status=ok truncated=False
+[L0 43] pchuri__confluence-cli_bin_commands_export__vm_l1 response=const fs = require('fs'); const path = require('path'); const chalk = require('chalk'); const { sanitizeFilename } = require('../work/pchuri__confluence-cli/lib/file-utils.js');  const EXPORT_MARKER = '.confluence-export.json';  function wr
+[L0 34/59] #43 pchuri__confluence-cli_bin_commands_export__vm_l1 status=ok truncated=False
+[L0 47] posthtml__posthtml_lib_index__vm_l1 response=const posthtml = require('posthtml'); const { parser } = require('posthtml-parser'); const { render } = require('posthtml-render');  class PostHTML {   constructor(plugins) {     this.plugins = plugins || [];   }    use(plugin) {     this.p
+[L0 35/59] #47 posthtml__posthtml_lib_index__vm_l1 status=ok truncated=False
+[L0 45] pompelmi__pompelmi_packages_sveltekit_index__vm_l1 response='use strict';  const NodeFile = globalThis.File ?? require('node:buffer').File;  const SCAN_KEYS = ['host', 'port', 'socket', 'outer', 'retries', 'retryDelay'];  const { scanBuffer, Verdict } = require('pompelmi');  function buildScanOption
+[L0 36/59] #45 pompelmi__pompelmi_packages_sveltekit_index__vm_l1 status=ok truncated=False
+[L0 41] mtth__avsc_lib_utils__vm_l1 response='use strict';  const platform = (() => {   const hasBuffer = typeof Buffer === 'function';   const hasTextDecoder = typeof TextDecoder === 'function';   const hasTextEncoder = typeof TextEncoder === 'function';   return {     hasBuffer,
+[L0 37/59] #41 mtth__avsc_lib_utils__vm_l1 status=ok truncated=False
+[L0 49] protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 response=const SpringPresets = {   default: { mass: 1, tension: 170, friction: 26 },   gentle: { mass: 1, tension: 120, friction: 14 },   wobbly: { mass: 1, tension: 180, friction: 12 },   stiff: { mass: 1, tension: 210, friction: 20 },   slow: { ma
+[L0 38/59] #49 protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 status=ok truncated=False
+[L0 48] protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : typeof window !== 'undefined' ? window : void 0; const moduleContext = globalObject['vm_0x91
+[L0 39/59] #48 protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 status=ok truncated=False
+[L0 50] protectwise__troika_packages_troika-animation_src_Tween__vm_l1 response=const __defProp = Object.defineProperty; const __getOwnPropDesc = Object.getOwnPropertyDescriptor; const __getOwnPropNames = Object.getOwnPropertyNames; const __hasOwnProp = Object.prototype.hasOwnProperty; const __export = (target, all) =>
+[L0 40/59] #50 protectwise__troika_packages_troika-animation_src_Tween__vm_l1 status=ok truncated=False
+[L0 52] repplus__rep-chrome_js_core_utils_dom__vm_l1 response=const escapeHtml = (str) => {   return String(str)     .replace(/&/g, '&amp;')     .replace(/</g, '&lt;')     .replace(/>/g, '&gt;')     .replace(/"/g, '&quot;')     .replace(/'/g, '&#39;'); };  const escapeCsvField = (field) => {   if (fie
+[L0 41/59] #52 repplus__rep-chrome_js_core_utils_dom__vm_l1 status=ok truncated=False
+[L0 54] ryanlelek__Raneto_app_functions_getFilepath__vm_l1 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  const invalidChars = '&\'"/><';  function sanitizer(input) {   return sanitizeFilename(input); }
+[L0 42/59] #54 ryanlelek__Raneto_app_functions_getFilepath__vm_l1 status=ok truncated=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename'; import fs2 from 'fs-extra';  const invalidChars = '&\'"\\/><';  function sanitizer(input) {   retu
+[L0 43/59] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=ok truncated=False
+[L0 57] sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 response='use strict';  const inherits = require('inherits'); const EventEmitter = require('events').EventEmitter; const EventSourceDriver = require('eventsource');  let debug = function () {}; if (process.env.NODE_ENV !== 'production') {   debug =
+[L0 44/59] #57 sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 status=ok truncated=False
+[L0 53] repplus__rep-chrome_js_core_utils_misc__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis :   typeof window !== 'undefined' ? window :   typeof self !== 'undefined' ? self :   typeof global !== 'undefined' ? global : undefined;  const moduleContext = globalObjec
+[L0 45/59] #53 repplus__rep-chrome_js_core_utils_misc__vm_l1 status=ok truncated=False
+[L0 51] repplus__rep-chrome_js_core_state_index__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : typeof global !== 'undefined' ? global : void 0; const moduleContext = globalObject['vm_0x17
+[L0 46/59] #51 repplus__rep-chrome_js_core_state_index__vm_l1 status=ok truncated=False
+[L0 59] sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 response='use strict';  const EventEmitter = require('events').EventEmitter; const inherits = require('inherits');  function XhrReceiver(url, AjaxObject) {   const that = this;   debug('XhrReceiver', url);    this.xo = new AjaxObject('POST', url, nu
+[L0 47/59] #59 sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 status=ok truncated=False
+[L0 60] sockjs__sockjs-client_lib_utils_event__vm_l1 response='use strict';  var __commonJS = (callback, module) => {   return callback(module, module.exports); };  var require_random = __commonJS({   '../work/sockjs__sockjs-client/lib/utils/random.js'(module, exports) {     'use strict';     module.e
+[L0 48/59] #60 sockjs__sockjs-client_lib_utils_event__vm_l1 status=ok truncated=False
+[L0 58] sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 response='use strict';  const utils = require('./utils/iframe'); const random = require('./utils/random'); const browser = require('./utils/browser'); const urlUtils = require('./utils/url'); const inherits = require('inherits'); const EventEmitter
+[L0 49/59] #58 sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 status=ok truncated=False
+[L0 63] websockets__ws_lib_buffer-util__vm_l1 response='use strict';  const EMPTY_BUFFER = Buffer.alloc(0);  const FastBuffer = Buffer[Symbol.species];  function concat(list, totalLength) {   if (totalLength === undefined) {     totalLength = 0;     for (const buf of list) {       totalLength +
+[L0 50/59] #63 websockets__ws_lib_buffer-util__vm_l1 status=ok truncated=False
+[L0 64] websockets__ws_lib_extension__vm_l1 response='use strict';  const tokenChars = [   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0,   1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0,   0,
+[L0 51/59] #64 websockets__ws_lib_extension__vm_l1 status=ok truncated=False
+[L0 61] sonnyp__aria2_js_src_Aria2__vm_l1 response=const vm_0x2ce27c_8b4eb9 = (() => {   const g = typeof globalThis !== 'undefined' ? globalThis :     typeof window !== 'undefined' ? window :     typeof self !== 'undefined' ? self :     typeof global !== 'undefined' ? global : void 0;   re
+[L0 52/59] #61 sonnyp__aria2_js_src_Aria2__vm_l1 status=ok truncated=False
+[L0 67] websockets__ws_lib_stream__vm_l1 response='use strict';  const { Duplex } = require('stream');  function emitClose(stream) {   if (stream.listenerCount('close') > 0) {     stream.emit('close');   } }  function duplexOnEnd() {   if (!this.destroyed && this._writableState && this._wr
+[L0 53/59] #67 websockets__ws_lib_stream__vm_l1 status=ok truncated=False
+[L0 66] websockets__ws_lib_sender__vm_l1 response='use strict';  const NOOP = () => {};  const kWebSocket = Symbol('websocket');  const EMPTY_BUFFER = Buffer.alloc(0);  const kByteLength = Symbol('kByteLength');  const maskBuffer = Buffer.alloc(4);  const RANDOM_POOL_SIZE = 8 * 1024;  let
+[L0 54/59] #66 websockets__ws_lib_sender__vm_l1 status=ok truncated=False
+[L0 65] websockets__ws_lib_permessage-deflate__vm_l1 response='use strict';  const zlib = require('zlib'); const bufferUtil = require('../work/websockets__ws/lib/buffer-util.js'); const Limiter = require('../work/websockets__ws/lib/limiter.js'); const { kStatusCode } = require('../work/websockets__ws/
+[L0 55/59] #65 websockets__ws_lib_permessage-deflate__vm_l1 status=ok truncated=False
+[L0 68] websockets__ws_lib_subprotocol__vm_l1 response='use strict';  var __commonJS = (callback, module) => {   return (function (thisArg, args, target, index, bytecode, newTarget, a, b, c) {     return callback.call(thisArg, module, exports, require);   })(this, undefined, undefined, 0, [call
+[L0 56/59] #68 websockets__ws_lib_subprotocol__vm_l1 status=ok truncated=False
+[L0 69] websockets__ws_lib_validation__vm_l1 response='use strict';  const tokenChars = [   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0,   1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0,   0,
+[L0 57/59] #69 websockets__ws_lib_validation__vm_l1 status=ok truncated=False
+[L0 04] CrazyTim__spin-wheel_src_item__vm_l1 response=const globalObject = typeof globalThis !== 'undefined' ? globalThis :   typeof global !== 'undefined' ? global :   typeof self !== 'undefined' ? self :   typeof window !== 'undefined' ? window : void 0;  const moduleContext = globalObject['
+[L0 58/59] #4 CrazyTim__spin-wheel_src_item__vm_l1 status=ok truncated=False
+[L0 35] marp-team__marpit_src_markdown_directives_apply__vm_l1 response=const __commonJS = (cb, mod) => function __require() {   return cb((mod = { exports: {} }).exports, mod), mod.exports; };  const require_plugin = __commonJS((exports, module) => {   "use strict";   module.exports = (marpit) => {     marpit.
+[L0 59/59] #35 marp-team__marpit_src_markdown_directives_apply__vm_l1 status=ok truncated=False
+L0 complete: wrote 59 prediction(s) to /work/benchmark/results/L0_deepseek_vm/predictions.jsonl
+=== L0 DeepSeek VM done exit:0 2026-09-18T06:47:40+00:00 ===
+=== retry TPM-failed VM sample start 2026-09-18T06:48:22+00:00 ===
+L0: 69 builds, 1 pending, workers=1, provider=sophnet, model=DeepSeek-V4-Pro-0813, dry_run=False
+[L0 17] depjs__dep_lib_install_installer_bin__vm_l1 response=const fs = require('fs'); const path = require('path'); const { chmod, mkdir, readFile, stat, unlink, writeFile } = require('fs/promises'); const { dirname, relative } = require('path');  const shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-
+[L0 1/1] #17 depjs__dep_lib_install_installer_bin__vm_l1 status=ok truncated=False
+L0 complete: wrote 1 prediction(s) to /work/benchmark/results/L0_deepseek_vm/predictions.jsonl
+=== retry done exit:0 2026-09-18T06:48:31+00:00 ===

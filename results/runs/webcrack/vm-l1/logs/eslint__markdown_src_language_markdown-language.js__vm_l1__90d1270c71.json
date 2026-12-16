@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71",
+  "sample_id": "adb-031",
+  "candidate_path": "outputs/eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71.mjs",
+  "candidate_sha256": "d3871e9c56b169786b9e1a0611e5053f310b6e0650a3508dbd51affe3801a339",
+  "subject_id": "eslint__markdown::src/language/markdown-language.js",
+  "build_id": "eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.7196,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 247425,
+    "output_chars": 375284,
+    "milliseconds": 14165.956,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

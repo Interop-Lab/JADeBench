@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad",
+  "sample_id": "adb-039",
+  "candidate_path": "outputs/jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad.cjs",
+  "candidate_sha256": "e3b086fc347a969c050839f83c5bc02875e89a8a30e37df75f9b6105383ac3d4",
+  "subject_id": "jonschlinkert__gray-matter::index.js",
+  "build_id": "jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.3132,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 91801,
+    "output_chars": 13647,
+    "milliseconds": 3136.738,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

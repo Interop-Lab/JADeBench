@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476",
+  "sample_id": "adb-050",
+  "candidate_path": "outputs/metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476.cjs",
+  "candidate_sha256": "3a383638e6684b274dc6180b9c6850d4d4da8fc9646f25636980ba2954e1c258",
+  "subject_id": "metalsmith__metalsmith::lib/debug.js",
+  "build_id": "metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.8618,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 237650,
+    "output_chars": 364492,
+    "milliseconds": 14123.575,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

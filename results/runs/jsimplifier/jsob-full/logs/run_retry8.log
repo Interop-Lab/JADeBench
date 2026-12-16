@@ -1,0 +1,11 @@
+jsimplifier: 103 builds in corpus, 7 skipped, 95 already done, 8 to run
+output: /work/benchmark/results/jsimplifier/jsob_corpus_full
+[1/8] 0xranx__OpenContext_src_core_store-native.js__javascript__full__2cbde2e788 ok
+[2/8] agent-sh__agentsys_lib_collectors_github.js__javascript__full__7add476581 ok
+[3/8] errsole__errsole.js_lib_main_logs_index.js__javascript__full__ce88f0f991 ok
+[4/8] CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5 ok
+[5/8] mapbox__pbf_index.js__javascript__full__9f8e995e7e ok
+[6/8] agent-sh__agentsys_bin_dev-cli.js__javascript__full__e4b945051f ok
+[7/8] cli-table__cli-table3_src_table.js__javascript__full__a166226d13 ok
+[8/8] pchuri__confluence-cli_lib_macro-converter.js__javascript__full__31380d675c ok
+finished: 8 ok, 0 failed

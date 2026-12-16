@@ -49,6 +49,7 @@ license-attributed 93-subject paired dataset under `benchmark/realworld93`.
 The fully materialized CodeNet100 data is a historical reference archive,
 not an addition to that denominator or the paper's fixed 93-program RQ1 cohort.
 
-Never publish credentials, logs, transcripts, temporary checkpoints, package
+Never publish credentials, raw logs, raw transcripts, temporary checkpoints, package
 environments, provider request identifiers, or machine-specific absolute paths
-as an artifact.
+as an artifact. See [run logs](../results/README.md#run-logs) for the fields
+released after redaction and how to verify them.

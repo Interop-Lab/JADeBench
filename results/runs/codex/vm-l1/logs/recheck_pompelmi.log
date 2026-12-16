@@ -1,0 +1,3 @@
+1 prediction(s): 1 to score, 0 already in results/codex_results/vm/recheck_pompelmi_score.jsonl
+[1/1] ~openai/gpt-sol-latest@codex.pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd  status=ok syntax=1 exec=0.0 sim=0.669864
+wrote 1 score(s) to results/codex_results/vm/recheck_pompelmi_score.jsonl

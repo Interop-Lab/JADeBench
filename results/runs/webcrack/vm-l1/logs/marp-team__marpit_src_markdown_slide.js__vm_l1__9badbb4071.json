@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071",
+  "sample_id": "adb-049",
+  "candidate_path": "outputs/marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071.cjs",
+  "candidate_sha256": "a01cbf29b89bb09ac750e44f44d0ebc55b5a31dca3e211c1933136552faf791d",
+  "subject_id": "marp-team__marpit::src/markdown/slide.js",
+  "build_id": "marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 16.3166,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 235494,
+    "output_chars": 363350,
+    "milliseconds": 15757.183,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

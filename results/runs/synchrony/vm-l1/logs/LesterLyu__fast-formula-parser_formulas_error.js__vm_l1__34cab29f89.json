@@ -1,0 +1,29 @@
+{
+  "prediction_id": "synchrony@S1.LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89",
+  "sample_id": "adb-007",
+  "candidate_path": "outputs/LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89.cjs",
+  "candidate_sha256": "b4beddb978f55ac7b52f2836c33a15dd358ce6fe88680f6401fe7e34085669f2",
+  "subject_id": "LesterLyu__fast-formula-parser::formulas/error.js",
+  "build_id": "LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89",
+  "tool": "synchrony",
+  "version": "2.4.6",
+  "ok": true,
+  "seconds": 172.6055,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "synchrony",
+    "version": "2.4.6",
+    "input_chars": 246239,
+    "output_chars": 444634,
+    "milliseconds": 172347.019,
+    "detail": {
+      "stdout": "Running Simplify transformer\nRunning MemberExpressionCleaner transformer\nRunning LiteralMap transformer\nRunning DeadCode transformer\nRunning Demangle transformer\nRunning StringDecoder transformer\nFound string array at vm_0x2eff # 231\nshifted = 0 arrays = 1\nRunning Simplify transformer\nRunning MemberExpressionCleaner transformer\nRunning Desequence transformer\nRunning ControlFlow transformer\n_0x43893e._0x47c557 = Identifier\n_0x14e143._0x242fd9 = Literal\n_0x6c9c4d._0x546ccc = Identifier\n_0x520243._0x32083d = Literal\n_0xecdc93._0x1e1f3b = Identifier\n_0x54f592._0x398c11 = Identifier\n_0x201212._0x36cc23 = ArrayExpression\nRunning Desequence transformer\nRunning MemberExpressionCleaner transformer\nRunning Simplify transformer\nRunning DeadCode transformer\nRunning Simplify transformer\nRunning DeadCode transformer",
+      "stderr": "icalExpression (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:376:5)\nCaught an error while attempting to run AST visitor!\n\nnode = Node {\n  type: 'ExpressionStatement',\n  start: 26,\n  end: 710,\n  range: [ 26, 710 ],\n  expression: Node {\n    type: 'CallExpression',\n    start: 27,\n    end: 708,\n    range: [ 27, 708 ],\n    callee: Node {\n      type: 'FunctionExpression',\n      start: 27,\n      end: 689,\n      range: [Array],\n      id: null,\n      expression: false,\n      generator: false,\n      async: false,\n      params: [Array],\n      body: [Node]\n    },\n    arguments: [ [Node], [Node] ],\n    optional: false\n  }\n} \nerr = Error: Push/shift calculation failed (iter=463>maxLoops=462)\n    at calcShift (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:15832)\n    at r (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23518)\n    at ExpressionStatement (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23851)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:147)\n    at Object.skipThrough (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:186:39)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at base.Program.base.BlockStatement.base.StaticBlock (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:198:7)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at m (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:22)\n    at ye.shiftFinder (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23610)",
+      "emitted_file": "subject.cleaned.cjs",
+      "source_type": "script"
+    }
+  }
+}

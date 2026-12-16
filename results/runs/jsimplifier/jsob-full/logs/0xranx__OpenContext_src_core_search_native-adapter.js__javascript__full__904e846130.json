@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130",
+  "sample_id": "adb-002",
+  "candidate_path": "outputs/0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130.cjs",
+  "candidate_sha256": "6035fd8884f0aa43c9ec468bfa0ea985195e82ec85f9bab0d6739ee3e34d7777",
+  "subject_id": "0xranx__OpenContext::src/core/search/native-adapter.js",
+  "build_id": "0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 2.8005,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130/deobfuscated_0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130.cjs\n",
+  "stderr_tail": "webcrack processing error: Unexpected token (1212:24)\n"
+}

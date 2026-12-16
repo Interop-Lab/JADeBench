@@ -1,0 +1,1907 @@
+kimi: 94 builds, 94 pending, workers=5, dry_run=False
+[kimi] start #1 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee timeout=1800s
+[kimi] restored checkpoint Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee: answer.js
+[kimi] start #3 gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 timeout=1800s
+[kimi] start #5 sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e timeout=1800s
+[kimi] start #4 pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 timeout=1800s
+[kimi] start #2 ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 timeout=1800s
+[kimi] restored checkpoint gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2: answer.js
+[kimi] restored checkpoint sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e: answer.js
+[kimi] restored checkpoint ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128: answer.js
+[kimi] restored checkpoint pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2: answer.js
+[kimi] launching Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 10s / 1800s (quiet 2s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 10s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 10s / 1800s (quiet 2s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 10s / 1800s (quiet 1s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 10s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 20s / 1800s (quiet 5s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 20s / 1800s (quiet 5s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 20s / 1800s (quiet 4s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 20s / 1800s (quiet 7s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 20s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 30s / 1800s (quiet 7s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 30s / 1800s (quiet 5s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 30s / 1800s (quiet 6s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 30s / 1800s (quiet 9s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 30s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 40s / 1800s (quiet 0s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 40s / 1800s (quiet 15s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 40s / 1800s (quiet 16s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 40s / 1800s (quiet 1s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 50s / 1800s (quiet 10s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 50s / 1800s (quiet 6s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 50s / 1800s (quiet 6s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 50s / 1800s (quiet 11s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 50s / 1800s (quiet 11s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 60s / 1800s (quiet 20s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 60s / 1800s (quiet 16s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 60s / 1800s (quiet 16s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 60s / 1800s (quiet 21s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 60s / 1800s (quiet 21s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 70s / 1800s (quiet 30s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 70s / 1800s (quiet 26s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 70s / 1800s (quiet 26s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 70s / 1800s (quiet 31s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 80s / 1800s (quiet 0s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 80s / 1800s (quiet 36s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 80s / 1800s (quiet 1s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 80s / 1800s (quiet 4s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 80s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 90s / 1800s (quiet 10s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 90s / 1800s (quiet 9s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 90s / 1800s (quiet 11s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 90s / 1800s (quiet 14s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 90s / 1800s (quiet 11s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 100s / 1800s (quiet 20s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 100s / 1800s (quiet 19s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 100s / 1800s (quiet 24s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 100s / 1800s (quiet 21s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 100s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 110s / 1800s (quiet 30s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 110s / 1800s (quiet 29s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 110s / 1800s (quiet 1s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 110s / 1800s (quiet 31s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 110s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 120s / 1800s (quiet 7s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 120s / 1800s (quiet 5s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 120s / 1800s (quiet 11s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 120s / 1800s (quiet 2s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 120s / 1800s (quiet 2s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 130s / 1800s (quiet 17s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 130s / 1800s (quiet 15s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 130s / 1800s (quiet 21s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 130s / 1800s (quiet 12s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 130s / 1800s (quiet 12s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee still running 140s / 1800s (quiet 27s, last other)
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 140s / 1800s (quiet 25s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e still running 140s / 1800s (quiet 31s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 140s / 1800s (quiet 22s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 140s / 1800s (quiet 22s, last other)
+[kimi 1/94] #5 sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e status=empty_response source=input_fallback
+[kimi] start #6 depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 timeout=1800s
+[kimi] restored checkpoint depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41: answer.js
+[kimi] launching depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 2/94] #1 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee status=empty_response source=input_fallback
+[kimi] start #7 websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 timeout=1800s
+[kimi] restored checkpoint websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0: answer.js
+[kimi] launching websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 still running 150s / 1800s (quiet 35s, last other)
+[kimi] pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 still running 150s / 1800s (quiet 32s, last other)
+[kimi] ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 still running 150s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi 3/94] #3 gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 status=empty_response source=input_fallback
+[kimi] start #8 Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f timeout=1800s
+[kimi] restored checkpoint Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f: answer.js
+[kimi] launching Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 4/94] #4 pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 status=empty_response source=input_fallback
+[kimi] start #9 ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 timeout=1800s
+[kimi] restored checkpoint ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4: answer.js
+[kimi] launching ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 10s / 1800s (quiet 3s, last other)
+[kimi 5/94] #2 ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 status=empty_response source=input_fallback
+[kimi] start #10 websockets__ws_lib_validation.js__vm_l1__b461670fdf timeout=1800s
+[kimi] restored checkpoint websockets__ws_lib_validation.js__vm_l1__b461670fdf: answer.js
+[kimi] launching websockets__ws_lib_validation.js__vm_l1__b461670fdf model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 10s / 1800s (quiet 2s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 10s / 1800s (quiet 2s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 20s / 1800s (quiet 9s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 10s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 20s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 20s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 20s / 1800s (quiet 7s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 30s / 1800s (quiet 9s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 20s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 30s / 1800s (quiet 10s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 30s / 1800s (quiet 9s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 30s / 1800s (quiet 8s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 40s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 50s / 1800s (quiet 10s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 40s / 1800s (quiet 1s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 50s / 1800s (quiet 11s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 50s / 1800s (quiet 10s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 50s / 1800s (quiet 12s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 60s / 1800s (quiet 20s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 50s / 1800s (quiet 11s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 60s / 1800s (quiet 21s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 60s / 1800s (quiet 20s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 60s / 1800s (quiet 22s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 70s / 1800s (quiet 30s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 60s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 70s / 1800s (quiet 31s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 70s / 1800s (quiet 30s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 70s / 1800s (quiet 32s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 80s / 1800s (quiet 8s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 80s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 80s / 1800s (quiet 6s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 80s / 1800s (quiet 5s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 90s / 1800s (quiet 18s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 80s / 1800s (quiet 3s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 90s / 1800s (quiet 13s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 90s / 1800s (quiet 16s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 90s / 1800s (quiet 15s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 100s / 1800s (quiet 28s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 90s / 1800s (quiet 13s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 100s / 1800s (quiet 24s, last other)
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 100s / 1800s (quiet 26s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 100s / 1800s (quiet 25s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 110s / 1800s (quiet 4s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 100s / 1800s (quiet 23s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 110s / 1800s (quiet 34s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 110s / 1800s (quiet 1s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 110s / 1800s (quiet 35s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 120s / 1800s (quiet 14s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 110s / 1800s (quiet 33s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 120s / 1800s (quiet 10s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 120s / 1800s (quiet 11s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 120s / 1800s (quiet 7s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 130s / 1800s (quiet 24s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 120s / 1800s (quiet 7s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 130s / 1800s (quiet 20s, last other)
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 130s / 1800s (quiet 21s, last other)
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 130s / 1800s (quiet 17s, last other)
+[kimi] depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 still running 140s / 1800s (quiet 34s, last other)
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 130s / 1800s (quiet 17s, last other)
+[kimi] websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 still running 140s / 1800s (quiet 30s, last other)
+[kimi 6/94] #6 depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 status=empty_response source=input_fallback
+[kimi] start #11 octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00: answer.js
+[kimi] launching octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f still running 140s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 still running 140s / 1800s (quiet 27s, last other)
+[kimi 7/94] #7 websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 status=empty_response source=input_fallback
+[kimi] start #12 marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded: answer.js
+[kimi] launching marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] websockets__ws_lib_validation.js__vm_l1__b461670fdf still running 140s / 1800s (quiet 27s, last other)
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 8/94] #8 Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f status=empty_response source=input_fallback
+[kimi] start #13 ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 timeout=1800s
+[kimi] restored checkpoint ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862: answer.js
+[kimi] launching ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi 9/94] #9 ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 status=empty_response source=input_fallback
+[kimi] turn.step.retrying[kimi] start #14 octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 timeout=1800s
+
+[kimi] restored checkpoint octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983: answer.js
+[kimi] launching octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi 10/94] #10 websockets__ws_lib_validation.js__vm_l1__b461670fdf status=empty_response source=input_fallback
+[kimi] start #15 errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e: answer.js
+[kimi] turn.step.retrying
+[kimi] launching errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 10s / 1800s (quiet 4s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 10s / 1800s (quiet 3s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 20s / 1800s (quiet 0s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 30s / 1800s (quiet 9s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 20s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 30s / 1800s (quiet 11s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 30s / 1800s (quiet 10s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 30s / 1800s (quiet 10s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 40s / 1800s (quiet 3s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 50s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 40s / 1800s (quiet 0s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 50s / 1800s (quiet 11s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 50s / 1800s (quiet 13s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 60s / 1800s (quiet 20s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 50s / 1800s (quiet 11s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 50s / 1800s (quiet 10s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 60s / 1800s (quiet 21s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 60s / 1800s (quiet 23s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 70s / 1800s (quiet 30s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 60s / 1800s (quiet 21s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 60s / 1800s (quiet 20s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 70s / 1800s (quiet 33s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 80s / 1800s (quiet 2s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 70s / 1800s (quiet 31s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 70s / 1800s (quiet 30s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 80s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 80s / 1800s (quiet 4s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 90s / 1800s (quiet 12s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 80s / 1800s (quiet 3s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 80s / 1800s (quiet 7s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 90s / 1800s (quiet 17s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 90s / 1800s (quiet 14s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 100s / 1800s (quiet 22s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 90s / 1800s (quiet 13s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 90s / 1800s (quiet 17s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 100s / 1800s (quiet 27s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 100s / 1800s (quiet 24s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 110s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 100s / 1800s (quiet 23s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 100s / 1800s (quiet 27s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 110s / 1800s (quiet 37s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 110s / 1800s (quiet 34s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 120s / 1800s (quiet 10s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 110s / 1800s (quiet 33s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 110s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 120s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 120s / 1800s (quiet 6s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 130s / 1800s (quiet 20s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 120s / 1800s (quiet 6s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 120s / 1800s (quiet 11s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 130s / 1800s (quiet 18s, last other)
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 130s / 1800s (quiet 16s, last other)
+[kimi] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 still running 140s / 1800s (quiet 30s, last other)
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 130s / 1800s (quiet 16s, last other)
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 130s / 1800s (quiet 21s, last other)
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 140s / 1800s (quiet 28s, last other)
+[kimi 11/94] #11 octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 status=empty_response source=input_fallback
+[kimi] start #16 protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 timeout=1800s
+[kimi] restored checkpoint protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8: answer.js
+[kimi] launching protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 still running 140s / 1800s (quiet 26s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 140s / 1800s (quiet 26s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e still running 140s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded still running 150s / 1800s (quiet 38s, last other)
+[kimi 12/94] #15 errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e status=empty_response source=input_fallback
+[kimi] start #17 octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4: answer.js
+[kimi] launching octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 13/94] #12 marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded status=empty_response source=input_fallback
+[kimi] start #18 octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4: answer.js
+[kimi] launching octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 14/94] #13 ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 status=empty_response source=input_fallback
+[kimi] start #19 pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad timeout=1800s
+[kimi] restored checkpoint pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad: answer.js
+[kimi] launching pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 10s / 1800s (quiet 4s, last other)
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 still running 150s / 1800s (quiet 36s, last other)
+[kimi] turn.step.retrying
+[kimi 15/94] #14 octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 status=empty_response source=input_fallback
+[kimi] start #20 depjs__dep_lib_run.js__vm_l1__115c01fd09 timeout=1800s
+[kimi] restored checkpoint depjs__dep_lib_run.js__vm_l1__115c01fd09: answer.js
+[kimi] launching depjs__dep_lib_run.js__vm_l1__115c01fd09 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 10s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 20s / 1800s (quiet 7s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 30s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 20s / 1800s (quiet 0s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 30s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 30s / 1800s (quiet 10s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 30s / 1800s (quiet 9s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 40s / 1800s (quiet 2s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 40s / 1800s (quiet 18s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 40s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 40s / 1800s (quiet 1s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 50s / 1800s (quiet 12s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 40s / 1800s (quiet 4s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 50s / 1800s (quiet 9s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 50s / 1800s (quiet 13s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 50s / 1800s (quiet 11s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 60s / 1800s (quiet 22s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 50s / 1800s (quiet 14s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 60s / 1800s (quiet 19s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 60s / 1800s (quiet 23s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 60s / 1800s (quiet 21s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 70s / 1800s (quiet 32s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 60s / 1800s (quiet 24s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 70s / 1800s (quiet 29s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 70s / 1800s (quiet 1s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 70s / 1800s (quiet 31s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 80s / 1800s (quiet 5s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 70s / 1800s (quiet 1s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 80s / 1800s (quiet 6s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 80s / 1800s (quiet 11s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 80s / 1800s (quiet 8s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 90s / 1800s (quiet 15s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 80s / 1800s (quiet 11s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 90s / 1800s (quiet 16s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 90s / 1800s (quiet 21s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 90s / 1800s (quiet 18s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 100s / 1800s (quiet 25s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 90s / 1800s (quiet 21s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 100s / 1800s (quiet 26s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 100s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 100s / 1800s (quiet 28s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 110s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 100s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 110s / 1800s (quiet 3s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 110s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 110s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 120s / 1800s (quiet 11s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 110s / 1800s (quiet 4s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 120s / 1800s (quiet 13s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 120s / 1800s (quiet 14s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 120s / 1800s (quiet 11s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 130s / 1800s (quiet 21s, last other)
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 120s / 1800s (quiet 14s, last other)
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 130s / 1800s (quiet 23s, last other)
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 130s / 1800s (quiet 24s, last other)
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 130s / 1800s (quiet 21s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 still running 140s / 1800s (quiet 31s, last other)
+[kimi 16/94] #16 protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 status=empty_response source=input_fallback
+[kimi] start #21 websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e timeout=1800s
+[kimi] restored checkpoint websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e: answer.js
+[kimi] launching websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] depjs__dep_lib_run.js__vm_l1__115c01fd09 still running 130s / 1800s (quiet 24s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 still running 140s / 1800s (quiet 33s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 still running 140s / 1800s (quiet 34s, last other)
+[kimi 17/94] #17 octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 status=empty_response source=input_fallback
+[kimi] start #22 repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 timeout=1800s
+[kimi] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad still running 140s / 1800s (quiet 31s, last other)
+[kimi] restored checkpoint repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35: answer.js
+[kimi] launching repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi 18/94] #18 octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 status=empty_response source=input_fallback
+[kimi] start #23 marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 timeout=1800s
+[kimi] system.version
+[kimi] restored checkpoint marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071: answer.js
+[kimi] launching marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi 19/94] #19 pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad status=empty_response source=input_fallback
+[kimi] start #24 depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 timeout=1800s
+[kimi] restored checkpoint depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7: answer.js
+[kimi] launching depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 20/94] #20 depjs__dep_lib_run.js__vm_l1__115c01fd09 status=empty_response source=input_fallback
+[kimi] start #25 depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 timeout=1800s
+[kimi] restored checkpoint depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63: answer.js
+[kimi] launching depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 20s / 1800s (quiet 0s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 20s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 20s / 1800s (quiet 0s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 30s / 1800s (quiet 10s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 30s / 1800s (quiet 10s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 30s / 1800s (quiet 10s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 40s / 1800s (quiet 3s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 40s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 40s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 40s / 1800s (quiet 1s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 50s / 1800s (quiet 13s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 40s / 1800s (quiet 2s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 50s / 1800s (quiet 13s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 50s / 1800s (quiet 12s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 50s / 1800s (quiet 11s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 60s / 1800s (quiet 23s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 50s / 1800s (quiet 12s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 60s / 1800s (quiet 23s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 60s / 1800s (quiet 22s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 60s / 1800s (quiet 21s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 70s / 1800s (quiet 33s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 60s / 1800s (quiet 22s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 70s / 1800s (quiet 33s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 70s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 70s / 1800s (quiet 31s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 80s / 1800s (quiet 6s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 70s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 80s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 80s / 1800s (quiet 2s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 80s / 1800s (quiet 6s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 90s / 1800s (quiet 16s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 80s / 1800s (quiet 5s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 90s / 1800s (quiet 17s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 90s / 1800s (quiet 12s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 90s / 1800s (quiet 16s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 100s / 1800s (quiet 26s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 90s / 1800s (quiet 15s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 100s / 1800s (quiet 27s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 100s / 1800s (quiet 22s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 100s / 1800s (quiet 26s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 110s / 1800s (quiet 0s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 100s / 1800s (quiet 25s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 110s / 1800s (quiet 37s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 110s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 110s / 1800s (quiet 0s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 120s / 1800s (quiet 10s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 110s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 120s / 1800s (quiet 9s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 120s / 1800s (quiet 10s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 120s / 1800s (quiet 10s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 130s / 1800s (quiet 20s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 120s / 1800s (quiet 10s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 130s / 1800s (quiet 19s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 130s / 1800s (quiet 20s, last other)
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 130s / 1800s (quiet 20s, last other)
+[kimi] websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e still running 140s / 1800s (quiet 30s, last other)
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 130s / 1800s (quiet 20s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 still running 140s / 1800s (quiet 29s, last other)
+[kimi] marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 still running 140s / 1800s (quiet 30s, last other)
+[kimi 21/94] #21 websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e status=empty_response source=input_fallback
+[kimi] start #26 doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 timeout=1800s
+[kimi] restored checkpoint doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9: answer.js
+[kimi 22/94] #22 repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 status=empty_response source=input_fallback
+[kimi] start #27 marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 timeout=1800s
+[kimi] launching doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102: answer.js
+[kimi] depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 still running 140s / 1800s (quiet 30s, last other)
+[kimi] launching marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 still running 140s / 1800s (quiet 30s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 23/94] #24 depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 status=empty_response source=input_fallback
+[kimi] start #28 dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 timeout=1800s
+[kimi] restored checkpoint dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3: answer.js
+[kimi] launching dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi 24/94] #23 marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 status=empty_response source=input_fallback
+[kimi] start #29 octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c: answer.js
+[kimi] launching octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 25/94] #25 depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 status=empty_response source=input_fallback
+[kimi] start #30 posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 timeout=1800s
+[kimi] restored checkpoint posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7: answer.js
+[kimi] launching posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 10s / 1800s (quiet 3s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 20s / 1800s (quiet 0s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 20s / 1800s (quiet 0s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 20s / 1800s (quiet 1s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 30s / 1800s (quiet 10s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 30s / 1800s (quiet 9s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 30s / 1800s (quiet 10s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 30s / 1800s (quiet 11s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 40s / 1800s (quiet 2s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 40s / 1800s (quiet 1s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 40s / 1800s (quiet 4s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 50s / 1800s (quiet 12s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 50s / 1800s (quiet 9s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 50s / 1800s (quiet 11s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 50s / 1800s (quiet 11s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 50s / 1800s (quiet 14s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 60s / 1800s (quiet 22s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 60s / 1800s (quiet 19s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 60s / 1800s (quiet 21s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 60s / 1800s (quiet 21s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 60s / 1800s (quiet 24s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 70s / 1800s (quiet 32s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 70s / 1800s (quiet 29s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 70s / 1800s (quiet 31s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 70s / 1800s (quiet 1s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 80s / 1800s (quiet 3s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 80s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 80s / 1800s (quiet 2s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 80s / 1800s (quiet 3s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 80s / 1800s (quiet 11s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 90s / 1800s (quiet 13s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 90s / 1800s (quiet 13s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 90s / 1800s (quiet 12s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 90s / 1800s (quiet 13s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 90s / 1800s (quiet 21s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 100s / 1800s (quiet 23s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 100s / 1800s (quiet 23s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 100s / 1800s (quiet 22s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 100s / 1800s (quiet 23s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 100s / 1800s (quiet 31s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 110s / 1800s (quiet 33s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 110s / 1800s (quiet 33s, last other)
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 110s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 110s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 110s / 1800s (quiet 3s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 120s / 1800s (quiet 6s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 120s / 1800s (quiet 5s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 120s / 1800s (quiet 6s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 120s / 1800s (quiet 10s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 120s / 1800s (quiet 13s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 130s / 1800s (quiet 16s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 130s / 1800s (quiet 15s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 130s / 1800s (quiet 16s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 130s / 1800s (quiet 20s, last other)
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 130s / 1800s (quiet 23s, last other)
+[kimi] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 still running 140s / 1800s (quiet 26s, last other)
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 140s / 1800s (quiet 25s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 still running 140s / 1800s (quiet 26s, last other)
+[kimi] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c still running 140s / 1800s (quiet 30s, last other)
+[kimi 26/94] #26 doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 status=empty_response source=input_fallback
+[kimi] start #31 metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 timeout=1800s
+[kimi] restored checkpoint metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476: answer.js
+[kimi] launching metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 still running 140s / 1800s (quiet 33s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 still running 150s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 27/94] #28 dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 status=empty_response source=input_fallback
+[kimi] start #32 errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447: answer.js
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 28/94] #29 octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c status=empty_response source=input_fallback
+[kimi] start #33 octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de: answer.js
+[kimi 29/94] #27 marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 status=empty_response source=input_fallback
+[kimi] start #34 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 timeout=1800s
+[kimi] launching octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] restored checkpoint 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2: answer.js
+[kimi] launching 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi 30/94] #30 posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 status=empty_response source=input_fallback
+[kimi] start #35 marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135: answer.js
+[kimi] launching marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 10s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 10s / 1800s (quiet 1s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 10s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 20s / 1800s (quiet 0s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 20s / 1800s (quiet 7s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 20s / 1800s (quiet 7s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 20s / 1800s (quiet 7s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 30s / 1800s (quiet 10s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 30s / 1800s (quiet 7s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 30s / 1800s (quiet 9s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 30s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 30s / 1800s (quiet 9s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 40s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 40s / 1800s (quiet 0s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 40s / 1800s (quiet 1s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 40s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 40s / 1800s (quiet 0s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 50s / 1800s (quiet 14s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 50s / 1800s (quiet 10s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 50s / 1800s (quiet 11s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 50s / 1800s (quiet 8s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 50s / 1800s (quiet 10s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 60s / 1800s (quiet 24s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 60s / 1800s (quiet 20s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 60s / 1800s (quiet 21s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 60s / 1800s (quiet 18s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 60s / 1800s (quiet 20s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 70s / 1800s (quiet 34s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 70s / 1800s (quiet 30s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 70s / 1800s (quiet 31s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 70s / 1800s (quiet 28s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 70s / 1800s (quiet 30s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 80s / 1800s (quiet 5s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 80s / 1800s (quiet 5s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 80s / 1800s (quiet 7s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 80s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 80s / 1800s (quiet 1s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 90s / 1800s (quiet 15s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 90s / 1800s (quiet 15s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 90s / 1800s (quiet 17s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 90s / 1800s (quiet 12s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 90s / 1800s (quiet 11s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 100s / 1800s (quiet 25s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 100s / 1800s (quiet 25s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 100s / 1800s (quiet 27s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 100s / 1800s (quiet 22s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 100s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 110s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 110s / 1800s (quiet 0s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 110s / 1800s (quiet 2s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 110s / 1800s (quiet 32s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 110s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 120s / 1800s (quiet 12s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 120s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 120s / 1800s (quiet 12s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 120s / 1800s (quiet 8s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 120s / 1800s (quiet 2s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 130s / 1800s (quiet 22s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 130s / 1800s (quiet 20s, last other)
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 130s / 1800s (quiet 22s, last other)
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 130s / 1800s (quiet 18s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 130s / 1800s (quiet 12s, last other)
+[kimi] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 still running 140s / 1800s (quiet 32s, last other)
+[kimi 31/94] #31 metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 status=empty_response source=input_fallback
+[kimi] start #36 depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c timeout=1800s
+[kimi] restored checkpoint depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c: answer.js
+[kimi] launching depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 still running 140s / 1800s (quiet 30s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de still running 140s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 still running 140s / 1800s (quiet 28s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 140s / 1800s (quiet 22s, last other)
+[kimi 32/94] #33 octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de status=empty_response source=input_fallback
+[kimi] start #37 errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991: answer.js
+[kimi] launching errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 33/94] #32 errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 status=empty_response source=input_fallback
+[kimi] start #38 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 timeout=1800s
+[kimi] restored checkpoint 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788: answer.js
+[kimi] launching 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 34/94] #34 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 status=empty_response source=input_fallback
+[kimi] start #39 CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 timeout=1800s
+[kimi] restored checkpoint CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5: answer.js
+[kimi] launching CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 still running 150s / 1800s (quiet 33s, last other)
+[kimi 35/94] #35 marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 status=empty_response source=input_fallback
+[kimi] start #40 websockets__ws_lib_extension.js__vm_l1__8c91e2b061 timeout=1800s
+[kimi] restored checkpoint websockets__ws_lib_extension.js__vm_l1__8c91e2b061: answer.js
+[kimi] launching websockets__ws_lib_extension.js__vm_l1__8c91e2b061 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 10s / 1800s (quiet 3s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 30s / 1800s (quiet 11s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 20s / 1800s (quiet 9s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 30s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 30s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 40s / 1800s (quiet 1s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 40s / 1800s (quiet 1s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 40s / 1800s (quiet 1s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 50s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 40s / 1800s (quiet 1s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 40s / 1800s (quiet 19s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 50s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 50s / 1800s (quiet 11s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 60s / 1800s (quiet 21s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 50s / 1800s (quiet 11s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 50s / 1800s (quiet 9s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 60s / 1800s (quiet 21s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 60s / 1800s (quiet 21s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 60s / 1800s (quiet 21s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 60s / 1800s (quiet 19s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 70s / 1800s (quiet 31s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 80s / 1800s (quiet 8s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 70s / 1800s (quiet 29s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 80s / 1800s (quiet 8s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 80s / 1800s (quiet 6s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 90s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 80s / 1800s (quiet 8s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 80s / 1800s (quiet 3s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 90s / 1800s (quiet 18s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 90s / 1800s (quiet 16s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 100s / 1800s (quiet 28s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 90s / 1800s (quiet 18s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 90s / 1800s (quiet 13s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 100s / 1800s (quiet 28s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 100s / 1800s (quiet 26s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 110s / 1800s (quiet 38s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 100s / 1800s (quiet 28s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 100s / 1800s (quiet 23s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 110s / 1800s (quiet 38s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 110s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 120s / 1800s (quiet 8s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 110s / 1800s (quiet 5s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 110s / 1800s (quiet 33s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 120s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 120s / 1800s (quiet 10s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 130s / 1800s (quiet 18s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 120s / 1800s (quiet 15s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 120s / 1800s (quiet 9s, last other)
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 130s / 1800s (quiet 19s, last other)
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 130s / 1800s (quiet 20s, last other)
+[kimi] depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c still running 140s / 1800s (quiet 28s, last other)
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 130s / 1800s (quiet 25s, last other)
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 130s / 1800s (quiet 19s, last other)
+[kimi 36/94] #36 depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c status=empty_response source=input_fallback
+[kimi] start #41 seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 timeout=1800s
+[kimi] restored checkpoint seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00: answer.js
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 140s / 1800s (quiet 29s, last other)
+[kimi] launching seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 still running 140s / 1800s (quiet 30s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 still running 140s / 1800s (quiet 35s, last other)
+[kimi 37/94] #38 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 status=empty_response source=input_fallback
+[kimi] start #42 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 timeout=1800s
+[kimi] restored checkpoint 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130: answer.js
+[kimi] launching 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 38/94] #39 CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] start #43 agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 timeout=1800s
+[kimi] restored checkpoint agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581: answer.js
+[kimi] websockets__ws_lib_extension.js__vm_l1__8c91e2b061 still running 140s / 1800s (quiet 29s, last other)
+[kimi] launching agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 still running 150s / 1800s (quiet 39s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi 39/94] #37 errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 status=empty_response source=input_fallback
+[kimi] start #44 ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a timeout=1800s
+[kimi] restored checkpoint ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a: answer.js
+[kimi] turn.step.retrying
+[kimi] launching ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 40/94] #40 websockets__ws_lib_extension.js__vm_l1__8c91e2b061 status=empty_response source=input_fallback
+[kimi] start #45 dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e timeout=1800s
+[kimi] restored checkpoint dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e: answer.js
+[kimi] launching dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 10s / 1800s (quiet 3s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 20s / 1800s (quiet 0s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 20s / 1800s (quiet 8s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 30s / 1800s (quiet 11s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 20s / 1800s (quiet 2s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 30s / 1800s (quiet 9s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 40s / 1800s (quiet 2s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 30s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 30s / 1800s (quiet 12s, last other)
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 40s / 1800s (quiet 4s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 40s / 1800s (quiet 3s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 50s / 1800s (quiet 12s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 40s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 40s / 1800s (quiet 3s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 50s / 1800s (quiet 14s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 50s / 1800s (quiet 13s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 60s / 1800s (quiet 22s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 50s / 1800s (quiet 10s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 50s / 1800s (quiet 13s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 60s / 1800s (quiet 24s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 60s / 1800s (quiet 23s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 70s / 1800s (quiet 32s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 60s / 1800s (quiet 20s, last other)
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 60s / 1800s (quiet 23s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 70s / 1800s (quiet 34s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 70s / 1800s (quiet 33s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 80s / 1800s (quiet 9s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 70s / 1800s (quiet 30s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 70s / 1800s (quiet 33s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 80s / 1800s (quiet 5s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 80s / 1800s (quiet 3s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 90s / 1800s (quiet 19s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 80s / 1800s (quiet 6s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 80s / 1800s (quiet 10s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 90s / 1800s (quiet 15s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 90s / 1800s (quiet 13s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 100s / 1800s (quiet 29s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 90s / 1800s (quiet 16s, last other)
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 90s / 1800s (quiet 20s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 100s / 1800s (quiet 25s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 100s / 1800s (quiet 23s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 110s / 1800s (quiet 7s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 100s / 1800s (quiet 26s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 100s / 1800s (quiet 30s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 110s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 110s / 1800s (quiet 33s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 120s / 1800s (quiet 17s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 110s / 1800s (quiet 36s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 110s / 1800s (quiet 2s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 120s / 1800s (quiet 9s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 120s / 1800s (quiet 7s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 130s / 1800s (quiet 27s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 120s / 1800s (quiet 9s, last other)
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 120s / 1800s (quiet 12s, last other)
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 130s / 1800s (quiet 19s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 130s / 1800s (quiet 17s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 still running 140s / 1800s (quiet 37s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 130s / 1800s (quiet 19s, last other)
+[kimi 41/94] #41 seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 status=empty_response source=input_fallback
+[kimi] start #46 errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214: answer.js
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 130s / 1800s (quiet 22s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 still running 140s / 1800s (quiet 29s, last other)
+[kimi] agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 still running 140s / 1800s (quiet 27s, last other)
+[kimi] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a still running 140s / 1800s (quiet 29s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 10s / 1800s (quiet 4s, last other)
+[kimi 42/94] #42 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 status=empty_response source=input_fallback
+[kimi] start #47 ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf timeout=1800s
+[kimi] restored checkpoint ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf: answer.js
+[kimi] launching ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e still running 140s / 1800s (quiet 32s, last other)
+[kimi 43/94] #43 agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 status=empty_response source=input_fallback
+[kimi] start #48 agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 timeout=1800s
+[kimi] restored checkpoint agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0: answer.js
+[kimi] launching agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 44/94] #45 dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e status=empty_response source=input_fallback
+[kimi] start #49 cli-table__cli-table3_src_utils.js__vm_l1__462d62946d timeout=1800s
+[kimi] restored checkpoint cli-table__cli-table3_src_utils.js__vm_l1__462d62946d: answer.js
+[kimi] launching cli-table__cli-table3_src_utils.js__vm_l1__462d62946d model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 45/94] #44 ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a status=empty_response source=input_fallback
+[kimi] start #50 errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292: answer.js
+[kimi] launching errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 20s / 1800s (quiet 0s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 10s / 1800s (quiet 3s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 20s / 1800s (quiet 0s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 20s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 40s / 1800s (quiet 2s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 30s / 1800s (quiet 10s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 30s / 1800s (quiet 8s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 30s / 1800s (quiet 10s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 50s / 1800s (quiet 12s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 40s / 1800s (quiet 4s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 40s / 1800s (quiet 18s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 40s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 60s / 1800s (quiet 22s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 50s / 1800s (quiet 14s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 50s / 1800s (quiet 10s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 50s / 1800s (quiet 9s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 50s / 1800s (quiet 12s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 70s / 1800s (quiet 32s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 60s / 1800s (quiet 24s, last other)
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 60s / 1800s (quiet 20s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 60s / 1800s (quiet 19s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 60s / 1800s (quiet 22s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 80s / 1800s (quiet 7s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 70s / 1800s (quiet 34s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 70s / 1800s (quiet 30s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 70s / 1800s (quiet 29s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 70s / 1800s (quiet 32s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 90s / 1800s (quiet 17s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 80s / 1800s (quiet 5s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 80s / 1800s (quiet 1s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 80s / 1800s (quiet 39s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 80s / 1800s (quiet 6s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 100s / 1800s (quiet 27s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 90s / 1800s (quiet 15s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 90s / 1800s (quiet 11s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 90s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 90s / 1800s (quiet 16s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 110s / 1800s (quiet 2s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 100s / 1800s (quiet 25s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 100s / 1800s (quiet 21s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 100s / 1800s (quiet 19s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 100s / 1800s (quiet 26s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 120s / 1800s (quiet 12s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 110s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 110s / 1800s (quiet 31s, last other)
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 110s / 1800s (quiet 29s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 110s / 1800s (quiet 36s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 130s / 1800s (quiet 22s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 120s / 1800s (quiet 7s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 120s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 120s / 1800s (quiet 2s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 120s / 1800s (quiet 10s, last other)
+[kimi] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 still running 140s / 1800s (quiet 32s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 130s / 1800s (quiet 17s, last other)
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 130s / 1800s (quiet 14s, last other)
+[kimi 46/94] #46 errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 status=empty_response source=input_fallback
+[kimi] start #51 iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 timeout=1800s
+[kimi] restored checkpoint iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64: answer.js
+[kimi] launching iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 130s / 1800s (quiet 12s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 130s / 1800s (quiet 20s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 140s / 1800s (quiet 27s, last other)
+[kimi] turn.step.retrying
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 140s / 1800s (quiet 24s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 140s / 1800s (quiet 22s, last other)
+[kimi] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 still running 140s / 1800s (quiet 30s, last other)
+[kimi] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf still running 150s / 1800s (quiet 37s, last other)
+[kimi 47/94] #47 ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf status=empty_response source=input_fallback
+[kimi] start #52 marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5: answer.js
+[kimi] launching marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 still running 150s / 1800s (quiet 34s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 48/94] #48 agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 status=empty_response source=input_fallback
+[kimi] start #53 marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2: answer.js
+[kimi] launching marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 20s / 1800s (quiet 1s, last other)
+[kimi 49/94] #50 errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 status=empty_response source=input_fallback
+[kimi] start #54 seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 timeout=1800s
+[kimi] restored checkpoint seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84: answer.js
+[kimi] launching seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d still running 150s / 1800s (quiet 32s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 50/94] #49 cli-table__cli-table3_src_utils.js__vm_l1__462d62946d status=empty_response source=input_fallback
+[kimi] start #55 jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad timeout=1800s
+[kimi] restored checkpoint jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad: answer.js
+[kimi] launching jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 10s / 1800s (quiet 3s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 30s / 1800s (quiet 11s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 10s / 1800s (quiet 4s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 20s / 1800s (quiet 8s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 40s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 20s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 20s / 1800s (quiet 1s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 30s / 1800s (quiet 9s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 30s / 1800s (quiet 8s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 50s / 1800s (quiet 13s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 30s / 1800s (quiet 11s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 40s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 40s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 60s / 1800s (quiet 23s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 40s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 40s / 1800s (quiet 2s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 50s / 1800s (quiet 12s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 50s / 1800s (quiet 9s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 70s / 1800s (quiet 33s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 50s / 1800s (quiet 14s, last other)
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 50s / 1800s (quiet 12s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 60s / 1800s (quiet 22s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 60s / 1800s (quiet 19s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 80s / 1800s (quiet 3s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 60s / 1800s (quiet 24s, last other)
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 60s / 1800s (quiet 22s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 70s / 1800s (quiet 32s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 70s / 1800s (quiet 29s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 90s / 1800s (quiet 13s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 70s / 1800s (quiet 34s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 70s / 1800s (quiet 32s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 80s / 1800s (quiet 8s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 80s / 1800s (quiet 6s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 100s / 1800s (quiet 23s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 80s / 1800s (quiet 6s, last other)
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 80s / 1800s (quiet 3s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 90s / 1800s (quiet 18s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 90s / 1800s (quiet 16s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 110s / 1800s (quiet 33s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 90s / 1800s (quiet 16s, last other)
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 90s / 1800s (quiet 13s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 100s / 1800s (quiet 28s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 100s / 1800s (quiet 26s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 120s / 1800s (quiet 7s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 100s / 1800s (quiet 26s, last other)
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 100s / 1800s (quiet 23s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 110s / 1800s (quiet 1s, last other)
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 110s / 1800s (quiet 36s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 130s / 1800s (quiet 17s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 110s / 1800s (quiet 36s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 110s / 1800s (quiet 33s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 120s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 120s / 1800s (quiet 8s, last other)
+[kimi] iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 still running 140s / 1800s (quiet 27s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 120s / 1800s (quiet 10s, last other)
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 120s / 1800s (quiet 8s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 130s / 1800s (quiet 21s, last other)
+[kimi 51/94] #51 iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 status=empty_response source=input_fallback
+[kimi] start #56 sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e timeout=1800s
+[kimi] restored checkpoint sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e: answer.js
+[kimi] launching sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 130s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 130s / 1800s (quiet 20s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 130s / 1800s (quiet 18s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 still running 140s / 1800s (quiet 31s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 still running 140s / 1800s (quiet 28s, last other)
+[kimi] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 still running 140s / 1800s (quiet 30s, last other)
+[kimi 52/94] #52 marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 status=empty_response source=input_fallback
+[kimi] start #57 eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 timeout=1800s
+[kimi] restored checkpoint eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71: answer.js
+[kimi] launching eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad still running 140s / 1800s (quiet 28s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi 53/94] #54 seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 status=empty_response source=input_fallback
+[kimi] start #58 spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 timeout=1800s
+[kimi] restored checkpoint spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177: answer.js
+[kimi] launching spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi 54/94] #53 marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 status=empty_response source=input_fallback
+[kimi] start #59 sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 timeout=1800s
+[kimi] restored checkpoint sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904: answer.js
+[kimi] launching sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 10s / 1800s (quiet 4s, last other)
+[kimi 55/94] #55 jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad status=empty_response source=input_fallback
+[kimi] start #60 websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 timeout=1800s
+[kimi] restored checkpoint websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460: answer.js
+[kimi] launching websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 10s / 1800s (quiet 3s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 40s / 1800s (quiet 1s, last other)
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 30s / 1800s (quiet 10s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 30s / 1800s (quiet 9s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 30s / 1800s (quiet 10s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 50s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 40s / 1800s (quiet 3s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 30s / 1800s (quiet 9s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 40s / 1800s (quiet 4s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 60s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 50s / 1800s (quiet 13s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 40s / 1800s (quiet 2s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 50s / 1800s (quiet 10s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 50s / 1800s (quiet 14s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 70s / 1800s (quiet 31s, last other)
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 60s / 1800s (quiet 23s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 50s / 1800s (quiet 12s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 60s / 1800s (quiet 20s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 60s / 1800s (quiet 24s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 80s / 1800s (quiet 5s, last other)
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 70s / 1800s (quiet 33s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 60s / 1800s (quiet 22s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 70s / 1800s (quiet 30s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 70s / 1800s (quiet 34s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 90s / 1800s (quiet 15s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 80s / 1800s (quiet 5s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 70s / 1800s (quiet 32s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 80s / 1800s (quiet 4s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 80s / 1800s (quiet 8s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 100s / 1800s (quiet 25s, last other)
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 90s / 1800s (quiet 15s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 80s / 1800s (quiet 5s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 90s / 1800s (quiet 14s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 90s / 1800s (quiet 18s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 110s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 100s / 1800s (quiet 25s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 90s / 1800s (quiet 15s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 100s / 1800s (quiet 24s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 100s / 1800s (quiet 28s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 120s / 1800s (quiet 8s, last other)
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 110s / 1800s (quiet 35s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 100s / 1800s (quiet 25s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 110s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 110s / 1800s (quiet 1s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 130s / 1800s (quiet 18s, last other)
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 120s / 1800s (quiet 7s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 110s / 1800s (quiet 35s, last other)
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 120s / 1800s (quiet 11s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 120s / 1800s (quiet 11s, last other)
+[kimi] sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e still running 140s / 1800s (quiet 28s, last other)
+[kimi 56/94] #56 sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e status=empty_response source=input_fallback
+[kimi] start #61 CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f timeout=1800s
+[kimi] restored checkpoint CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f: answer.js
+[kimi] launching CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 130s / 1800s (quiet 17s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 120s / 1800s (quiet 9s, last other)
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 130s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 130s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 still running 140s / 1800s (quiet 27s, last other)
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 130s / 1800s (quiet 19s, last other)
+[kimi] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 still running 140s / 1800s (quiet 31s, last other)
+[kimi] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 still running 140s / 1800s (quiet 31s, last other)
+[kimi 57/94] #57 eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 status=empty_response source=input_fallback
+[kimi] start #62 gulpjs__liftoff_index.js__vm_l1__19e16af93f timeout=1800s
+[kimi] restored checkpoint gulpjs__liftoff_index.js__vm_l1__19e16af93f: answer.js
+[kimi] launching gulpjs__liftoff_index.js__vm_l1__19e16af93f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 58/94] #59 sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 status=empty_response source=input_fallback
+[kimi] start #63 repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac timeout=1800s
+[kimi] restored checkpoint repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac: answer.js
+[kimi] launching repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi 59/94] #58 spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 status=empty_response source=input_fallback
+[kimi] start #64 ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c timeout=1800s
+[kimi] restored checkpoint ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c: answer.js
+[kimi] launching ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 140s / 1800s (quiet 29s, last other)
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 10s / 1800s (quiet 3s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 10s / 1800s (quiet 4s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 30s / 1800s (quiet 11s, last other)
+[kimi] turn.step.retrying
+[kimi] websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 still running 150s / 1800s (quiet 39s, last other)
+[kimi 60/94] #60 websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 status=empty_response source=input_fallback
+[kimi] start #65 protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 timeout=1800s
+[kimi] restored checkpoint protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43: answer.js
+[kimi] launching protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 20s / 1800s (quiet 0s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 20s / 1800s (quiet 1s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 40s / 1800s (quiet 4s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 30s / 1800s (quiet 9s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 30s / 1800s (quiet 10s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 30s / 1800s (quiet 11s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 50s / 1800s (quiet 14s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 20s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 40s / 1800s (quiet 4s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 40s / 1800s (quiet 3s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 60s / 1800s (quiet 24s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 30s / 1800s (quiet 10s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 50s / 1800s (quiet 10s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 50s / 1800s (quiet 14s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 50s / 1800s (quiet 13s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 70s / 1800s (quiet 1s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 40s / 1800s (quiet 20s, last other)
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 60s / 1800s (quiet 20s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 60s / 1800s (quiet 24s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 60s / 1800s (quiet 23s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 80s / 1800s (quiet 11s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 50s / 1800s (quiet 10s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 70s / 1800s (quiet 30s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 70s / 1800s (quiet 34s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 70s / 1800s (quiet 33s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 90s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 60s / 1800s (quiet 20s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 80s / 1800s (quiet 6s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 80s / 1800s (quiet 8s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 80s / 1800s (quiet 8s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 100s / 1800s (quiet 31s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 70s / 1800s (quiet 30s, last other)
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 90s / 1800s (quiet 16s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 90s / 1800s (quiet 18s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 90s / 1800s (quiet 18s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 110s / 1800s (quiet 5s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 80s / 1800s (quiet 1s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 100s / 1800s (quiet 26s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 100s / 1800s (quiet 28s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 100s / 1800s (quiet 28s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 120s / 1800s (quiet 15s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 90s / 1800s (quiet 11s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 110s / 1800s (quiet 36s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 110s / 1800s (quiet 38s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 110s / 1800s (quiet 0s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 130s / 1800s (quiet 25s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 100s / 1800s (quiet 21s, last other)
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 120s / 1800s (quiet 7s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 120s / 1800s (quiet 8s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 120s / 1800s (quiet 10s, last other)
+[kimi] CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f still running 140s / 1800s (quiet 35s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 110s / 1800s (quiet 31s, last other)
+[kimi 61/94] #61 CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f status=empty_response source=input_fallback
+[kimi] start #66 marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 timeout=1800s
+[kimi] restored checkpoint marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5: answer.js
+[kimi] launching marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 130s / 1800s (quiet 17s, last other)
+[kimi] turn.step.retrying
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 130s / 1800s (quiet 18s, last other)
+[kimi] turn.step.retrying
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 130s / 1800s (quiet 20s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 120s / 1800s (quiet 7s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 140s / 1800s (quiet 27s, last other)
+[kimi] repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac still running 140s / 1800s (quiet 28s, last other)
+[kimi] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c still running 140s / 1800s (quiet 30s, last other)
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 130s / 1800s (quiet 17s, last other)
+[kimi 62/94] #63 repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac status=empty_response source=input_fallback
+[kimi] start #67 protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 timeout=1800s
+[kimi] restored checkpoint protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60: answer.js
+[kimi] launching protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 20s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] gulpjs__liftoff_index.js__vm_l1__19e16af93f still running 150s / 1800s (quiet 37s, last other)
+[kimi 63/94] #64 ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c status=empty_response source=input_fallback
+[kimi] start #68 cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 timeout=1800s
+[kimi] restored checkpoint cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986: answer.js
+[kimi] launching cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi 64/94] #62 gulpjs__liftoff_index.js__vm_l1__19e16af93f status=empty_response source=input_fallback
+[kimi] start #69 octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 timeout=1800s
+[kimi] restored checkpoint octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494: answer.js
+[kimi] launching octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] system.version
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 still running 140s / 1800s (quiet 27s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 still running 10s / 1800s (quiet 2s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 30s / 1800s (quiet 10s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 still running 10s / 1800s (quiet 3s, last other)
+[kimi] octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 still running 10s / 1800s (quiet 3s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi 65/94] #65 protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 status=empty_response source=input_fallback
+[kimi] start #70 errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b timeout=1800s
+[kimi] restored checkpoint errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b: answer.js
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 40s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 still running 20s / 1800s (quiet 8s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b still running 10s / 1800s (quiet 4s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 still running 30s / 1800s (quiet 10s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 50s / 1800s (quiet 11s, last other)
+[kimi] cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 still running 30s / 1800s (quiet 10s, last other)
+[kimi] octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 still running 30s / 1800s (quiet 9s, last other)
+[kimi] turn.step.retrying
+[kimi] errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b still running 20s / 1800s (quiet 1s, last other)
+[kimi] turn.step.retrying
+[kimi] protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 still running 40s / 1800s (quiet 2s, last other)
+[kimi] marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 still running 60s / 1800s (quiet 21s, last other)
+[kimi] turn.step.retrying
+[kimi] cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 still running 40s / 1800s (quiet 2s, last other)
+[kimi] octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 still running 40s / 1800s (quiet 19s, last other)
+[kimi] turn.step.retrying

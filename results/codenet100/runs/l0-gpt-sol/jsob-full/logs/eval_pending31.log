@@ -1,0 +1,122 @@
+09-27 14:02:31 | INFO | load deobfuscation results: /work/benchmark/results/codenet_results/L0_gpt_sol_sample100/jsdeobs_eval_pending31.jsonl
+09-27 14:02:31 | INFO | [+] Start evaluation...
+09-27 14:02:31 | INFO | [+] Creating a container 'eval_js_l0_gpt_pending31' from image 'node:18.19.0'
+1eae8593b4d4426a8872714f01a7385286f39f99a4308c1da8fed8f1f6ef0db4
+
+filter:   0%|          | 0/31 [00:00<?, ?it/s]
+filter:   3%|▎         | 1/31 [00:00<00:18,  1.59it/s]
+filter:   6%|▋         | 2/31 [00:01<00:17,  1.68it/s]
+filter:  10%|▉         | 3/31 [00:01<00:16,  1.71it/s]
+filter:  13%|█▎        | 4/31 [00:02<00:15,  1.72it/s]
+filter:  16%|█▌        | 5/31 [00:02<00:15,  1.73it/s]
+filter:  19%|█▉        | 6/31 [00:03<00:14,  1.74it/s]
+filter:  23%|██▎       | 7/31 [00:04<00:13,  1.75it/s]
+filter:  26%|██▌       | 8/31 [00:04<00:13,  1.75it/s]
+filter:  29%|██▉       | 9/31 [00:05<00:12,  1.75it/s]
+filter:  32%|███▏      | 10/31 [00:05<00:12,  1.72it/s]
+filter:  35%|███▌      | 11/31 [00:06<00:11,  1.71it/s]
+filter:  39%|███▊      | 12/31 [00:06<00:10,  1.74it/s]
+filter:  42%|████▏     | 13/31 [00:07<00:10,  1.72it/s]
+filter:  45%|████▌     | 14/31 [00:08<00:09,  1.72it/s]
+filter:  48%|████▊     | 15/31 [00:08<00:09,  1.69it/s]
+filter:  52%|█████▏    | 16/31 [00:09<00:09,  1.64it/s]
+filter:  55%|█████▍    | 17/31 [00:09<00:08,  1.67it/s]
+filter:  58%|█████▊    | 18/31 [00:10<00:07,  1.63it/s]
+filter:  61%|██████▏   | 19/31 [00:11<00:07,  1.62it/s]
+filter:  65%|██████▍   | 20/31 [00:11<00:06,  1.63it/s]
+filter:  68%|██████▊   | 21/31 [00:12<00:06,  1.64it/s]
+filter:  71%|███████   | 22/31 [00:13<00:05,  1.65it/s]
+filter:  74%|███████▍  | 23/31 [00:13<00:04,  1.62it/s]
+filter:  77%|███████▋  | 24/31 [00:14<00:04,  1.63it/s]
+filter:  81%|████████  | 25/31 [00:14<00:03,  1.61it/s]
+filter:  84%|████████▍ | 26/31 [00:15<00:03,  1.62it/s]
+filter:  87%|████████▋ | 27/31 [00:16<00:02,  1.58it/s]
+filter:  90%|█████████ | 28/31 [00:16<00:01,  1.63it/s]
+filter:  94%|█████████▎| 29/31 [00:17<00:01,  1.63it/s]
+filter:  97%|█████████▋| 30/31 [00:17<00:00,  1.64it/s]
+filter: 100%|██████████| 31/31 [00:18<00:00,  1.62it/s]
+filter: 100%|██████████| 31/31 [00:18<00:00,  1.66it/s]
+
+syntax evaluation:   0%|          | 0/31 [00:00<?, ?it/s]
+syntax evaluation:   3%|▎         | 1/31 [00:00<00:07,  4.26it/s]
+syntax evaluation:   6%|▋         | 2/31 [00:00<00:06,  4.23it/s]
+syntax evaluation:  10%|▉         | 3/31 [00:00<00:06,  4.24it/s]
+syntax evaluation:  13%|█▎        | 4/31 [00:00<00:06,  4.30it/s]
+syntax evaluation:  16%|█▌        | 5/31 [00:01<00:06,  4.32it/s]
+syntax evaluation:  19%|█▉        | 6/31 [00:01<00:05,  4.25it/s]
+syntax evaluation:  23%|██▎       | 7/31 [00:01<00:05,  4.22it/s]
+syntax evaluation:  26%|██▌       | 8/31 [00:01<00:05,  4.19it/s]
+syntax evaluation:  29%|██▉       | 9/31 [00:02<00:05,  4.15it/s]
+syntax evaluation:  32%|███▏      | 10/31 [00:02<00:05,  4.14it/s]
+syntax evaluation:  35%|███▌      | 11/31 [00:02<00:04,  4.11it/s]
+syntax evaluation:  39%|███▊      | 12/31 [00:02<00:04,  4.06it/s]
+syntax evaluation:  42%|████▏     | 13/31 [00:03<00:04,  4.12it/s]
+syntax evaluation:  45%|████▌     | 14/31 [00:03<00:04,  4.16it/s]
+syntax evaluation:  48%|████▊     | 15/31 [00:03<00:03,  4.09it/s]
+syntax evaluation:  52%|█████▏    | 16/31 [00:03<00:03,  4.00it/s]
+syntax evaluation:  55%|█████▍    | 17/31 [00:04<00:03,  3.97it/s]
+syntax evaluation:  58%|█████▊    | 18/31 [00:04<00:03,  3.97it/s]
+syntax evaluation:  61%|██████▏   | 19/31 [00:04<00:03,  3.92it/s]
+syntax evaluation:  65%|██████▍   | 20/31 [00:04<00:02,  3.94it/s]
+syntax evaluation:  68%|██████▊   | 21/31 [00:05<00:02,  3.95it/s]
+syntax evaluation:  71%|███████   | 22/31 [00:05<00:02,  4.02it/s]
+syntax evaluation:  74%|███████▍  | 23/31 [00:05<00:02,  3.94it/s]
+syntax evaluation:  77%|███████▋  | 24/31 [00:05<00:01,  3.97it/s]
+syntax evaluation:  81%|████████  | 25/31 [00:06<00:01,  3.94it/s]
+syntax evaluation:  84%|████████▍ | 26/31 [00:06<00:01,  3.91it/s]
+syntax evaluation:  87%|████████▋ | 27/31 [00:06<00:01,  3.90it/s]
+syntax evaluation:  90%|█████████ | 28/31 [00:06<00:00,  4.04it/s]
+syntax evaluation:  94%|█████████▎| 29/31 [00:07<00:00,  4.07it/s]
+syntax evaluation:  97%|█████████▋| 30/31 [00:07<00:00,  4.03it/s]
+syntax evaluation: 100%|██████████| 31/31 [00:07<00:00,  4.05it/s]
+syntax evaluation: 100%|██████████| 31/31 [00:07<00:00,  4.06it/s]
+09-27 14:02:57 | WARNING | [+] Syntax pass rate: 29/31 = 0.9354838709677419
+09-27 14:02:57 | INFO | [+] Start following evaluations...
+
+evaluation:   0%|          | 0/31 [00:00<?, ?it/s]
+evaluation:   3%|▎         | 1/31 [00:00<00:03,  7.63it/s]
+evaluation:   6%|▋         | 2/31 [00:00<00:06,  4.17it/s]
+evaluation:  10%|▉         | 3/31 [00:00<00:06,  4.15it/s]
+evaluation:  13%|█▎        | 4/31 [00:00<00:06,  4.43it/s]
+evaluation:  16%|█▌        | 5/31 [00:01<00:06,  3.87it/s]
+evaluation:  19%|█▉        | 6/31 [00:01<00:05,  4.76it/s]
+evaluation:  23%|██▎       | 7/31 [00:01<00:05,  4.78it/s]
+evaluation:  26%|██▌       | 8/31 [00:01<00:04,  5.52it/s]
+evaluation:  29%|██▉       | 9/31 [00:01<00:04,  4.45it/s]
+evaluation:  32%|███▏      | 10/31 [00:02<00:04,  5.22it/s]
+evaluation:  35%|███▌      | 11/31 [00:02<00:04,  4.15it/s]
+evaluation:  42%|████▏     | 13/31 [00:02<00:03,  4.85it/s]
+evaluation:  45%|████▌     | 14/31 [00:03<00:03,  4.35it/s]
+evaluation:  48%|████▊     | 15/31 [00:03<00:04,  3.61it/s]
+evaluation:  52%|█████▏    | 16/31 [00:03<00:03,  4.24it/s]
+evaluation:  55%|█████▍    | 17/31 [00:04<00:04,  3.03it/s]
+evaluation:  58%|█████▊    | 18/31 [00:04<00:03,  3.38it/s]
+evaluation:  61%|██████▏   | 19/31 [00:04<00:02,  4.08it/s]
+evaluation:  65%|██████▍   | 20/31 [00:04<00:02,  4.15it/s]
+evaluation:  68%|██████▊   | 21/31 [00:04<00:02,  4.30it/s]
+evaluation:  71%|███████   | 22/31 [00:05<00:01,  5.01it/s]
+evaluation:  74%|███████▍  | 23/31 [00:05<00:01,  4.31it/s]
+evaluation:  77%|███████▋  | 24/31 [00:05<00:01,  5.02it/s]
+evaluation:  81%|████████  | 25/31 [00:06<00:01,  3.33it/s]
+evaluation:  84%|████████▍ | 26/31 [00:06<00:01,  3.24it/s]
+evaluation:  87%|████████▋ | 27/31 [00:06<00:01,  3.57it/s]
+evaluation:  90%|█████████ | 28/31 [00:06<00:00,  4.25it/s]
+evaluation:  97%|█████████▋| 30/31 [00:06<00:00,  5.76it/s]
+evaluation: 100%|██████████| 31/31 [00:07<00:00,  4.75it/s]
+evaluation: 100%|██████████| 31/31 [00:07<00:00,  4.28it/s]
+{
+    "syntax_pass": 0.9354838709677419,
+    "exe_pass": 0.7931034482758621,
+    "code_bleu_codebleu": 0.4063633131461914,
+    "code_bleu_ngram_match_score": 0.11124005505335735,
+    "code_bleu_weighted_ngram_match_score": 0.1425624469225034,
+    "code_bleu_syntax_match_score": 0.7833025104472983,
+    "code_bleu_dataflow_match_score": 0.5883482401616066,
+    "code_complexity_difference_score": 0.8835250796457692,
+    "code_complexity_length_score": 0.8729072935294153,
+    "code_complexity_increase_maintainability": 0.007790189587446158,
+    "code_complexity_new_decrease_cyclomatic": 0.7727117849632588,
+    "code_complexity_new_decrease_halstead_len": 0.9314455656564639,
+    "code_complexity_new_decrease_halstead_effort": 0.9777384793608852
+}
+09-27 14:03:15 | INFO | [+] Save metrics into file: /work/benchmark/results/codenet_results/L0_gpt_sol_sample100/jsdeobs_eval_pending31.metrics.jsonl

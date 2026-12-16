@@ -1,0 +1,29 @@
+{
+  "prediction_id": "synchrony@S1.agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff",
+  "sample_id": "adb-012",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff.cjs",
+  "candidate_sha256": "a93f2c884651a2b80b9147d677801dcd8a88a65bf7e18adcabcf17d359639ff9",
+  "subject_id": "agent-sh__agentsys::lib/collectors/docs-patterns.js",
+  "build_id": "agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff",
+  "tool": "synchrony",
+  "version": "2.4.6",
+  "ok": true,
+  "seconds": 53.6638,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "synchrony",
+    "version": "2.4.6",
+    "input_chars": 860201,
+    "output_chars": 754423,
+    "milliseconds": 53423.878,
+    "detail": {
+      "stdout": "Running Simplify transformer\nRunning MemberExpressionCleaner transformer\nRunning LiteralMap transformer\nRunning DeadCode transformer\nRunning Demangle transformer\nRunning StringDecoder transformer\nFound string array at _0x28b1 # 7714\nshifted = 0 arrays = 1\nRunning Simplify transformer\nRunning MemberExpressionCleaner transformer\nRunning Desequence transformer\nRunning ControlFlow transformer\n_0x310df0._0x40cf61 = CallExpression\nFound control flow node id = _0x157a05 #fn = 1 #lit = 0\nFound control flow node id = _0x2963e5 #fn = 0 #lit = 0\nFound control flow node id = _0x4087a0 #fn = 0 #lit = 0\nFound control flow node id = _0x38f2d4 #fn = 0 #lit = 0\nFound control flow node id = _0x64c804 #fn = 0 #lit = 0\nFound control flow node id = _0x409016 #fn = 0 #lit = 0\nFound control flow node id = _0x1cd87b #fn = 0 #lit = 0\nFound control flow node id = _0x4591ef #fn = 0 #lit = 0\nFound control flow node id = _0x341cfe #fn = 0 #lit = 0\nFound control flow node id = _0x3ad609 #fn = 0 #lit = 0\nFound control flow node id = _0x553d91 #fn = 0 #lit = 0\nFound control flow node id = _0x4a7d48 #fn = 0 #lit = 0\nFound control flow node id = _0x2d3911 #fn = 1 #lit = 0\nFound control flow node id = _0x5f57e1 #fn = 4 #lit = 0\nRunning Desequence transformer\nRunning MemberExpressionCleaner transformer\nRunning Simplify transformer\nRunning DeadCode transformer\nRunning Simplify transformer\nRunning DeadCode transformer",
+      "stderr": "_bench-main/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:377:5)\nCaught an error while attempting to run AST visitor!\n\nnode = Node {\n  type: 'ExpressionStatement',\n  start: 116617,\n  end: 118022,\n  range: [ 116617, 118022 ],\n  expression: Node {\n    type: 'CallExpression',\n    start: 116618,\n    end: 118020,\n    range: [ 116618, 118020 ],\n    callee: Node {\n      type: 'FunctionExpression',\n      start: 116618,\n      end: 117980,\n      range: [Array],\n      id: null,\n      expression: false,\n      generator: false,\n      async: false,\n      params: [Array],\n      body: [Node]\n    },\n    arguments: [ [Node], [Node] ],\n    optional: false\n  }\n} \nerr = Error: Push/shift calculation failed (iter=15429>maxLoops=15428)\n    at calcShift (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:15832)\n    at r (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23518)\n    at ExpressionStatement (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23851)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:147)\n    at Object.skipThrough (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:186:39)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at base.Program.base.BlockStatement.base.StaticBlock (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:198:7)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at m (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:22)\n    at ye.shiftFinder (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23610)",
+      "emitted_file": "subject.cleaned.cjs",
+      "source_type": "script"
+    }
+  }
+}

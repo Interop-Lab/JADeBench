@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.octokatherine__readme.so_components_DownloadModal.js__javascript__full__a5899cb8b4",
+  "sample_id": "adb-053",
+  "candidate_path": "outputs/octokatherine__readme.so_components_DownloadModal.js__javascript__full__a5899cb8b4.cjs",
+  "candidate_sha256": "f00513b9b1eae19349859579c061ce9e9838253c3dc3578a6b85b69b56ee0151",
+  "subject_id": "octokatherine__readme.so::components/DownloadModal.js",
+  "build_id": "octokatherine__readme.so_components_DownloadModal.js__javascript__full__a5899cb8b4",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.2883,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 31066,
+    "output_chars": 3840,
+    "milliseconds": 1971.017,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

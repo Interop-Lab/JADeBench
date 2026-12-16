@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35",
+  "sample_id": "adb-069",
+  "candidate_path": "outputs/repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35.mjs",
+  "candidate_sha256": "c4d11202f59dbf66cf2707888e45c19a5b1c5d7949b003ad164355e289ca7c41",
+  "subject_id": "repplus__rep-chrome::js/core/utils/dom.js",
+  "build_id": "repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.9623,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 40603,
+    "output_chars": 4473,
+    "milliseconds": 2747.132,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

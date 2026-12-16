@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471",
+  "sample_id": "adb-033",
+  "candidate_path": "outputs/ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471.mjs",
+  "candidate_sha256": "02dee8765393b3ce4bdab9024403661f40e3e74464d2d863e2c572a17650caa8",
+  "subject_id": "ferrislucas__promptr::src/services/ConfigService.js",
+  "build_id": "ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 2.7791,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/jsimp_2_results/jsob/scratch/ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471.mjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/jsimp_2_results/jsob/scratch/ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471/deobfuscated_ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471.mjs\n",
+  "stderr_tail": "webcrack processing error: Unexpected token (532:27)\n"
+}

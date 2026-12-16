@@ -1,0 +1,33 @@
+L0: 31 builds, 31 pending, workers=8, provider=openrouter, model=openai/gpt-5.6-sol, dry_run=False
+[L0 1/31] #4 jsdeobs_p02202_1__javascript__full status=ok truncated=False
+[L0 2/31] #6 jsdeobs_p03325_1__javascript__full status=ok truncated=False
+[L0 3/31] #7 jsdeobs_p02163_1__javascript__full status=ok truncated=False
+[L0 4/31] #2 jsdeobs_p03473_1__javascript__full status=ok truncated=False
+[L0 5/31] #5 jsdeobs_p03631_1__javascript__full status=ok truncated=False
+[L0 6/31] #10 jsdeobs_p02441_1__javascript__full status=ok truncated=False
+[L0 7/31] #11 jsdeobs_p03200_1__javascript__full status=ok truncated=False
+[L0 8/31] #9 jsdeobs_p01981_1__javascript__full status=ok truncated=False
+[L0 9/31] #12 jsdeobs_p03545_1__javascript__full status=ok truncated=False
+[L0 10/31] #15 jsdeobs_p01694_1__javascript__full status=ok truncated=False
+[L0 11/31] #14 jsdeobs_p03212_1__javascript__full status=ok truncated=False
+[L0 12/31] #8 jsdeobs_p03206_1__javascript__full status=ok truncated=False
+[L0 13/31] #13 jsdeobs_p03381_1__javascript__full status=ok truncated=False
+[L0 14/31] #3 jsdeobs_p03369_1__javascript__full status=ok truncated=False
+[L0 15/31] #20 jsdeobs_p03273_1__javascript__full status=ok truncated=False
+[L0 16/31] #18 jsdeobs_p00140_1__javascript__full status=ok truncated=False
+[L0 17/31] #22 jsdeobs_p02792_1__javascript__full status=ok truncated=False
+[L0 18/31] #16 jsdeobs_p03417_1__javascript__full status=ok truncated=False
+[L0 19/31] #21 jsdeobs_p02788_1__javascript__full status=ok truncated=False
+[L0 20/31] #23 jsdeobs_p02954_1__javascript__full status=ok truncated=False
+[L0 21/31] #27 jsdeobs_p03805_1__javascript__full status=ok truncated=False
+[L0 22/31] #17 jsdeobs_p02708_1__javascript__full status=ok truncated=False
+[L0 23/31] #25 jsdeobs_p03130_1__javascript__full status=ok truncated=False
+[L0 24/31] #19 jsdeobs_p00086_1__javascript__full status=ok truncated=False
+[L0 25/31] #24 jsdeobs_p02660_1__javascript__full status=ok truncated=False
+[L0 26/31] #29 jsdeobs_p02941_1__javascript__full status=ok truncated=False
+[L0 27/31] #31 jsdeobs_p03053_1__javascript__full status=ok truncated=False
+[L0 28/31] #1 jsdeobs_p03643_1__javascript__full status=ok truncated=False
+[L0 29/31] #28 jsdeobs_p02616_1__javascript__full status=ok truncated=False
+[L0 30/31] #26 jsdeobs_p02609_1__javascript__full status=ok truncated=False
+[L0 31/31] #30 jsdeobs_p03157_1__javascript__full status=ok truncated=False
+L0 complete: wrote 31 prediction(s) to /work/benchmark/results/codenet_results/L0_gpt_sol_sample100/predictions.jsonl

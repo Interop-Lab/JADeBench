@@ -112,6 +112,7 @@ derivatives retain upstream terms. Pinned revisions and license texts are in
 Project CodeNet artifacts are separately attributed in
 `benchmark/codenet100/NOTICE`.
 
-The release excludes credentials, prompts, transcripts, logs, checkpoints,
-provider request identifiers, installed dependencies, and absolute workstation
-paths. Released outputs should still be treated as untrusted code.
+See [run logs](results/README.md#run-logs) for prompt records, captured output,
+redactions, truncation and the 20 static-model input differences. The release
+excludes private workspaces and checkpoint directories. Treat released programs
+and command text as untrusted.

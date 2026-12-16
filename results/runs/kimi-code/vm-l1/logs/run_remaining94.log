@@ -1,0 +1,378 @@
+kimi: 94 builds, 94 pending, workers=5, dry_run=False
+[kimi] start #1 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee timeout=1800s
+[kimi] start #5 sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e timeout=1800s
+[kimi] start #2 ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 timeout=1800s
+[kimi] start #3 gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 timeout=1800s
+[kimi] start #4 pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 timeout=1800s
+[kimi] launching ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] start #6 depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 timeout=1800s
+[kimi 1/94] #5 sockjs__sockjs-client_lib_transport_receiver_eventsource.js__vm_l1__a97acf0e4e status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] launching depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 2/94] #2 ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128 status=empty_response source=input_fallback
+[kimi] start #7 websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 timeout=1800s
+[kimi] launching websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 3/94] #1 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee status=empty_response source=input_fallback
+[kimi] start #8 Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f timeout=1800s
+[kimi] launching Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 4/94] #4 pompelmi__pompelmi_packages_sveltekit_index.js__vm_l1__19db957fe2 status=empty_response source=input_fallback
+[kimi] start #9 ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 timeout=1800s
+[kimi] launching ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 5/94] #3 gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 status=empty_response source=input_fallback
+[kimi] start #10 websockets__ws_lib_validation.js__vm_l1__b461670fdf timeout=1800s
+[kimi] launching websockets__ws_lib_validation.js__vm_l1__b461670fdf model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 6/94] #6 depjs__dep_lib_utils_lifecycle.js__vm_l1__b156c77c41 status=empty_response source=input_fallback
+[kimi] start #11 octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 timeout=1800s
+[kimi] launching octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] system.version
+[kimi 7/94] #7 websockets__ws_lib_buffer-util.js__vm_l1__da2ae9dbc0 status=empty_response source=input_fallback
+[kimi] start #12 marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded timeout=1800s
+[kimi] launching marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #13 ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 timeout=1800s
+[kimi 8/94] #10 websockets__ws_lib_validation.js__vm_l1__b461670fdf status=empty_response source=input_fallback
+[kimi 9/94] #8 Midtrans__midtrans-nodejs-client_lib_httpClient.js__vm_l1__c179b1956f status=empty_response source=input_fallback
+[kimi] start #14 octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 timeout=1800s
+[kimi] launching ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 10/94] #9 ryanlelek__Raneto_app_routes_categoryCreate.route.js__vm_l1__60bece75f4 status=empty_response source=input_fallback
+[kimi] start #15 errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e timeout=1800s
+[kimi] launching errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 11/94] #11 octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 status=empty_response source=input_fallback
+[kimi] start #16 protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 timeout=1800s
+[kimi] launching protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 12/94] #12 marp-team__marpit_src_helpers_inline_style.js__vm_l1__e6ab425ded status=empty_response source=input_fallback
+[kimi] start #17 octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 timeout=1800s
+[kimi] launching octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] system.version
+[kimi 13/94] #13 ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 status=empty_response source=input_fallback
+[kimi] start #18 octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 timeout=1800s
+[kimi] launching octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #19 pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad timeout=1800s
+[kimi 14/94] #14 octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 status=empty_response source=input_fallback
+[kimi 15/94] #15 errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e status=empty_response source=input_fallback
+[kimi] start #20 depjs__dep_lib_run.js__vm_l1__115c01fd09 timeout=1800s
+[kimi] launching pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching depjs__dep_lib_run.js__vm_l1__115c01fd09 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #21 websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e timeout=1800s
+[kimi 16/94] #16 protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8 status=empty_response source=input_fallback
+[kimi] launching websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 17/94] #17 octokatherine__readme.so_components_RawPreview.js__vm_l1__7feb2d73d4 status=empty_response source=input_fallback
+[kimi] start #22 repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 timeout=1800s
+[kimi] launching repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] start #23 marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 timeout=1800s
+[kimi 18/94] #18 octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] launching marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 19/94] #19 pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad status=empty_response source=input_fallback
+[kimi] start #24 depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 timeout=1800s
+[kimi] start #25 depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 timeout=1800s
+[kimi 20/94] #20 depjs__dep_lib_run.js__vm_l1__115c01fd09 status=empty_response source=input_fallback
+[kimi] launching depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 21/94] #21 websockets__ws_lib_subprotocol.js__vm_l1__d2575a615e status=empty_response source=input_fallback
+[kimi] start #26 doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 timeout=1800s
+[kimi] launching doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #27 marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 timeout=1800s[kimi 22/94] #22 repplus__rep-chrome_js_core_utils_dom.js__vm_l1__6ae778ce35 status=empty_response source=input_fallback
+
+[kimi] launching marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #28 dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 timeout=1800s
+[kimi 23/94] #23 marp-team__marpit_src_markdown_slide.js__vm_l1__9badbb4071 status=empty_response source=input_fallback
+[kimi] launching dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 24/94] #24 depjs__dep_lib_utils_cmd-shim.js__vm_l1__87f3c5ccd7 status=empty_response source=input_fallback
+[kimi] start #29 octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c timeout=1800s
+[kimi] launching octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 25/94] #25 depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63 status=empty_response source=input_fallback
+[kimi] start #30 posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 timeout=1800s
+[kimi] launching posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] start #31 metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 timeout=1800s
+[kimi 26/94] #26 doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 status=empty_response source=input_fallback
+[kimi] launching metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #32 errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 timeout=1800s[kimi 27/94] #27 marp-team__marpit_src_markdown_header_and_footer.js__vm_l1__8435c43102 status=empty_response source=input_fallback
+
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 28/94] #28 dropbox__dropbox-sdk-js_src_content-hasher.js__vm_l1__63ca4c3dd3 status=empty_response source=input_fallback
+[kimi] start #33 octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de timeout=1800s
+[kimi] launching octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 29/94] #29 octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c status=empty_response source=input_fallback
+[kimi] start #34 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 timeout=1800s
+[kimi] launching 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #35 marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 timeout=1800s
+[kimi 30/94] #30 posthtml__posthtml_lib_index.js__vm_l1__2f68fa67b7 status=empty_response source=input_fallback
+[kimi] launching marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 31/94] #32 errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 status=empty_response source=input_fallback
+[kimi] start #36 depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c timeout=1800s
+[kimi] launching depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 32/94] #31 metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 status=empty_response source=input_fallback
+[kimi] start #37 errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 timeout=1800s
+[kimi] launching errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 33/94] #33 octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de status=empty_response source=input_fallback
+[kimi] start #38 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 timeout=1800s
+[kimi] start #39 CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 timeout=1800s
+[kimi 34/94] #34 0xranx__OpenContext_src_core_config.js__vm_l1__377df28cf2 status=empty_response source=input_fallback
+[kimi] launching 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 35/94] #35 marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135 status=empty_response source=input_fallback
+[kimi] start #40 websockets__ws_lib_extension.js__vm_l1__8c91e2b061 timeout=1800s
+[kimi] launching websockets__ws_lib_extension.js__vm_l1__8c91e2b061 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 36/94] #36 depjs__dep_lib_install_installer_bin.js__vm_l1__9d9bdd4a2c status=empty_response source=input_fallback
+[kimi] start #41 seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 timeout=1800s
+[kimi] launching seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 37/94] #37 errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991 status=empty_response source=input_fallback
+[kimi] start #42 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] launching 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #43 agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 timeout=1800s
+[kimi 38/94] #39 CrazyTim__spin-wheel_src_util.js__vm_l1__1a787bfae5 status=empty_response source=input_fallback
+[kimi 39/94] #38 0xranx__OpenContext_src_core_store-native.js__vm_l1__2cbde2e788 status=empty_response source=input_fallback
+[kimi] start #44 ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a timeout=1800s
+[kimi] launching agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] launching ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 40/94] #40 websockets__ws_lib_extension.js__vm_l1__8c91e2b061 status=empty_response source=input_fallback
+[kimi] start #45 dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e timeout=1800s
+[kimi] system.version
+[kimi] launching dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #46 errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 timeout=1800s
+[kimi 41/94] #41 seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 status=empty_response source=input_fallback
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] system.version
+[kimi 42/94] #43 agent-sh__agentsys_lib_collectors_github.js__vm_l1__7add476581 status=empty_response source=input_fallback
+[kimi] start #47 ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf timeout=1800s
+[kimi] system.version
+[kimi] launching ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 43/94] #45 dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e status=empty_response source=input_fallback
+[kimi] start #48 agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 timeout=1800s
+[kimi] start #49 cli-table__cli-table3_src_utils.js__vm_l1__462d62946d timeout=1800s
+[kimi 44/94] #44 ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a status=empty_response source=input_fallback
+[kimi] launching agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching cli-table__cli-table3_src_utils.js__vm_l1__462d62946d model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 45/94] #42 0xranx__OpenContext_src_core_search_native-adapter.js__vm_l1__904e846130 status=empty_response source=input_fallback
+[kimi] start #50 errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 timeout=1800s
+[kimi] launching errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 46/94] #46 errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 status=empty_response source=input_fallback
+[kimi] start #51 iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 timeout=1800s
+[kimi] launching iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] system.version
+[kimi] system.version
+[kimi 47/94] #47 ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf status=empty_response source=input_fallback
+[kimi] start #52 marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 timeout=1800s
+[kimi 48/94] #49 cli-table__cli-table3_src_utils.js__vm_l1__462d62946d status=empty_response source=input_fallback
+[kimi] start #53 marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 timeout=1800s
+[kimi] launching marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 49/94] #48 agent-sh__agentsys_lib_discovery_index.js__vm_l1__33b4b7a9b0 status=empty_response source=input_fallback
+[kimi] start #54 seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 timeout=1800s
+[kimi 50/94] #50 errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 status=empty_response source=input_fallback
+[kimi] start #55 jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad timeout=1800s
+[kimi] launching seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 51/94] #51 iuccio__csvToJson_src_util_fileUtils.js__vm_l1__f11927fb64 status=empty_response source=input_fallback
+[kimi] start #56 sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e timeout=1800s
+[kimi] system.version
+[kimi] launching sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #57 eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 timeout=1800s
+[kimi 52/94] #53 marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2 status=empty_response source=input_fallback
+[kimi] launching eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 53/94] #54 seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 status=empty_response source=input_fallback
+[kimi] start #58 spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 timeout=1800s
+[kimi] launching spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 54/94] #52 marp-team__marpit_src_markdown_directives_apply.js__vm_l1__75d012c4d5 status=empty_response source=input_fallback
+[kimi] start #59 sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 timeout=1800s
+[kimi] system.version
+[kimi] launching sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 55/94] #55 jonschlinkert__gray-matter_index.js__vm_l1__30f20d43ad status=empty_response source=input_fallback
+[kimi] start #60 websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 timeout=1800s
+[kimi] launching websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 56/94] #56 sonnyp__aria2.js_src_Aria2.js__vm_l1__d73b66d31e status=empty_response source=input_fallback
+[kimi] start #61 CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f timeout=1800s
+[kimi] system.version
+[kimi] launching CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 57/94] #58 spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 status=empty_response source=input_fallback
+[kimi] start #62 gulpjs__liftoff_index.js__vm_l1__19e16af93f timeout=1800s
+[kimi 58/94] #57 eslint__markdown_src_language_markdown-language.js__vm_l1__90d1270c71 status=empty_response source=input_fallback
+[kimi] start #63 repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac timeout=1800s
+[kimi] launching gulpjs__liftoff_index.js__vm_l1__19e16af93f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] start #64 ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c timeout=1800s
+[kimi 59/94] #60 websockets__ws_lib_permessage-deflate.js__vm_l1__deba2ed460 status=empty_response source=input_fallback
+[kimi 60/94] #59 sockjs__sockjs-client_lib_transport_receiver_jsonp.js__vm_l1__6f34207904 status=empty_response source=input_fallback
+[kimi] start #65 protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 timeout=1800s
+[kimi] launching ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #66 marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 timeout=1800s
+[kimi 61/94] #61 CrazyTim__spin-wheel_src_item.js__vm_l1__33c11f3c6f status=empty_response source=input_fallback
+[kimi] launching marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 62/94] #63 repplus__rep-chrome_js_core_utils_misc.js__vm_l1__f5d8bc63ac status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] start #67 protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 timeout=1800s
+[kimi 63/94] #62 gulpjs__liftoff_index.js__vm_l1__19e16af93f status=empty_response source=input_fallback[kimi] start #68 cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 timeout=1800s
+
+[kimi] launching cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #69 octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 timeout=1800s
+[kimi 64/94] #65 protectwise__troika_packages_troika-animation_src_Tween.js__vm_l1__74ad00be43 status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] launching octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 65/94] #64 ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c status=empty_response source=input_fallback
+[kimi] start #70 errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b timeout=1800s
+[kimi] launching errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #71 mapbox__pbf_index.js__vm_l1__9f8e995e7e timeout=1800s
+[kimi 66/94] #66 marp-team__marpit_src_markdown_directives_parse.js__vm_l1__f8af5c47e5 status=empty_response source=input_fallback
+[kimi] launching mapbox__pbf_index.js__vm_l1__9f8e995e7e model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 67/94] #68 cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 status=empty_response source=input_fallback
+[kimi] start #72 websockets__ws_lib_sender.js__vm_l1__96d3a58aa3 timeout=1800s
+[kimi] system.version
+[kimi] launching websockets__ws_lib_sender.js__vm_l1__96d3a58aa3 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 68/94] #67 protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60 status=empty_response source=input_fallback
+[kimi] start #73 agent-sh__agentsys_bin_dev-cli.js__vm_l1__e4b945051f timeout=1800s
+[kimi] system.version
+[kimi] launching agent-sh__agentsys_bin_dev-cli.js__vm_l1__e4b945051f model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 69/94] #70 errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b status=empty_response source=input_fallback
+[kimi] start #74 dropbox__dropbox-sdk-js_src_filedownload.js__vm_l1__cdd6aafcdc timeout=1800s
+[kimi] launching dropbox__dropbox-sdk-js_src_filedownload.js__vm_l1__cdd6aafcdc model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 70/94] #69 octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 status=empty_response source=input_fallback
+[kimi] start #75 cli-table__cli-table3_src_table.js__vm_l1__a166226d13 timeout=1800s
+[kimi] launching cli-table__cli-table3_src_table.js__vm_l1__a166226d13 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 71/94] #71 mapbox__pbf_index.js__vm_l1__9f8e995e7e status=empty_response source=input_fallback
+[kimi] start #76 websockets__ws_lib_receiver.js__vm_l1__3fecddecf9 timeout=1800s
+[kimi] launching websockets__ws_lib_receiver.js__vm_l1__3fecddecf9 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 72/94] #72 websockets__ws_lib_sender.js__vm_l1__96d3a58aa3 status=empty_response source=input_fallback
+[kimi] start #77 repplus__rep-chrome_js_features_extractors_secrets.js__vm_l1__d311ed5504 timeout=1800s
+[kimi] system.version
+[kimi] launching repplus__rep-chrome_js_features_extractors_secrets.js__vm_l1__d311ed5504 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 73/94] #73 agent-sh__agentsys_bin_dev-cli.js__vm_l1__e4b945051f status=empty_response source=input_fallback
+[kimi] start #78 repplus__rep-chrome_js_core_state_index.js__vm_l1__c1eb3ae23a timeout=1800s
+[kimi] system.version[kimi] launching repplus__rep-chrome_js_core_state_index.js__vm_l1__c1eb3ae23a model=openai/gpt-5.6-sol alias=bench timeout=1800s
+
+[kimi] system.version
+[kimi 74/94] #74 dropbox__dropbox-sdk-js_src_filedownload.js__vm_l1__cdd6aafcdc status=empty_response source=input_fallback
+[kimi] start #79 confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2 timeout=1800s
+[kimi] launching confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #80 agent-sh__agentsys_lib_adapter-transforms.js__vm_l1__adeacda7a8 timeout=1800s
+[kimi 75/94] #75 cli-table__cli-table3_src_table.js__vm_l1__a166226d13 status=empty_response source=input_fallback
+[kimi] launching agent-sh__agentsys_lib_adapter-transforms.js__vm_l1__adeacda7a8 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi] start #81 mtth__avsc_lib_utils.js__vm_l1__f434520cfa timeout=1800s
+[kimi 76/94] #76 websockets__ws_lib_receiver.js__vm_l1__3fecddecf9 status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] launching mtth__avsc_lib_utils.js__vm_l1__f434520cfa model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 77/94] #78 repplus__rep-chrome_js_core_state_index.js__vm_l1__c1eb3ae23a status=empty_response source=input_fallback
+[kimi] start #82 pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab timeout=1800s
+[kimi] launching pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 78/94] #77 repplus__rep-chrome_js_features_extractors_secrets.js__vm_l1__d311ed5504 status=empty_response source=input_fallback
+[kimi] start #83 iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7 timeout=1800s
+[kimi] launching iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 79/94] #79 confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2 status=empty_response source=input_fallback
+[kimi] start #84 mtth__avsc_lib_specs.js__vm_l1__1cc045c05d timeout=1800s
+[kimi] system.version
+[kimi] launching mtth__avsc_lib_specs.js__vm_l1__1cc045c05d model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 80/94] #80 agent-sh__agentsys_lib_adapter-transforms.js__vm_l1__adeacda7a8 status=empty_response source=input_fallback
+[kimi] start #85 adobe__jsonschema2md_lib_markdownBuilder.js__vm_l1__a25fe199ed timeout=1800s
+[kimi] launching adobe__jsonschema2md_lib_markdownBuilder.js__vm_l1__a25fe199ed model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] system.version
+[kimi 81/94] #82 pchuri__confluence-cli_lib_analytics.js__vm_l1__e84d05ecab status=empty_response source=input_fallback
+[kimi] start #86 pchuri__confluence-cli_lib_macro-converter.js__vm_l1__31380d675c timeout=1800s
+[kimi] system.version
+[kimi 82/94] #81 mtth__avsc_lib_utils.js__vm_l1__f434520cfa status=empty_response source=input_fallback
+[kimi] start #87 iuccio__csvToJson_index.js__vm_l1__6296ffa97c timeout=1800s
+[kimi] launching iuccio__csvToJson_index.js__vm_l1__6296ffa97c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] launching pchuri__confluence-cli_lib_macro-converter.js__vm_l1__31380d675c model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 83/94] #83 iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7 status=empty_response source=input_fallback
+[kimi] start #88 LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5 timeout=1800s
+[kimi 84/94] #84 mtth__avsc_lib_specs.js__vm_l1__1cc045c05d status=empty_response source=input_fallback
+[kimi] start #89 CrazyTim__spin-wheel_src_wheel.js__vm_l1__137e3007d5 timeout=1800s
+[kimi] launching LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] launching CrazyTim__spin-wheel_src_wheel.js__vm_l1__137e3007d5 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 85/94] #85 adobe__jsonschema2md_lib_markdownBuilder.js__vm_l1__a25fe199ed status=empty_response source=input_fallback
+[kimi] start #90 agent-sh__agentsys_lib_enhance_agent-analyzer.js__vm_l1__9a6da8f7a9 timeout=1800s
+[kimi] system.version
+[kimi] launching agent-sh__agentsys_lib_enhance_agent-analyzer.js__vm_l1__9a6da8f7a9 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] start #91 websockets__ws_lib_stream.js__vm_l1__9603a346af timeout=1800s
+[kimi 86/94] #86 pchuri__confluence-cli_lib_macro-converter.js__vm_l1__31380d675c status=empty_response source=input_fallback
+[kimi] launching websockets__ws_lib_stream.js__vm_l1__9603a346af model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 87/94] #88 LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5 status=empty_response source=input_fallback
+[kimi] start #92 agent-sh__agentsys_lib_collectors_docs-patterns.js__vm_l1__2e219c7aff timeout=1800s
+[kimi] launching agent-sh__agentsys_lib_collectors_docs-patterns.js__vm_l1__2e219c7aff model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi] start #93 agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd timeout=1800s
+[kimi 88/94] #87 iuccio__csvToJson_index.js__vm_l1__6296ffa97c status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] launching agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi 89/94] #89 CrazyTim__spin-wheel_src_wheel.js__vm_l1__137e3007d5 status=empty_response source=input_fallback
+[kimi] start #94 agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4 timeout=1800s
+[kimi] launching agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4 model=openai/gpt-5.6-sol alias=bench timeout=1800s
+[kimi] system.version
+[kimi 90/94] #90 agent-sh__agentsys_lib_enhance_agent-analyzer.js__vm_l1__9a6da8f7a9 status=empty_response source=input_fallback
+[kimi] system.version
+[kimi 91/94] #91 websockets__ws_lib_stream.js__vm_l1__9603a346af status=empty_response source=input_fallback
+[kimi] system.version
+[kimi 92/94] #92 agent-sh__agentsys_lib_collectors_docs-patterns.js__vm_l1__2e219c7aff status=empty_response source=input_fallback
+[kimi] system.version
+[kimi] system.version
+[kimi 93/94] #93 agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd status=empty_response source=input_fallback
+[kimi 94/94] #94 agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4 status=empty_response source=input_fallback
+kimi complete: wrote 94 prediction(s) to /work/benchmark/results/results_gpt_sol/vm/kimi_code_gpt_sol_vm/predictions.jsonl

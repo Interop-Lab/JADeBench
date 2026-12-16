@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904",
+  "sample_id": "adb-082",
+  "candidate_path": "outputs/sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904.cjs",
+  "candidate_sha256": "b27d00bb89fb336d4912e1b02609135b9c94d6266f6730c7c68c849b9a955c7a",
+  "subject_id": "sockjs__sockjs-client::lib/transport/receiver/jsonp.js",
+  "build_id": "sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.3617,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 145374,
+    "output_chars": 15657,
+    "milliseconds": 3209.02,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e",
+  "sample_id": "adb-092",
+  "candidate_path": "outputs/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e.cjs",
+  "candidate_sha256": "383e3f87b5efde0609d264403855d58adefcabca9ed154aad00b3a3e900dee69",
+  "subject_id": "websockets__ws::lib/subprotocol.js",
+  "build_id": "websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 5.1085,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e/deobfuscated_websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e.cjs/deobfuscated.js\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting dynamic analysis (includes code execution)...\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting mixed analysis (static + dynamic)...\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e/deobfuscated_websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e.cjs\n",
+  "stderr_tail": "Browserslist: browsers data (caniuse-lite) is 19 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: object null using gscope\n"
+}

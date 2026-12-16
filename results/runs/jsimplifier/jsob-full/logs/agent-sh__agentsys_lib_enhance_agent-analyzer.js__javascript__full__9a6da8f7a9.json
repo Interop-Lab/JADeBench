@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9",
+  "sample_id": "adb-017",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9.cjs",
+  "candidate_sha256": "1bff2bc50a6dbe2cfc4047e50b5364a2331a0009325a5d0f59b70e6bc252c46c",
+  "subject_id": "agent-sh__agentsys::lib/enhance/agent-analyzer.js",
+  "build_id": "agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 299.5655,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9/deobfuscated_agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9.cjs/deobfuscated.js\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting dynamic analysis (includes code execution)...\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting mixed analysis (static + dynamic)...\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9/deobfuscated_agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9.cjs\n",
+  "stderr_tail": "Browserslist: browsers data (caniuse-lite) is 19 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: object null using gscope\n"
+}

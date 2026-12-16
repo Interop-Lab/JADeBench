@@ -1,0 +1,173 @@
+=== L0 GLM-5.3 jsob_corpus_full start 2026-09-18T08:20:40+00:00 ===
+69 pending; workers=5; output=/work/benchmark/results/L0_glm
+L0: 69 builds, 69 pending, workers=5, provider=sophnet, model=GLM-5.3, dry_run=False
+[L0 1/69] #1 0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2 status=request_error truncated=False
+[L0 2/69] #3 0xranx__OpenContext_src_core_store-native.js__javascript__full__2cbde2e788 status=request_error truncated=False
+[L0 3/69] #2 0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130 status=request_error truncated=False
+[L0 4/69] #4 CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f status=request_error truncated=False
+[L0 5/69] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__javascript__full__a0849b10ee status=request_error truncated=False
+[L0 6/69] #9 Midtrans__midtrans-nodejs-client_lib_httpClient.js__javascript__full__c179b1956f status=request_error truncated=False
+[L0 7/69] #6 CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5 status=request_error truncated=False
+[L0 8/69] #10 agent-sh__agentsys_lib_adapter-transforms.js__javascript__full__adeacda7a8 status=request_error truncated=False
+[L0 9/69] #11 agent-sh__agentsys_lib_collectors_github.js__javascript__full__7add476581 status=request_error truncated=False
+[L0 10/69] #13 agent-sh__agentsys_lib_discovery_index.js__javascript__full__33b4b7a9b0 status=request_error truncated=False
+[L0 11/69] #14 agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd status=request_error truncated=False
+[L0 12/69] #12 agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4 status=request_error truncated=False
+[L0 13/69] #15 agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9 status=request_error truncated=False
+[L0 14/69] #17 depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c status=request_error truncated=False
+[L0 15/69] #16 agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa status=request_error truncated=False
+[L0 16/69] #20 depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7 status=request_error truncated=False
+[L0 17/69] #21 depjs__dep_lib_utils_lifecycle.js__javascript__full__b156c77c41 status=request_error truncated=False
+[L0 18/69] #22 dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3 status=request_error truncated=False
+[L0 19/69] #23 errsole__errsole.js_lib_main_logs_index.js__javascript__full__ce88f0f991 status=request_error truncated=False
+[L0 20/69] #24 eslint__markdown_src_language_markdown-language.js__javascript__full__90d1270c71 status=request_error truncated=False
+[L0 21/69] #25 eslint__markdown_src_language_markdown-source-code.js__javascript__full__50f95c02c4 status=request_error truncated=False
+Terminated
+=== L0 GLM-5.3 jsob_corpus_full retry enable_thinking start 2026-09-18T08:21:23+00:00 ===
+L0: 69 builds, 69 pending, workers=5, provider=sophnet, model=GLM-5.3, dry_run=False
+[L0 04] CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f response=function
+[L0 1/69] #4 CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f status=ok truncated=False
+=== L0 GLM-5.3 jsob_corpus_full resume workers=5 2026-09-18T08:28:50+00:00 ===
+L0: 69 builds, 68 pending, workers=5, provider=sophnet, model=GLM-5.3, dry_run=False
+=== L0 GLM-5.2 jsob_corpus_full start 2026-09-18T08:30:50+00:00 ===
+L0: 69 builds, 69 pending, workers=5, provider=sophnet, model=GLM-5.2, dry_run=False
+[L0 05] CrazyTim__spin-wheel_src_util.js__javascript__full__1a787bfae5 response=function getRandomInt(min = 0, max = 100) {   min = Math.ceil(min);   max = Math.floor(max);   return Math.floor(Math.random() * (max - min)) + min; }  function getRandomFloat(min = 0, max = 1, decimals = 2) {   return parseFloat((Math.rand
+[L0 1/69] #5 CrazyTim__spin-wheel_src_util.js__javascript__full__1a787bfae5 status=ok truncated=False
+[L0 01] 0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2 response=I need to carefully analyze this obfuscated JavaScript to recover the original program. Let me trace through the string decoding and control flow.  Looking at the structure, this is a configuration management module with functions for getti
+[L0 2/69] #1 0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2 status=ok truncated=False
+[L0 02] 0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130 response=This is an extremely heavily obfuscated JavaScript program. After analyzing the structure, I can identify the following key components:  1. A string array rotation mechanism (`_0x3084` function and the self-invoking function that rotates it
+[L0 3/69] #2 0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130 status=ok truncated=False
+[L0 03] 0xranx__OpenContext_src_core_store-native.js__javascript__full__2cbde2e788 response=var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (mod, cache) => function() {   var obj = {};   return obj.default = {}, (cache || mod[__getOwnPropNames(mod)[0]])((cache = obj).default, obj), cache.exports; };  var requi
+[L0 4/69] #3 0xranx__OpenContext_src_core_store-native.js__javascript__full__2cbde2e788 status=ok truncated=False
+[L0 07] LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89 response=I need to analyze this heavily obfuscated JavaScript code. The code uses multiple layers of obfuscation including string encoding, control flow flattening, and dead code injection. Let me trace through the key structures.  The code appears
+[L0 5/69] #7 LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89 status=ok truncated=False
+[L0 04] CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f response=function getRandomInt(min = 0, max = 100) {   min = Math.ceil(min);   max = Math.floor(max);   return Math.floor(Math.random() * (max - min)) + min; }  function getRandomFloat(min = 0, max = 1, decimals = 2) {   return parseFloat((Math.rand
+[L0 6/69] #4 CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f status=ok truncated=False
+[L0 08] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__javascript__full__a0849b10ee response=```javascript 'use strict'; var _ = require('lodash');  var ApiConfig = class _ApiConfig {   constructor(options = {}) {     this.useMock = false;     this.apiKey = '';     this.apiSecret = '';     this.set(options);   }    toJSON() {     r
+[L0 7/69] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig.js__javascript__full__a0849b10ee status=ok truncated=False
+[L0 09] Midtrans__midtrans-nodejs-client_lib_httpClient.js__javascript__full__c179b1956f response=```javascript 'use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (cb, module) => function __require() {   return module || (cb(module = { exports: {} }, module.exports), module.exports); };  var require_midt
+[L0 8/69] #9 Midtrans__midtrans-nodejs-client_lib_httpClient.js__javascript__full__c179b1956f status=ok truncated=False
+[L0 11] agent-sh__agentsys_lib_collectors_github.js__javascript__full__7add476581 response='use strict';  const { execFileSync } = require('child_process');  const DEFAULT_OPTIONS = {   issueLimit: 100,   prLimit: 50,   milestoneLimit: 100,   timeout: 10000,   cwd: process.cwd() };  function execGh(args, options = {}) {   const r
+[L0 9/69] #11 agent-sh__agentsys_lib_collectors_github.js__javascript__full__7add476581 status=ok truncated=False
+[L0 13] agent-sh__agentsys_lib_discovery_index.js__javascript__full__33b4b7a9b0 response=var fs = require('fs'); var path = require('path'); var _cache = null; var _cacheRoot = null;  function parseFrontmatter(content) {   if (!content || !content.startsWith('---')) {     return {};   }   const endIdx = content.indexOf('---', 3
+[L0 10/69] #13 agent-sh__agentsys_lib_discovery_index.js__javascript__full__33b4b7a9b0 status=ok truncated=False
+[L0 15] agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9 response=I need to be honest about what I can accomplish here. This is an extremely heavily obfuscated JavaScript file (likely using a tool like `obfuscator.io` with string array rotation, control flow flattening, and dead code injection). The file
+[L0 11/69] #15 agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9 status=ok truncated=False
+[L0 10] agent-sh__agentsys_lib_adapter-transforms.js__javascript__full__adeacda7a8 response=I need to carefully analyze this heavily obfuscated JavaScript code. The code uses multiple layers of string encoding, function aliasing, and control flow obfuscation. Let me trace through the key structures.  Looking at the overall structu
+[L0 12/69] #10 agent-sh__agentsys_lib_adapter-transforms.js__javascript__full__adeacda7a8 status=ok truncated=False
+[L0 14] agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd response=I need to be honest about what I can see here. This is an extremely large obfuscated JavaScript file that uses multiple layers of string encoding, control flow flattening, and dead code injection. After careful analysis, I can identify the
+[L0 13/69] #14 agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd status=ok truncated=False
+[L0 17] depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  var shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/;  var replaceDoll
+[L0 14/69] #17 depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c status=ok truncated=False
+[L0 06] CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5 response=(function () {   'use strict';    function getRandomInt(min = 0, max = 100) {     min = Math.ceil(min);     max = Math.floor(max);     return Math.floor(Math.random() * (max - min)) + min;   }    function getRandomFloat(min = 0, max = 1, de
+[L0 15/69] #6 CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5 status=ok truncated=False
+[L0 19] depjs__dep_lib_run.js__javascript__full__115c01fd09 response=```javascript import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  const list_default = (pkg) => {   const scripts = pkg.scripts;   process.stdout.write(     'Lifecycle scripts:\n' +     Object.keys(scripts)
+[L0 16/69] #19 depjs__dep_lib_run.js__javascript__full__115c01fd09 status=ok truncated=False
+[L0 18] depjs__dep_lib_lock_locker.js__javascript__full__2577d1bd63 response=import { writeFileSync } from 'fs'; import path from 'path';  var pkgLockJSON = path.join(process.cwd(), 'package-lock.json');  var toIntegrity = (entry) => {   if (entry.integrity) return entry.integrity;   if (entry.resolved) return 'sha5
+[L0 17/69] #18 depjs__dep_lib_lock_locker.js__javascript__full__2577d1bd63 status=ok truncated=False
+[L0 21] depjs__dep_lib_utils_lifecycle.js__javascript__full__b156c77c41 response=```javascript import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  var pathKey = () => {   if (process.platform === 'win32') return 'Path';   const key = Object.keys(process.env).find(k => /^PATH$/i.test(k))
+[L0 18/69] #21 depjs__dep_lib_utils_lifecycle.js__javascript__full__b156c77c41 status=ok truncated=False
+[L0 16] agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa response=I'll analyze this obfuscated JavaScript code and recover the readable, behavior-preserving program. Let me trace through the string encodings, aliases, dispatch tables, and control flow to reconstruct the original code.  The code uses sever
+[L0 19/69] #16 agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa status=ok truncated=False
+[L0 22] dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 20/69] #22 dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3 status=ok truncated=False
+[L0 23] errsole__errsole.js_lib_main_logs_index.js__javascript__full__ce88f0f991 response=```javascript 'use strict'; var stream = require('stream'),     stripAnsi = require('strip-ansi'),     os = require('os'); var pid = process.pid,     isBun = typeof Bun !== 'undefined'; var LogLevel = {   'error': 'error',   'debug': 'debug
+[L0 21/69] #23 errsole__errsole.js_lib_main_logs_index.js__javascript__full__ce88f0f991 status=ok truncated=False
+[L0 26] ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471 response=import fs from 'fs';  var FileService = class {   static async writeFile(content, path) {     await fs.promises.writeFile(path, content);   }    static async readFile(path) {     const encoding = 'utf8';     const exists = !await this.exist
+[L0 22/69] #26 ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471 status=ok truncated=False
+[L0 25] eslint__markdown_src_language_markdown-source-code.js__javascript__full__50f95c02c4 response=import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit';  var lineEndingPattern = /\r\n|[\r\n]/u,     illegalShorthandTailPattern = /\]\[\s+\]$/u,     htmlCommentPattern = /<!--[\s\S]*?-->/gu;
+[L0 23/69] #25 eslint__markdown_src_language_markdown-source-code.js__javascript__full__50f95c02c4 status=ok truncated=False
+[L0 24] eslint__markdown_src_language_markdown-language.js__javascript__full__90d1270c71 response=import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit'; import { fromMarkdown } from 'mdast-util-from-markdown'; import { frontmatterFromMarkdown } from 'mdast-util-frontmatter'; import { gfmF
+[L0 24/69] #24 eslint__markdown_src_language_markdown-language.js__javascript__full__90d1270c71 status=ok truncated=False
+[L0 27] ferrislucas__promptr_src_services_TemplateLoader.js__javascript__full__a1bec98d1a response=import fs from 'fs'; import { Liquid } from 'liquidjs'; import path from 'path';  var FileService = class {   static async writeFile(content, filePath) {     await fs.promises.writeFile(filePath, content);   }    static async readFile(fileP
+[L0 25/69] #27 ferrislucas__promptr_src_services_TemplateLoader.js__javascript__full__a1bec98d1a status=ok truncated=False
+[L0 29] jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450 response=```javascript var TokenCounter = (function () {   'use strict';    const ENCODINGS = {     CL100K_BASE: 'cl100k_base',     P50K_BASE: 'p50k_base',     P50K_EDIT: 'p50k_edit',     R50K_BASE: 'r50k_base',     GPT2: 'gpt2',   };    const defau
+[L0 26/69] #29 jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450 status=ok truncated=False
+[L0 28] iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64 response=```javascript 'use strict'; const fs = require('fs');  class CsvToJsonError extends Error {   constructor(message, code, details = {}) {     super(message);     this.code = code;     this.details = details;     Error.captureStackTrace(this,
+[L0 27/69] #28 iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64 status=ok truncated=False
+[L0 31] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7 response=var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all) => {   for (
+[L0 28/69] #31 klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7 status=ok truncated=False
+[L0 30] jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad response=This is a heavily obfuscated version of the `gray-matter` library. Let me deobfuscate it by analyzing the structure and resolving the string encodings, aliases, and control flow.  The key observations: 1. The string array `_0x2ed5()` contai
+[L0 29/69] #30 jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad status=ok truncated=False
+[L0 33] marp-team__marpit_src_helpers_inline_style.js__javascript__full__e6ab425ded response=var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all) => {   for (
+[L0 30/69] #33 marp-team__marpit_src_helpers_inline_style.js__javascript__full__e6ab425ded status=ok truncated=False
+[L0 35] marp-team__marpit_src_markdown_directives_apply.js__javascript__full__75d012c4d5 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 31/69] #35 marp-team__marpit_src_markdown_directives_apply.js__javascript__full__75d012c4d5 status=ok truncated=False
+[L0 34] marp-team__marpit_src_markdown_comment.js__javascript__full__0dbdc567a2 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 32/69] #34 marp-team__marpit_src_markdown_comment.js__javascript__full__0dbdc567a2 status=ok truncated=False
+[L0 37] marp-team__marpit_src_markdown_directives_yaml.js__javascript__full__9574ef9135 response=var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all) => {   for (
+[L0 33/69] #37 marp-team__marpit_src_markdown_directives_yaml.js__javascript__full__9574ef9135 status=ok truncated=False
+[L0 38] marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102 response=var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __hasOwnProp = Ob
+[L0 34/69] #38 marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102 status=ok truncated=False
+[L0 32] koalazak__dorita980_index.js__javascript__full__613762911c response=I'll analyze this obfuscated JavaScript code and recover the readable, behavior-preserving program. This appears to be the `dorita980` library for controlling iRobot Roomba vacuums. Let me trace through the obfuscation to reconstruct the or
+[L0 35/69] #32 koalazak__dorita980_index.js__javascript__full__613762911c status=ok truncated=False
+[L0 36] marp-team__marpit_src_markdown_directives_parse.js__javascript__full__f8af5c47e5 response=Looking at this heavily obfuscated code, I need to trace through the string decoders, dispatch tables, and control flow to recover the original program. The code appears to be a Marpit directive parser module.  Let me analyze the key struct
+[L0 36/69] #36 marp-team__marpit_src_markdown_directives_parse.js__javascript__full__f8af5c47e5 status=ok truncated=False
+[L0 40] marp-team__marpit_src_markdown_slide.js__javascript__full__9badbb4071 response="use strict"; Object.defineProperty(exports, "__esModule", { value: true });  const __commonJS = (cb) => {   let module = { exports: {} };   cb(module, module.exports);   return module.exports; };  const require_plugin = __commonJS((module,
+[L0 37/69] #40 marp-team__marpit_src_markdown_slide.js__javascript__full__9badbb4071 status=ok truncated=False
+[L0 39] marp-team__marpit_src_markdown_heading_divider.js__javascript__full__468c33e3d8 response=var __create = Object.create,   __defProp = Object.defineProperty,   __getOwnPropDesc = Object.getOwnPropertyDescriptor,   __getOwnPropNames = Object.getOwnPropertyNames,   __getProtoOf = Object.getPrototypeOf;  var __hasOwnProp = Object.pr
+[L0 38/69] #39 marp-team__marpit_src_markdown_heading_divider.js__javascript__full__468c33e3d8 status=ok truncated=False
+[L0 42] octokatherine__readme.so_components_RawPreview.js__javascript__full__7feb2d73d4 response="use strict"; var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 39/69] #42 octokatherine__readme.so_components_RawPreview.js__javascript__full__7feb2d73d4 status=ok truncated=False
+[L0 43] pchuri__confluence-cli_bin_commands_export.js__javascript__full__a8aa5b50d0 response=I'll analyze this obfuscated JavaScript and recover the readable, behavior-preserving program.  Looking at the structure, this is a Confluence CLI export command module. Let me trace through the key functions and string decodings to reconst
+[L0 40/69] #43 pchuri__confluence-cli_bin_commands_export.js__javascript__full__a8aa5b50d0 status=ok truncated=False
+[L0 45] pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2 response='use strict'; var { scanBuffer, Verdict } = require('node-virus-scanner'),     NodeFile = globalThis.File ?? require('node:buffer').File;  var SCAN_KEYS = ['extensions', 'excludeExtensions', 'maxFileSize', 'maxFiles', 'timeout', 'scanArray'
+[L0 41/69] #45 pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2 status=ok truncated=False
+[L0 41] mtth__avsc_lib_utils.js__javascript__full__f434520cfa response=This is a heavily obfuscated version of the `avsc` (Apache Avro for JavaScript) utility library, specifically the `lib/utils.js` file. The obfuscation uses a custom string decoder, control flow flattening, and dead code injection. By resolv
+[L0 42/69] #41 mtth__avsc_lib_utils.js__javascript__full__f434520cfa status=ok truncated=False
+[L0 46] pompelmi__pompelmi_packages_testing_index.js__javascript__full__8af060f4dd response=```javascript 'use strict'; const { Verdict } = require('pompelmi');  function createMockScanner(verdict) {   if (verdict !== Verdict.Clean && verdict !== Verdict.Infected && verdict !== Verdict.Error) {     throw new TypeError('Invalid ver
+[L0 43/69] #46 pompelmi__pompelmi_packages_testing_index.js__javascript__full__8af060f4dd status=ok truncated=False
+[L0 12] agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4 response=```javascript 'use strict'; var __getOwnPropNames = Object.getOwnPropertyNames, __commonJS = (obj, exports) => function require() {   const exportsObj = {};   return exportsObj.default = {}, (exports || (exportsObj[__getOwnPropNames(exports
+[L0 44/69] #12 agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4 status=ok truncated=False
+[L0 49] protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8 response=var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all) => {   for (
+[L0 45/69] #49 protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8 status=ok truncated=False
+[L0 47] posthtml__posthtml_lib_index.js__javascript__full__2f68fa67b7 response=```javascript var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (callback, module) => function() {   return module || (callback[__getOwnPropNames(callback)[0]]((module = { exports: {} }).exports, module), module.exports);
+[L0 46/69] #47 posthtml__posthtml_lib_index.js__javascript__full__2f68fa67b7 status=ok truncated=False
+[L0 48] protectwise__troika_packages_troika-animation_src_MultiTween.js__javascript__full__453ebadd60 response=```javascript var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty;  var __export = (target, so
+[L0 47/69] #48 protectwise__troika_packages_troika-animation_src_MultiTween.js__javascript__full__453ebadd60 status=ok truncated=False
+[L0 50] protectwise__troika_packages_troika-animation_src_Tween.js__javascript__full__74ad00be43 response=var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all) => {   for (
+[L0 48/69] #50 protectwise__troika_packages_troika-animation_src_Tween.js__javascript__full__74ad00be43 status=ok truncated=False
+[L0 52] repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35 response=export function escapeHtml(text) {   const div = document.createElement('div');   div.textContent = text;   return div.innerHTML; }  export function escapeCsvField(value) {   if (value == null) return '';   const str = String(value);   if (
+[L0 49/69] #52 repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35 status=ok truncated=False
+[L0 54] ryanlelek__Raneto_app_functions_getFilepath.js__javascript__full__cb0838f128 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  const invalidChars = '/\?<>\:*|"';  function sanitizer(input) {   input = validator.blacklist(inp
+[L0 50/69] #54 ryanlelek__Raneto_app_functions_getFilepath.js__javascript__full__cb0838f128 status=ok truncated=False
+[L0 44] pchuri__confluence-cli_lib_analytics.js__javascript__full__e84d05ecab response=I need to analyze this heavily obfuscated JavaScript code. The code uses multiple layers of obfuscation including string array rotation, base64+RC4 string encoding, and control flow flattening. Let me trace through the key structures.  The
+[L0 51/69] #44 pchuri__confluence-cli_lib_analytics.js__javascript__full__e84d05ecab status=ok truncated=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate.route.js__javascript__full__60bece75f4 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  var invalidChars = '/';  function sanitizer(input) {   input = validator.whitelist(input, invalid
+[L0 52/69] #55 ryanlelek__Raneto_app_routes_categoryCreate.route.js__javascript__full__60bece75f4 status=ok truncated=False
+[L0 56] seppevs__migrate-mongo_lib_env_config.js__javascript__full__0685e04e15 response=import { createRequire } from 'module'; import { pathToFileURL } from 'url'; import path from 'path'; import fs from 'fs/promises';  var module_loader_default = {   require(id) {     const require = createRequire(pathToFileURL(path.join(pro
+[L0 53/69] #56 seppevs__migrate-mongo_lib_env_config.js__javascript__full__0685e04e15 status=ok truncated=False
+[L0 51] repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a response=const requestState = { requests: [], selectedRequest: null }; const filterState = {   currentFilter: 'all',   selectedMethods: new Set(),   starFilterActive: false,   currentColorFilter: 'all',   currentSearchTerm: '',   useRegex: false };
+[L0 54/69] #51 repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a status=ok truncated=False
+[L0 53] repplus__rep-chrome_js_core_utils_misc.js__javascript__full__f5d8bc63ac response=export function escapeHtml(str) {   const div = document.createElement('div');   div.textContent = str;   return div.innerHTML; }  export function escapeCsvField(value) {   if (value == null) return '';   const str = String(value);   if (st
+[L0 55/69] #53 repplus__rep-chrome_js_core_utils_misc.js__javascript__full__f5d8bc63ac status=ok truncated=False
+[L0 59] sockjs__sockjs-client_lib_transport_receiver_xhr.js__javascript__full__a85bd3e16b response='use strict';  var inherits = require('inherits'),     EventEmitter = require('events').EventEmitter,     debug = function() {};  if (process.env.NODE_ENV !== 'production') {   debug = require('debug')('sockjs-client:receiver:xhr'); }  func
+[L0 56/69] #59 sockjs__sockjs-client_lib_transport_receiver_xhr.js__javascript__full__a85bd3e16b status=ok truncated=False
+[L0 57] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__javascript__full__a97acf0e4e response='use strict';  var inherits = require('inherits'); var EventEmitter = require('events').EventEmitter; var EventSourceDriver = require('eventsource'); var debug = function() {};  if (process.env.NODE_ENV !== 'production') {   debug = require
+[L0 57/69] #57 sockjs__sockjs-client_lib_transport_receiver_eventsource.js__javascript__full__a97acf0e4e status=ok truncated=False
+[L0 60] sockjs__sockjs-client_lib_utils_event.js__javascript__full__3107dc2fbf response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (cb, mod) => function __require() {   var obj = {};   Object.defineProperty(obj, '__esModule', { value: true });   (mod || (cb(__getOwnPropNames(cb)[0]), mo
+[L0 58/69] #60 sockjs__sockjs-client_lib_utils_event.js__javascript__full__3107dc2fbf status=ok truncated=False
+[L0 63] websockets__ws_lib_buffer-util.js__javascript__full__da2ae9dbc0 response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (callback, module) => function () {   return module || (callback[__getOwnPropNames(callback)[0]])((module = { exports: {} }).exports, module), module.export
+[L0 59/69] #63 websockets__ws_lib_buffer-util.js__javascript__full__da2ae9dbc0 status=ok truncated=False
+[L0 58] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904 response=I'll analyze this obfuscated JavaScript code to recover the original program. The code uses a string array, a string decoder function with RC4/base64, and various alias functions to hide its logic. Let me trace through the key parts.  The c
+[L0 60/69] #58 sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904 status=ok truncated=False
+[L0 61] sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e response=import { EventEmitter } from 'events';  class JSONRPCError extends Error {   constructor({ message, code, data }) {     super(message);     this.code = code;     if (data) this.data = data;     this.name = this.constructor.name;   } }  if (
+[L0 61/69] #61 sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e status=ok truncated=False
+[L0 62] sonnyp__aria2.js_src_JSONRPCClient.js__javascript__full__60d0be6e4c response=// Decompiled with Garble, a JavaScript obfuscator. function promiseEvent(target, eventName) {   const controller = new AbortController();   const {signal} = controller;   return new Promise((resolve, reject) => {     target.addEventListene
+[L0 62/69] #62 sonnyp__aria2.js_src_JSONRPCClient.js__javascript__full__60d0be6e4c status=ok truncated=False
+[L0 64] websockets__ws_lib_extension.js__javascript__full__8c91e2b061 response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (callback, module) => function () {   return module || __getOwnPropNames(callback)[0] && (module = { exports: {} }), callback(module.exports, module), modul
+[L0 63/69] #64 websockets__ws_lib_extension.js__javascript__full__8c91e2b061 status=ok truncated=False
+[L0 65] websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460 response=```javascript 'use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (callback, module) => function () {   var data = {};   data.exports = {};   (callback(__getOwnPropNames(callback)[0], data), data), data.expor
+[L0 64/69] #65 websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460 status=ok truncated=False
+[L0 69] websockets__ws_lib_validation.js__javascript__full__b461670fdf response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (callback, module) => function() {   return module || (module = { exports: {} }), callback(module, module.exports), module.exports; };  var require_constant
+[L0 65/69] #69 websockets__ws_lib_validation.js__javascript__full__b461670fdf status=ok truncated=False
+[L0 68] websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames;  var __commonJS = (cb, mod) => function __require() {   var cache = {};   return (mod = cache[''] = {}, cb(mod.exports, mod), mod.exports); };  var require_constants = __com
+[L0 66/69] #68 websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e status=ok truncated=False
+[L0 66] websockets__ws_lib_sender.js__javascript__full__96d3a58aa3 response=This is an extremely heavily obfuscated JavaScript file. After careful analysis of the structure, I can identify this as the `Sender` class from the `ws` (WebSocket) library. The obfuscation uses:  1. A string array rotation mechanism 2. Mu
+[L0 67/69] #66 websockets__ws_lib_sender.js__javascript__full__96d3a58aa3 status=ok truncated=False
+[L0 67] websockets__ws_lib_stream.js__javascript__full__9603a346af response='use strict';  var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (cb, mod) => function __require() {   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports; };  var require_co
+[L0 68/69] #67 websockets__ws_lib_stream.js__javascript__full__9603a346af status=ok truncated=False
+[L0 20] depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7 response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  var shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/;  var replaceDoll
+[L0 69/69] #20 depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7 status=ok truncated=False
+L0 complete: wrote 69 prediction(s) to /work/benchmark/results/L0_glm/predictions.jsonl
+=== L0 GLM-5.2 JS-OB done exit:0 2026-09-18T08:49:42+00:00 ===

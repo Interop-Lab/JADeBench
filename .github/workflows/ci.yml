@@ -31,6 +31,7 @@ jobs:
       - run: python3 scripts/check_repository.py
       - run: python3 scripts/check_release_safety.py
       - run: python3 scripts/reproduce_results.py --check
+      - run: python3 scripts/check_run_logs.py
       - run: python3 scripts/reproduce_codenet_results.py --check
       - run: python3 -m compileall -q baselines corpus evaluators obfuscators sandbox scripts
       - run: python3 evaluators/tests/test_metrics.py

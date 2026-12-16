@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e",
+  "sample_id": "adb-084",
+  "candidate_path": "outputs/sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e.mjs",
+  "candidate_sha256": "b9d77fbd7926230cdd21af42e5be89fb5e18d9e3d3078560ebd8ae5d9c0f1866",
+  "subject_id": "sonnyp__aria2.js::src/Aria2.js",
+  "build_id": "sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.0678,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 56841,
+    "output_chars": 8119,
+    "milliseconds": 2936.163,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

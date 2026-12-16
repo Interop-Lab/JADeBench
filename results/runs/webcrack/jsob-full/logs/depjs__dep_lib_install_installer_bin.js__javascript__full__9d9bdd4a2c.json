@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c",
+  "sample_id": "adb-023",
+  "candidate_path": "outputs/depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c.mjs",
+  "candidate_sha256": "4a8712f9441259ef20fa8bbd784f3a341da801a71402f6011b23faad6f624ffc",
+  "subject_id": "depjs__dep::lib/install/installer/bin.js",
+  "build_id": "depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.2613,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 52821,
+    "output_chars": 7617,
+    "milliseconds": 2088.296,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

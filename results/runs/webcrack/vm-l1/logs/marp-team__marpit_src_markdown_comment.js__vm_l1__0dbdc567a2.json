@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2",
+  "sample_id": "adb-043",
+  "candidate_path": "outputs/marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2.cjs",
+  "candidate_sha256": "2156012551b25353ed464c3c1bec349e7eb7daa769064aa135bec9d518bbec17",
+  "subject_id": "marp-team__marpit::src/markdown/comment.js",
+  "build_id": "marp-team__marpit_src_markdown_comment.js__vm_l1__0dbdc567a2",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.2407,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 245936,
+    "output_chars": 372577,
+    "milliseconds": 13735.385,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

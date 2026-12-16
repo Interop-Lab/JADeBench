@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471",
+  "sample_id": "adb-033",
+  "candidate_path": "outputs/ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471.mjs",
+  "candidate_sha256": "8a76b722d53cc752fc431ac006bf8c236450cafedbe1ff7b7aa04b68cf953644",
+  "subject_id": "ferrislucas__promptr::src/services/ConfigService.js",
+  "build_id": "ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 11.8073,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 227197,
+    "output_chars": 354389,
+    "milliseconds": 11255.5,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

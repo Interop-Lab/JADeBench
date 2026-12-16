@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64",
+  "sample_id": "adb-037",
+  "candidate_path": "outputs/iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64.cjs",
+  "candidate_sha256": "f53b6ba256539611dba164c1b694b6392aee16d8a0de3e27dda90ad4a019028b",
+  "subject_id": "iuccio__csvToJson::src/util/fileUtils.js",
+  "build_id": "iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.1873,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 106146,
+    "output_chars": 12376,
+    "milliseconds": 2964.425,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

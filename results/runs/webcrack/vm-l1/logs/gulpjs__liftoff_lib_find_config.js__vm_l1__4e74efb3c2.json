@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2",
+  "sample_id": "adb-034",
+  "candidate_path": "outputs/gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2.cjs",
+  "candidate_sha256": "0a43a10f41b321b0c1a574fd9dafe2e13b6ee2b2631a6997f3b1b8c50a400819",
+  "subject_id": "gulpjs__liftoff::lib/find_config.js",
+  "build_id": "gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.2595,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 227866,
+    "output_chars": 356026,
+    "milliseconds": 13532.63,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5",
+  "sample_id": "adb-006",
+  "candidate_path": "outputs/CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5.mjs",
+  "candidate_sha256": "d35fb7b81ed8d8f7f39712b7a57fc25bf088c44b2c42da7c11821ba6e678c06a",
+  "subject_id": "CrazyTim__spin-wheel::src/wheel.js",
+  "build_id": "CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 5.3666,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 367461,
+    "output_chars": 48592,
+    "milliseconds": 5184.528,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a",
+  "sample_id": "adb-068",
+  "candidate_path": "outputs/repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a.mjs",
+  "candidate_sha256": "c4a707d482bb9a201263da98046fee287ccd8bf7292cad9d6334f252a56f3b9a",
+  "subject_id": "repplus__rep-chrome::js/core/state/index.js",
+  "build_id": "repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 4.2557,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a.mjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a/deobfuscated_repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a.mjs\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: [1:137719-1:137720]: Expected ')'\nwebcrack processing error: Unexpected token, expected \",\" (1:137719)\n"
+}

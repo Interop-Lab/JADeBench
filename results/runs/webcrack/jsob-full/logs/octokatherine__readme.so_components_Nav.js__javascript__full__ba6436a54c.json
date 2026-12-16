@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.octokatherine__readme.so_components_Nav.js__javascript__full__ba6436a54c",
+  "sample_id": "adb-055",
+  "candidate_path": "outputs/octokatherine__readme.so_components_Nav.js__javascript__full__ba6436a54c.cjs",
+  "candidate_sha256": "da171e76a3dc9a8b5eb2ea57d95e7ce106cbba8d3b2c27dc9e8bd8db2ec55aa6",
+  "subject_id": "octokatherine__readme.so::components/Nav.js",
+  "build_id": "octokatherine__readme.so_components_Nav.js__javascript__full__ba6436a54c",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 1.6562,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 34714,
+    "output_chars": 4921,
+    "milliseconds": 1342.226,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

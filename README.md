@@ -76,9 +76,9 @@ Full execution scoring requires the project-specific oracle environments; see [r
 
 - `benchmark/realworld93`: the 93 originals, 93 JSO/full builds, 93 VM builds, manifests, and licenses.
 - `results/paper`: final-paper per-output metrics and the separate RQ1 cohort.
-- `results/runs`: submitted candidate programs and historical diagnostic scores.
+- `results/runs`: submitted candidates, historical diagnostics and [redacted run logs](results/README.md#run-logs).
 - `evaluators`: full-workload execution, syntax, CodeBLEU-R, ROUGE-L, and judge protocols.
 - `baselines`, `sandbox`, `corpus`, `obfuscators`: adapters and construction/evaluation tooling.
 - `samples/diverse6`: a six-subject integration fixture, not a performance result.
 
-The MIT license covers repository-authored code and documentation. Upstream programs and derivatives retain their own licenses; see [third-party notices](benchmark/realworld93/THIRD_PARTY_NOTICES.md). No credentials, prompts, transcripts, or private workspaces are included. Citation metadata is in [CITATION.cff](CITATION.cff).
+The MIT license covers repository-authored code and documentation. Upstream programs and derivatives retain their own licenses; see [third-party notices](benchmark/realworld93/THIRD_PARTY_NOTICES.md). The [run logs](results/README.md#run-logs) include prompts and partial tool output. Read them as untrusted text. Citation metadata is in [CITATION.cff](CITATION.cff).

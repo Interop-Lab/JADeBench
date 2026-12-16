@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135",
+  "sample_id": "adb-046",
+  "candidate_path": "outputs/marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135.cjs",
+  "candidate_sha256": "843ea51d454b742871d4b0e78056337f831bbf88be57268a9018e9a9e223e6a5",
+  "subject_id": "marp-team__marpit::src/markdown/directives/yaml.js",
+  "build_id": "marp-team__marpit_src_markdown_directives_yaml.js__vm_l1__9574ef9135",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.1597,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 239073,
+    "output_chars": 367086,
+    "milliseconds": 13629.17,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

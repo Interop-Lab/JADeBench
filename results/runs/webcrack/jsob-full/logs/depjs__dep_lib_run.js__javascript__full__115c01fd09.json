@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.depjs__dep_lib_run.js__javascript__full__115c01fd09",
+  "sample_id": "adb-025",
+  "candidate_path": "outputs/depjs__dep_lib_run.js__javascript__full__115c01fd09.mjs",
+  "candidate_sha256": "87b01a5f5d0fde3123e4f72737bae0fa736f34af5bfebcb213867dddd10a5eb3",
+  "subject_id": "depjs__dep::lib/run.js",
+  "build_id": "depjs__dep_lib_run.js__javascript__full__115c01fd09",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.0288,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 45158,
+    "output_chars": 3523,
+    "milliseconds": 2709.035,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8",
+  "sample_id": "adb-066",
+  "candidate_path": "outputs/protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8.cjs",
+  "candidate_sha256": "f78df1d160fefd2c94b88003115398b0f854a25bfb68718422417c2fce434172",
+  "subject_id": "protectwise__troika::packages/troika-animation/src/SpringTween.js",
+  "build_id": "protectwise__troika_packages_troika-animation_src_SpringTween.js__vm_l1__f8e33639b8",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.5446,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 233386,
+    "output_chars": 361624,
+    "milliseconds": 14137.157,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

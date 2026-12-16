@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.octokatherine__readme.so_components_Tabs.js__javascript__full__8663e45b00",
+  "sample_id": "adb-059",
+  "candidate_path": "outputs/octokatherine__readme.so_components_Tabs.js__javascript__full__8663e45b00.cjs",
+  "candidate_sha256": "037702c2bd3231df9eab58a0574e880bf7f6e4dc58b10fdf23f2b2cc303b6709",
+  "subject_id": "octokatherine__readme.so::components/Tabs.js",
+  "build_id": "octokatherine__readme.so_components_Tabs.js__javascript__full__8663e45b00",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.2807,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 18739,
+    "output_chars": 2843,
+    "milliseconds": 1882.493,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

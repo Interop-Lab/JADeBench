@@ -1,0 +1,82 @@
+09-27 14:11:41 | INFO | load deobfuscation results: /work/benchmark/results/codenet_results/codex_gpt_sol_sample100_full/jsdeobs_eval_retest17.jsonl
+09-27 14:11:41 | INFO | [+] Start evaluation...
+09-27 14:11:41 | INFO | [+] Creating a container 'eval_js_codex_retest17' from image 'node:18.19.0'
+dc2cf8dcae2bdc1c04007adc02354486ee37a1f760c9e55a13da9ff0ba0072ef
+
+filter:   0%|          | 0/17 [00:00<?, ?it/s]
+filter:   6%|▌         | 1/17 [00:00<00:11,  1.40it/s]
+filter:  12%|█▏        | 2/17 [00:01<00:09,  1.60it/s]
+filter:  18%|█▊        | 3/17 [00:01<00:08,  1.65it/s]
+filter:  24%|██▎       | 4/17 [00:02<00:07,  1.69it/s]
+filter:  29%|██▉       | 5/17 [00:03<00:07,  1.70it/s]
+filter:  35%|███▌      | 6/17 [00:03<00:06,  1.71it/s]
+filter:  41%|████      | 7/17 [00:04<00:05,  1.73it/s]
+filter:  47%|████▋     | 8/17 [00:04<00:05,  1.73it/s]
+filter:  53%|█████▎    | 9/17 [00:05<00:04,  1.70it/s]
+filter:  59%|█████▉    | 10/17 [00:05<00:04,  1.68it/s]
+filter:  65%|██████▍   | 11/17 [00:06<00:03,  1.67it/s]
+filter:  71%|███████   | 12/17 [00:07<00:02,  1.68it/s]
+filter:  76%|███████▋  | 13/17 [00:07<00:02,  1.66it/s]
+filter:  82%|████████▏ | 14/17 [00:08<00:01,  1.66it/s]
+filter:  88%|████████▊ | 15/17 [00:09<00:01,  1.63it/s]
+filter:  94%|█████████▍| 16/17 [00:09<00:00,  1.60it/s]
+filter: 100%|██████████| 17/17 [00:10<00:00,  1.60it/s]
+filter: 100%|██████████| 17/17 [00:10<00:00,  1.65it/s]
+
+syntax evaluation:   0%|          | 0/17 [00:00<?, ?it/s]
+syntax evaluation:   6%|▌         | 1/17 [00:00<00:03,  4.31it/s]
+syntax evaluation:  12%|█▏        | 2/17 [00:00<00:03,  4.21it/s]
+syntax evaluation:  18%|█▊        | 3/17 [00:00<00:03,  4.23it/s]
+syntax evaluation:  24%|██▎       | 4/17 [00:00<00:03,  4.24it/s]
+syntax evaluation:  29%|██▉       | 5/17 [00:01<00:02,  4.24it/s]
+syntax evaluation:  35%|███▌      | 6/17 [00:01<00:02,  4.18it/s]
+syntax evaluation:  41%|████      | 7/17 [00:01<00:02,  4.18it/s]
+syntax evaluation:  47%|████▋     | 8/17 [00:01<00:02,  4.12it/s]
+syntax evaluation:  53%|█████▎    | 9/17 [00:02<00:01,  4.08it/s]
+syntax evaluation:  59%|█████▉    | 10/17 [00:02<00:01,  4.10it/s]
+syntax evaluation:  65%|██████▍   | 11/17 [00:02<00:01,  4.01it/s]
+syntax evaluation:  71%|███████   | 12/17 [00:02<00:01,  3.99it/s]
+syntax evaluation:  76%|███████▋  | 13/17 [00:03<00:01,  3.96it/s]
+syntax evaluation:  82%|████████▏ | 14/17 [00:03<00:00,  3.91it/s]
+syntax evaluation:  88%|████████▊ | 15/17 [00:03<00:00,  3.87it/s]
+syntax evaluation:  94%|█████████▍| 16/17 [00:03<00:00,  3.85it/s]
+syntax evaluation: 100%|██████████| 17/17 [00:04<00:00,  3.87it/s]
+syntax evaluation: 100%|██████████| 17/17 [00:04<00:00,  4.02it/s]
+09-27 14:11:56 | WARNING | [+] Syntax pass rate: 17/17 = 1.0
+09-27 14:11:56 | INFO | [+] Start following evaluations...
+
+evaluation:   0%|          | 0/17 [00:00<?, ?it/s]
+evaluation:   6%|▌         | 1/17 [00:00<00:01,  8.25it/s]
+evaluation:  12%|█▏        | 2/17 [00:00<00:02,  5.91it/s]
+evaluation:  18%|█▊        | 3/17 [00:00<00:02,  6.64it/s]
+evaluation:  24%|██▎       | 4/17 [00:00<00:01,  6.84it/s]
+evaluation:  29%|██▉       | 5/17 [00:00<00:01,  7.35it/s]
+evaluation:  35%|███▌      | 6/17 [00:00<00:01,  7.81it/s]
+evaluation:  41%|████      | 7/17 [00:00<00:01,  8.06it/s]
+evaluation:  47%|████▋     | 8/17 [00:01<00:01,  8.22it/s]
+evaluation:  53%|█████▎    | 9/17 [00:01<00:00,  8.32it/s]
+evaluation:  59%|█████▉    | 10/17 [00:01<00:00,  8.26it/s]
+evaluation:  65%|██████▍   | 11/17 [00:01<00:00,  8.37it/s]
+evaluation:  71%|███████   | 12/17 [00:01<00:00,  8.47it/s]
+evaluation:  76%|███████▋  | 13/17 [00:01<00:00,  8.30it/s]
+evaluation:  82%|████████▏ | 14/17 [00:01<00:00,  7.84it/s]
+evaluation:  88%|████████▊ | 15/17 [00:01<00:00,  7.94it/s]
+evaluation:  94%|█████████▍| 16/17 [00:02<00:00,  8.00it/s]
+evaluation: 100%|██████████| 17/17 [00:02<00:00,  7.60it/s]
+evaluation: 100%|██████████| 17/17 [00:02<00:00,  7.77it/s]
+09-27 14:12:09 | INFO | [+] Save metrics into file: /work/benchmark/results/codenet_results/codex_gpt_sol_sample100_full/jsdeobs_eval_retest17.metrics.jsonl
+{
+    "syntax_pass": 1.0,
+    "exe_pass": 0.0,
+    "code_bleu_codebleu": 0.25413973641221393,
+    "code_bleu_ngram_match_score": 0.03499344320622162,
+    "code_bleu_weighted_ngram_match_score": 0.0545439202971994,
+    "code_bleu_syntax_match_score": 0.5320360569883668,
+    "code_bleu_dataflow_match_score": 0.39498552515706775,
+    "code_complexity_difference_score": 0.897733357094412,
+    "code_complexity_length_score": 0.8763607171709203,
+    "code_complexity_increase_maintainability": 0.015491174906334585,
+    "code_complexity_new_decrease_cyclomatic": 0.8107726391053653,
+    "code_complexity_new_decrease_halstead_len": 0.933540609172685,
+    "code_complexity_new_decrease_halstead_effort": 0.980528034623884
+}

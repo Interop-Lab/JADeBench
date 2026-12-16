@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c",
+  "sample_id": "adb-085",
+  "candidate_path": "outputs/sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c.mjs",
+  "candidate_sha256": "77cbccb2b4cb3072c19d8039b802201ef0c6d8be50ede05944e6b90ac40e1654",
+  "subject_id": "sonnyp__aria2.js::src/JSONRPCClient.js",
+  "build_id": "sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 12.2391,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 241544,
+    "output_chars": 370753,
+    "milliseconds": 11805.949,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

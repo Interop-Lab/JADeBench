@@ -64,14 +64,15 @@ contains no model output and is not a baseline result.
 Do not commit:
 
 - project checkouts, package environments, caches, or generated sandboxes;
-- model transcripts, prompts, raw responses, checkpoints, or provider identifiers;
+- unreviewed model logs or prompts, raw API responses, checkpoints, or provider identifiers.
 - local absolute paths, credentials, authorization headers, or private URLs;
 - commercial binaries or output without explicit redistribution permission;
 - external research repositories whose redistribution terms are unresolved.
 
 Canonical final predictions and transformed programs may be published only
 with their subject attribution and after upstream and provider terms have been
-reviewed. Intermediate responses and reasoning traces are not release results.
+reviewed. The [run logs](../results/README.md#run-logs) document the retained evidence and
+its limits. Use the frozen paper records for reported metrics.
 
 ## Minimum provenance for a result
 

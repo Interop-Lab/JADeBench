@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.seppevs__migrate-mongo_lib_actions_up.js__javascript__full__380ea58a84",
+  "sample_id": "adb-079",
+  "candidate_path": "outputs/seppevs__migrate-mongo_lib_actions_up.js__javascript__full__380ea58a84.mjs",
+  "candidate_sha256": "29a92c800e642c27efa3c83c46807a099a9001c46b73b99cfa2480d43e43517f",
+  "subject_id": "seppevs__migrate-mongo::lib/actions/up.js",
+  "build_id": "seppevs__migrate-mongo_lib_actions_up.js__javascript__full__380ea58a84",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.6411,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 54885,
+    "output_chars": 11329,
+    "milliseconds": 2487.46,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

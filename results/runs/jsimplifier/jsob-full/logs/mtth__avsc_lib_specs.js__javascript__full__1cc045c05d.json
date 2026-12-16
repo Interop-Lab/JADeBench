@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.mtth__avsc_lib_specs.js__javascript__full__1cc045c05d",
+  "sample_id": "adb-051",
+  "candidate_path": "outputs/mtth__avsc_lib_specs.js__javascript__full__1cc045c05d.cjs",
+  "candidate_sha256": "ec243b8a16e41e180c31ea7d5711815c970cdf80ba8fc26b96a5c5b8c5dab510",
+  "subject_id": "mtth__avsc::lib/specs.js",
+  "build_id": "mtth__avsc_lib_specs.js__javascript__full__1cc045c05d",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 3.5222,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/mtth__avsc_lib_specs.js__javascript__full__1cc045c05d',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/mtth__avsc_lib_specs.js__javascript__full__1cc045c05d.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/mtth__avsc_lib_specs.js__javascript__full__1cc045c05d/deobfuscated_mtth__avsc_lib_specs.js__javascript__full__1cc045c05d.cjs\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: [1:196851-1:205487]: Unterminated regular expression\nwebcrack processing error: Unexpected token, expected \",\" (1:205540)\n"
+}

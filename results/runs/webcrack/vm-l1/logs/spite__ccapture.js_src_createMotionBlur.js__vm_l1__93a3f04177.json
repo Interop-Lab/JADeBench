@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177",
+  "sample_id": "adb-086",
+  "candidate_path": "outputs/spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177.mjs",
+  "candidate_sha256": "ebf50260c56481d0db239bacb7429d3252607f7a6d5ae8be18bce92a93ab8e24",
+  "subject_id": "spite__ccapture.js::src/createMotionBlur.js",
+  "build_id": "spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.8077,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 247853,
+    "output_chars": 374903,
+    "milliseconds": 14246.456,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

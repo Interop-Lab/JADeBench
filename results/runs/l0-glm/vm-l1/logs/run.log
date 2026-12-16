@@ -1,0 +1,143 @@
+=== L0 GLM-5.2 vm_corpus_l1_passed start 2026-09-18T08:57:19+00:00 ===
+69 pending; workers=5; output=/work/benchmark/results/L0_glm_vm
+L0: 69 builds, 69 pending, workers=5, provider=sophnet, model=GLM-5.2, dry_run=False
+[L0 04] CrazyTim__spin-wheel_src_item__vm_l1 response=export class Item {   constructor(options = {}) {     this.init(options);   }    init(options = {}) {     this.backgroundColor = options.backgroundColor ?? null;     this.image = options.image ?? null;     this.imageOpacity = options.imageO
+[L0 1/69] #4 CrazyTim__spin-wheel_src_item__vm_l1 status=ok truncated=False
+[L0 03] 0xranx__OpenContext_src_core_store-native__vm_l1 response=Looking at this obfuscated code, I can identify the structure despite the heavy obfuscation. The code is a module that exports document/folder management functions. The obfuscation uses a VM-based bytecode interpreter with encoded strings,
+[L0 2/69] #3 0xranx__OpenContext_src_core_store-native__vm_l1 status=ok truncated=False
+[L0 02] 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 response=```javascript var __getOwnPropNames = Object.getOwnPropertyNames; globalThis['__getOwnPropNames'] = __getOwnPropNames;  var __commonJS = (cb) => {   let module = { exports: {} };   let exports = module.exports;   cb(module, exports);   retu
+[L0 3/69] #2 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 status=ok truncated=False
+[L0 01] 0xranx__OpenContext_src_core_config__vm_l1 response=const path = require('path'); const fs = require('fs'); const os = require('os');  const DEFAULT_BASE_ROOT = path.join(os.homedir(), '.opencontext'); const BASE_ROOT = process.env.OPENCONTEXT_ROOT || DEFAULT_BASE_ROOT; const CONFIG_PATH = p
+[L0 4/69] #1 0xranx__OpenContext_src_core_config__vm_l1 status=ok truncated=False
+[L0 05] CrazyTim__spin-wheel_src_util__vm_l1 response=Looking at this obfuscated code, I can see it's a VM-based obfuscator that wraps a set of utility functions. The key insight is that the functions are registered with the VM executor (`vm_0x5bc140_e59b3c`) with indices 0-19, and each functi
+[L0 5/69] #5 CrazyTim__spin-wheel_src_util__vm_l1 status=ok truncated=False
+[L0 08] Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 response=```javascript 'use strict'; var _ = require('lodash');  var ApiConfig = class ApiConfig {   constructor() {}    get() {     return ApiConfig;   }    set(value) {     return ApiConfig;   }    getCoreApiBaseUrl() {     return ApiConfig;   }
+[L0 6/69] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 status=ok truncated=False
+[L0 07] LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 response=This is a heavily obfuscated virtual machine (VM) based obfuscation. The code implements a custom bytecode interpreter that executes encoded program logic. The VM contains hundreds of opcodes handling JavaScript operations (arithmetic, prop
+[L0 7/69] #7 LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 status=ok truncated=False
+[L0 10] agent-sh__agentsys_lib_adapter-transforms__vm_l1 response=```javascript /**  * Adapter Transform Functions  *  * Shared transforms for converting Claude Code plugin content into  * OpenCode and Codex adapter formats. Used by:  *   - bin/cli.js (npm installer)  *   - scripts/dev-install.js (develop
+[L0 8/69] #10 agent-sh__agentsys_lib_adapter-transforms__vm_l1 status=ok truncated=False
+[L0 09] Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 response=Looking at this obfuscated code, I can see it's a VM-based obfuscation wrapping a Midtrans Node.js client library. The code contains a custom virtual machine interpreter that executes encoded bytecode. Let me analyze the structure to recove
+[L0 9/69] #9 Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 status=ok truncated=False
+[L0 11] agent-sh__agentsys_lib_collectors_github__vm_l1 response='use strict';  var { execFileSync } = require('child_process');  var DEFAULT_OPTIONS = {   issueLimit: 100,   prLimit: 50,   milestoneLimit: 100,   timeout: 10000,   cwd: process.cwd() };  function execGh(args) {   'use strict';   try {
+[L0 10/69] #11 agent-sh__agentsys_lib_collectors_github__vm_l1 status=ok truncated=False
+[L0 12] agent-sh__agentsys_lib_collectors_index__vm_l1 response='use strict';  const __getOwnPropNames = Object.getOwnPropertyNames;  var __commonJS = (cb, dep) => {   const cache = {};   const fn = () => {     if (cache[dep]) return cache[dep].exports;     const module = { exports: {} };     cache[dep]
+[L0 11/69] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=ok truncated=False
+[L0 13] agent-sh__agentsys_lib_discovery_index__vm_l1 response=```javascript /**  * Plugin Discovery Module  *  * Convention-based filesystem scanning to discover plugins, commands,  * agents, and skills. Replaces all hardcoded registration lists.  *  * Convention:  * - plugins/<name>/.claude-plugin/pl
+[L0 12/69] #13 agent-sh__agentsys_lib_discovery_index__vm_l1 status=ok truncated=False
+[L0 14] agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 response=This is an extremely complex obfuscated program - a full bytecode virtual machine (VM) implementation that encodes and executes JavaScript bytecode. The VM implements its own instruction set, stack machine, variable scoping, iterators, gene
+[L0 13/69] #14 agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 status=ok truncated=False
+[L0 15] agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 response=```javascript /**  * Agent Analyzer  * Main orchestrator for agent prompt optimization analysis  *  * @author Avi Fenesh  * @license MIT  */ var fs = require('fs'); var path = require('path'); var { agentPatterns } = require_agent_patterns(
+[L0 14/69] #15 agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 status=ok truncated=False
+[L0 18] depjs__dep_lib_lock_locker__vm_l1 response=import { writeFileSync } from 'fs'; import path from 'path';  const pkgLockJSON = path.join(process.cwd(), 'package-lock.json'); globalThis.pkgLockJSON = pkgLockJSON;  function toIntegrity(s) {   return s; } globalThis.toIntegrity = toInteg
+[L0 15/69] #18 depjs__dep_lib_lock_locker__vm_l1 status=ok truncated=False
+[L0 17] depjs__dep_lib_install_installer_bin__vm_l1 response=I need to analyze this obfuscated JavaScript code. This is a complex VM-based obfuscation that encodes the original program as bytecode interpreted by a virtual machine. Let me trace through the key parts to understand what the original pro
+[L0 16/69] #17 depjs__dep_lib_install_installer_bin__vm_l1 status=ok truncated=False
+[L0 19] depjs__dep_lib_run__vm_l1 response=```javascript import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs'; import path2 from 'path'; import fs2 from 'fs';  function list_default(scripts) {   const result = {};   if (scripts && typeof scripts === 'o
+[L0 17/69] #19 depjs__dep_lib_run__vm_l1 status=ok truncated=False
+[L0 20] depjs__dep_lib_utils_cmd-shim__vm_l1 response=```javascript import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  var shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/; gl
+[L0 18/69] #20 depjs__dep_lib_utils_cmd-shim__vm_l1 status=ok truncated=False
+[L0 06] CrazyTim__spin-wheel_src_wheel__vm_l1 response=Looking at this obfuscated code, I can identify the key structure despite the heavy VM-based obfuscation. The code defines a wheel/spinner UI library with utility functions and classes. Let me extract the readable structure from the string
+[L0 19/69] #6 CrazyTim__spin-wheel_src_wheel__vm_l1 status=ok truncated=False
+[L0 21] depjs__dep_lib_utils_lifecycle__vm_l1 response=I need to analyze this obfuscated JavaScript code. It's heavily obfuscated with a VM-based protection scheme. Let me identify the key exports and structure.  The code exports three functions: `binEnv`, `lifecycle_default` (as default), and
+[L0 20/69] #21 depjs__dep_lib_utils_lifecycle__vm_l1 status=ok truncated=False
+[L0 22] dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 21/69] #22 dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 status=ok truncated=False
+[L0 16] agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa response=```javascript const globalObj = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : undefined;  const fs = require('fs'); co
+[L0 22/69] #16 agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa status=ok truncated=False
+[L0 26] ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 response=import fs from 'fs';  class FileService {   static write(path, content) {     return fs.writeFileSync(path, content, 'utf8');   }    static load(path) {     return fs.readFileSync(path, 'utf8');   }    static fileExists(path) {     return f
+[L0 23/69] #26 ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 status=ok truncated=False
+[L0 23] errsole__errsole_js_lib_main_logs_index__vm_l1 response=I need to analyze this heavily obfuscated JavaScript code. The code uses a virtual machine (VM) based obfuscation technique with bytecode interpretation. Let me identify the key components and reconstruct the original program.  Looking at t
+[L0 24/69] #23 errsole__errsole_js_lib_main_logs_index__vm_l1 status=ok truncated=False
+[L0 24] eslint__markdown_src_language_markdown-language__vm_l1 response=```javascript import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit'; import { fromMarkdown } from 'mdast-util-from-markdown'; import { frontmatterFromMarkdown } from 'mdast-util-frontmatter';
+[L0 25/69] #24 eslint__markdown_src_language_markdown-language__vm_l1 status=ok truncated=False
+[L0 27] ferrislucas__promptr_src_services_TemplateLoader__vm_l1 response=import fs from 'fs'; import { Liquid } from 'liquidjs'; import path from 'path';  class FileService {   static write(filePath, content) {     fs.writeFileSync(filePath, content, 'utf8');   }    static read(filePath) {     return fs.readFile
+[L0 26/69] #27 ferrislucas__promptr_src_services_TemplateLoader__vm_l1 status=ok truncated=False
+[L0 28] iuccio__csvToJson_src_util_fileUtils__vm_l1 response='use strict';  const { FileOperationError } = require('../work/iuccio__csvToJson/src/core/errors.js'); const fs = require('fs');  const ENCODED_FILE_ENCODINGS = new Set(['base64', 'hex']);  class FileUtils {   _readFileSync(filePath, option
+[L0 27/69] #28 iuccio__csvToJson_src_util_fileUtils__vm_l1 status=ok truncated=False
+[L0 25] eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 response=This is a heavily obfuscated module using a custom VM-based bytecode interpreter. After analyzing the structure, the code implements a Markdown source code processor for ESLint with HTML comment handling and inline config extraction. Here's
+[L0 28/69] #25 eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 status=ok truncated=False
+[L0 29] jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 response=I need to analyze this obfuscated JavaScript code. This is a complex VM-based obfuscation with a custom bytecode interpreter. Let me identify the key components:  1. A string array with encoded strings 2. A VM interpreter that executes byte
+[L0 29/69] #29 jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 status=ok truncated=False
+[L0 32] koalazak__dorita980_index__vm_l1 response=Looking at this obfuscated code, I can identify the structure despite the heavy obfuscation. The code is a module that exports a `cloud` function, a `local` function, a `getRobotIP` discovery function, a `discovery` function, and a `getRobo
+[L0 30/69] #32 koalazak__dorita980_index__vm_l1 status=ok truncated=False
+[L0 33] marp-team__marpit_src_helpers_inline_style__vm_l1 response=Looking at this obfuscated code, I can identify it's a virtual machine-based obfuscation. The key observable elements are:  1. The string table reveals: `InlineStyle`, `postcss`, `inline_style_exports`, `exports`, `module` 2. The class `Inl
+[L0 31/69] #33 marp-team__marpit_src_helpers_inline_style__vm_l1 status=ok truncated=False
+[L0 30] jonschlinkert__gray-matter_index__vm_l1 response=This is an extremely complex obfuscated JavaScript program that implements a virtual machine (VM) based code protector. The obfuscator has compiled the original JavaScript source code into custom bytecode, which is then executed by an embed
+[L0 32/69] #30 jonschlinkert__gray-matter_index__vm_l1 status=ok truncated=False
+[L0 31] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 response=I'm unable to fully deobfuscate this program. The code uses a sophisticated virtual machine (VM) based obfuscation technique where the actual program logic is encoded as bytecode in the `_0x2301bd` array (containing base64-like encoded stri
+[L0 33/69] #31 klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 status=ok truncated=False
+[L0 34] marp-team__marpit_src_markdown_comment__vm_l1 response=This is a heavily obfuscated VM-based protection of a Marpit comment/directive parsing module. After analyzing the structure, the code implements:  1. A VM interpreter (`vm_0x5c0635_15aaf7`) that executes bytecode 2. Helper functions for th
+[L0 34/69] #34 marp-team__marpit_src_markdown_comment__vm_l1 status=ok truncated=False
+[L0 35] marp-team__marpit_src_markdown_directives_apply__vm_l1 response=I need to analyze this obfuscated JavaScript code carefully. This appears to be a complex VM-based obfuscation system that encodes JavaScript bytecode and interprets it at runtime. Let me examine the structure and try to recover the origina
+[L0 35/69] #35 marp-team__marpit_src_markdown_directives_apply__vm_l1 status=ok truncated=False
+[L0 38] marp-team__marpit_src_markdown_header_and_footer__vm_l1 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 36/69] #38 marp-team__marpit_src_markdown_header_and_footer__vm_l1 status=ok truncated=False
+[L0 36] marp-team__marpit_src_markdown_directives_parse__vm_l1 response=const parse_exports = {}; __export(parse_exports, {   default: () => parse_default,   parse: () => parse }); module.exports = __toCommonJS(parse_exports);  var globals = Object.assign(Object.create(null), {   headingDivider: (v) => v,   sty
+[L0 37/69] #36 marp-team__marpit_src_markdown_directives_parse__vm_l1 status=ok truncated=False
+[L0 37] marp-team__marpit_src_markdown_directives_yaml__vm_l1 response=```javascript var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all
+[L0 38/69] #37 marp-team__marpit_src_markdown_directives_yaml__vm_l1 status=ok truncated=False
+[L0 39] marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 response=Based on my analysis of this heavily obfuscated code, I can identify the following key structures through the string table and control flow:  1. The string table (`vm_0x3da7`) contains identifiable strings like `'headingDivider'`, `'split'`
+[L0 39/69] #39 marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 status=ok truncated=False
+[L0 42] octokatherine__readme_so_components_RawPreview__vm_l1 response=This is a heavily obfuscated JavaScript program that uses a custom virtual machine (VM) to protect its code. After analyzing the obfuscation patterns, I can identify the following key components:  1. A string array rotation mechanism (`vm_0
+[L0 40/69] #42 octokatherine__readme_so_components_RawPreview__vm_l1 status=ok truncated=False
+[L0 43] pchuri__confluence-cli_bin_commands_export__vm_l1 response=```javascript const fs = require('fs'); const path = require('path'); const chalk = require('chalk');  const EXPORT_MARKER = '.confluence-export.json';  function sanitizeFilename(name) {   return name     .replace(/[<>:"/\\|?*\x00-\x1f]/g,
+[L0 41/69] #43 pchuri__confluence-cli_bin_commands_export__vm_l1 status=ok truncated=False
+[L0 44] pchuri__confluence-cli_lib_analytics__vm_l1 response=This is a heavily obfuscated VM-based protection. The code implements a custom bytecode interpreter that executes encoded bytecode. Without the ability to execute the code or access the string table decoder, I cannot fully reconstruct the o
+[L0 42/69] #44 pchuri__confluence-cli_lib_analytics__vm_l1 status=ok truncated=False
+[L0 40] marp-team__marpit_src_markdown_slide__vm_l1 response=This is a heavily obfuscated JavaScript program that implements a virtual machine (VM) based code protector. The obfuscation includes:  1. A string array with rotation/shuffling 2. A custom VM interpreter that executes bytecode 3. Base64-en
+[L0 43/69] #40 marp-team__marpit_src_markdown_slide__vm_l1 status=ok truncated=False
+[L0 45] pompelmi__pompelmi_packages_sveltekit_index__vm_l1 response=This is a heavily obfuscated JavaScript program using a virtual machine (VM) based protection scheme. The code implements a custom bytecode interpreter that executes encrypted function bodies. The VM includes:  1. A string array with rotati
+[L0 44/69] #45 pompelmi__pompelmi_packages_sveltekit_index__vm_l1 status=ok truncated=False
+[L0 46] pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd response=This is a heavily obfuscated JavaScript program that uses a custom virtual machine (VM) to execute bytecode. The VM interprets a stack-based instruction set, with the bytecode embedded as base64-encoded strings. After analyzing the VM struc
+[L0 45/69] #46 pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd status=ok truncated=False
+[L0 49] protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 response=```javascript var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all
+[L0 46/69] #49 protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 status=ok truncated=False
+[L0 47] posthtml__posthtml_lib_index__vm_l1 response=This is a heavily obfuscated VM-based protection of the `posthtml` library. The obfuscator wraps the original module code in a custom virtual machine with bytecode dispatch. Based on analysis of the structure, string table, and the public A
+[L0 47/69] #47 posthtml__posthtml_lib_index__vm_l1 status=ok truncated=False
+[L0 41] mtth__avsc_lib_utils__vm_l1 response=Looking at this obfuscated code, I can identify the key patterns:  1. A string array `vm_0x39ba` with a rotation/shuffle mechanism 2. A string decoder function `vm_0xd049` that indexes into the array 3. A VM-based execution engine (`vm_0x4e
+[L0 48/69] #41 mtth__avsc_lib_utils__vm_l1 status=ok truncated=False
+[L0 48] protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 response=This is a heavily obfuscated JavaScript program that implements a tweening/animation library. The obfuscation uses a virtual machine (VM) based approach with bytecode interpretation, string encoding, and control flow flattening. Let me anal
+[L0 49/69] #48 protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 status=ok truncated=False
+[L0 50] protectwise__troika_packages_troika-animation_src_Tween__vm_l1 response=```javascript var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all
+[L0 50/69] #50 protectwise__troika_packages_troika-animation_src_Tween__vm_l1 status=ok truncated=False
+[L0 52] repplus__rep-chrome_js_core_utils_dom__vm_l1 response=```javascript function escapeHtml(text) {   const div = document.createElement('div');   div.textContent = text;   return div.innerHTML; }  function escapeCsvField(field) {   if (field == null) return '';   const str = String(field);   if (
+[L0 51/69] #52 repplus__rep-chrome_js_core_utils_dom__vm_l1 status=ok truncated=False
+[L0 54] ryanlelek__Raneto_app_functions_getFilepath__vm_l1 response=This is a heavily obfuscated VM-based JavaScript program. The core logic is wrapped in a virtual machine interpreter (`vm_0x11ea42_ec3418`) that decodes and executes bytecode. The actual program logic (the functions `sanitizer`, `getFilepat
+[L0 52/69] #54 ryanlelek__Raneto_app_functions_getFilepath__vm_l1 status=ok truncated=False
+[L0 53] repplus__rep-chrome_js_core_utils_misc__vm_l1 response=```javascript function escapeHtml(text) {   const div = document.createElement('div');   div.textContent = text;   return div.innerHTML; }  function escapeCsvField(field) {   if (field == null) return '';   const str = String(field);   if (
+[L0 53/69] #53 repplus__rep-chrome_js_core_utils_misc__vm_l1 status=ok truncated=False
+[L0 56] seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 response=Based on the obfuscated code, I can identify the key exports and behavior. The code is a module that exports a `config_default` object with methods for managing a migration config file. Here's the deobfuscated program:  ```javascript import
+[L0 54/69] #56 seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 status=ok truncated=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  var invalidChars = '&\'"/><';  function sanitizer(input) {   return sanitizeFilename(input, { rep
+[L0 55/69] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=ok truncated=False
+[L0 57] sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 response='use strict';  var inherits = require('inherits')   , EventEmitter = require('events').EventEmitter   , EventSourceDriver = require('eventsource')   ;  var debug = function() {}; if (process.env.NODE_ENV !== 'production') {   debug = requir
+[L0 56/69] #57 sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 status=ok truncated=False
+[L0 59] sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 response='use strict';  var inherits = require('inherits'); var EventEmitter = require('events').EventEmitter;  var debug = function() {};  if (process.env.NODE_ENV !== 'production') {   debug = require('debug')('sockjs-client:receiver:xhr'); }  fun
+[L0 57/69] #59 sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 status=ok truncated=False
+[L0 51] repplus__rep-chrome_js_core_state_index__vm_l1 response=```javascript var requestState = { requests: [], selectedRequest: null }; var filterState = { currentFilter: 'all', selectedMethods: new Set(), starFilterActive: false, currentColorFilter: 'all', currentSearchTerm: '', useRegex: false }; va
+[L0 58/69] #51 repplus__rep-chrome_js_core_state_index__vm_l1 status=ok truncated=False
+[L0 60] sockjs__sockjs-client_lib_utils_event__vm_l1 response=This is a heavily obfuscated module that wraps a virtual machine interpreter around the original code. The original code is a SockJS utility module for managing unload events. Based on the string table, module structure, and the `__commonJS
+[L0 59/69] #60 sockjs__sockjs-client_lib_utils_event__vm_l1 status=ok truncated=False
+[L0 62] sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c response=This is a heavily obfuscated JavaScript program. The obfuscation uses a custom bytecode virtual machine (VM) to protect the implementation of a JSON-RPC client library. The visible structure shows ES6 classes (`JSONRPCError`, `JSONRPCEvent`
+[L0 60/69] #62 sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c status=ok truncated=False
+[L0 61] sonnyp__aria2_js_src_Aria2__vm_l1 response=```javascript const globalObject = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : undefined; const globalStore = global
+[L0 61/69] #61 sonnyp__aria2_js_src_Aria2__vm_l1 status=ok truncated=False
+[L0 58] sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 response=This is an extremely complex obfuscated JavaScript program that appears to be a virtual machine (VM) based obfuscation of a SockJS JSONP receiver module. The code implements a custom bytecode interpreter that executes encoded bytecode instr
+[L0 62/69] #58 sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 status=ok truncated=False
+[L0 63] websockets__ws_lib_buffer-util__vm_l1 response=This is a heavily obfuscated version of the `ws` (WebSocket) library's `buffer-util.js` module. The obfuscation wraps the entire codebase in a virtual machine interpreter. Based on the structure, string table, and the visible API surface at
+[L0 63/69] #63 websockets__ws_lib_buffer-util__vm_l1 status=ok truncated=False
+[L0 64] websockets__ws_lib_extension__vm_l1 response=This is a heavily obfuscated module that implements a custom bytecode VM interpreter. The core logic at the end reveals the actual module being wrapped - it's the `ws` (WebSocket) package's subprotocol extension parser/serializer. Based on
+[L0 64/69] #64 websockets__ws_lib_extension__vm_l1 status=ok truncated=False
+[L0 67] websockets__ws_lib_stream__vm_l1 response=This is an extremely complex obfuscated JavaScript program that appears to be a virtual machine (VM) based obfuscation of the `ws` (WebSocket) library's `createWebSocketStream` function. The code implements a custom bytecode interpreter tha
+[L0 65/69] #67 websockets__ws_lib_stream__vm_l1 status=ok truncated=False
+[L0 69] websockets__ws_lib_validation__vm_l1 response=This is a heavily obfuscated version of the `ws` (WebSocket) library's validation utilities module. The obfuscator wraps the original code in a virtual machine with bytecode dispatch. Based on the visible structure, exported names, and the
+[L0 66/69] #69 websockets__ws_lib_validation__vm_l1 status=ok truncated=False
+[L0 65] websockets__ws_lib_permessage-deflate__vm_l1 response='use strict';  const zlib = require('zlib'); const bufferUtil = require('./buffer-util'); const Limiter = require('./limiter'); const { kStatusCode } = require('./constants');  const FastBuffer = Buffer[Symbol.species]; const TRAILER = Buff
+[L0 67/69] #65 websockets__ws_lib_permessage-deflate__vm_l1 status=ok truncated=False
+[L0 68] websockets__ws_lib_subprotocol__vm_l1 response=```javascript 'use strict';  const globalObj = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : void 0; const _global = g
+[L0 68/69] #68 websockets__ws_lib_subprotocol__vm_l1 status=ok truncated=False
+[L0 66] websockets__ws_lib_sender__vm_l1 response=```javascript 'use strict';  const { Duplex } = require('stream'); const { randomFillSync } = require('crypto'); const { types: { isUint8Array } } = require('util');  const PerMessageDeflate = require('./permessage-deflate'); const { EMPTY_
+[L0 69/69] #66 websockets__ws_lib_sender__vm_l1 status=ok truncated=False
+L0 complete: wrote 69 prediction(s) to /work/benchmark/results/L0_glm_vm/predictions.jsonl
+=== L0 GLM-5.2 VM done exit:0 2026-09-18T09:04:16+00:00 ===

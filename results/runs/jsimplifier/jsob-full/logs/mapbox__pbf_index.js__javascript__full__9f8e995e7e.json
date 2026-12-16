@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.mapbox__pbf_index.js__javascript__full__9f8e995e7e",
+  "sample_id": "adb-041",
+  "candidate_path": "outputs/mapbox__pbf_index.js__javascript__full__9f8e995e7e.mjs",
+  "candidate_sha256": "218fedafcb785c8bfb8b4f8ab26103e2d8623b6210f9cbee32c25fe28c1af5c1",
+  "subject_id": "mapbox__pbf::index.js",
+  "build_id": "mapbox__pbf_index.js__javascript__full__9f8e995e7e",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 440.0135,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/mapbox__pbf_index.js__javascript__full__9f8e995e7e',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/mapbox__pbf_index.js__javascript__full__9f8e995e7e.mjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/mapbox__pbf_index.js__javascript__full__9f8e995e7e/deobfuscated_mapbox__pbf_index.js__javascript__full__9f8e995e7e.mjs/deobfuscated.js\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting dynamic analysis (includes code execution)...\n",
+  "stderr_tail": "Browserslist: browsers data (caniuse-lite) is 19 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\n\n<--- Last few GCs --->\n\n[3034291:0x31089000]   434377 ms: Mark-Compact 4053.4 (4135.4) -> 4039.3 (4137.2) MB, pooled: 0 MB, 1784.33 / 0.00 ms  (average mu = 0.051, current mu = 0.021) allocation failure; scavenge might not succeed\n[3034291:0x31089000]   436209 ms: Mark-Compact 4055.0 (4137.2) -> 4040.9 (4138.9) MB, pooled: 0 MB, 1800.04 / 0.00 ms  (average mu = 0.035, current mu = 0.017) allocation failure; scavenge might not succeed\n\n\n<--- JS stacktrace --->\n\nFATAL ERROR: Ineffective mark-compacts near heap limit Allocation failed - JavaScript heap out of memory\n----- Native stack trace -----\n\n 1: 0xe40d24 node::OOMErrorHandler(char const*, v8::OOMDetails const&) [node]\n 2: 0x1216be0 v8::Utils::ReportOOMFailure(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]\n 3: 0x1216eb7 v8::internal::V8::FatalProcessOutOfMemory(v8::internal::Isolate*, char const*, v8::OOMDetails const&) [node]\n 4: 0x1444875  [node]\n 5: 0x14448a3  [node]\n 6: 0x145d97a  [node]\n 7: 0x1460b48  [node]\n 8: 0x1cc69b1  [node]\n"
+}

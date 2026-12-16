@@ -1,0 +1,147 @@
+=== L0 openai/gpt-5.6-sol vm_corpus_l1_passed resume start 2026-09-18T13:29:54+00:00 ===
+skipping 10 existing predictions; 59 pending; workers=5; provider=routerone
+L0: 69 builds, 59 pending, workers=5, provider=routerone, model=openai/gpt-5.6-sol, dry_run=False
+[L0 02] 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 response="use strict";  const native = require("../native"); const {   normalizeResults,   formatPlain,   formatJson } = require("./formatter");  const isNativeAvailable = native.isAvailable; const getNativeError = native.getError;  function require
+[L0 1/59] #2 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 status=ok truncated=False
+[L0 04] CrazyTim__spin-wheel_src_item__vm_l1 response=const arcAdjust = -90; const baseCanvasSize = 500; const dragCapturePeriod = 250;  const AlignText = Object.freeze({   left: "left",   right: "right",   center: "center" });  const Defaults = Object.freeze({   wheel: {     borderColor: "#ff
+[L0 2/59] #4 CrazyTim__spin-wheel_src_item__vm_l1 status=ok truncated=False
+[L0 01] 0xranx__OpenContext_src_core_config__vm_l1 response=const path = require('path'); const fs = require('fs'); const os = require('os');  const DEFAULT_BASE_ROOT = path.join(os.homedir(), '.opencontext'); const BASE_ROOT = process.env.OPENCONTEXT_ROOT || DEFAULT_BASE_ROOT; const CONFIG_PATH = p
+[L0 3/59] #1 0xranx__OpenContext_src_core_config__vm_l1 status=ok truncated=False
+[L0 03] 0xranx__OpenContext_src_core_store-native__vm_l1 response="use strict";  const native = require("../work/0xranx__OpenContext/src/core/native.js");  const isNativeAvailable = native.isAvailable; const getNativeError = native.getError;  function handleResult(result) {   return result; }  function ca
+[L0 4/59] #3 0xranx__OpenContext_src_core_store-native__vm_l1 status=ok truncated=False
+[L0 09] Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 response='use strict';  const axios = require('axios').default; const querystring = require('querystring');  class MidtransError extends Error {   constructor(message, httpStatusCode, ApiResponse, rawHttpClientData) {     super(message);     this.na
+[L0 5/59] #9 Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 status=ok truncated=False
+[L0 06] CrazyTim__spin-wheel_src_wheel__vm_l1 response=const arcAdjust = -90; const baseCanvasSize = 500; const dragCapturePeriod = 250;  const AlignText = Object.freeze({   left: "left",   right: "right",   center: "center", });  const Defaults = Object.freeze({   wheel: {     borderColor: "#0
+[L0 6/59] #6 CrazyTim__spin-wheel_src_wheel__vm_l1 status=ok truncated=False
+[L0 7/59] #5 CrazyTim__spin-wheel_src_util__vm_l1 status=empty_response truncated=False
+[L0 10] agent-sh__agentsys_lib_adapter-transforms__vm_l1 response="use strict";  const discovery = require("../work/agent-sh__agentsys/lib/discovery/index.js");  const TOOL_NAMES = {   Agent: "task",   AskUserQuestion: "question",   Bash: "bash",   Edit: "edit",   Glob: "glob",   Grep: "grep",   LS: "list
+[L0 8/59] #10 agent-sh__agentsys_lib_adapter-transforms__vm_l1 status=ok truncated=False
+[L0 11] agent-sh__agentsys_lib_collectors_github__vm_l1 response='use strict';  const { execFileSync } = require('child_process');  const DEFAULT_OPTIONS = {   issueLimit: 100,   prLimit: 50,   milestoneLimit: 100,   timeout: 10000,   cwd: process.cwd() };  function normalizeOptions(options) {   return {
+[L0 9/59] #11 agent-sh__agentsys_lib_collectors_github__vm_l1 status=ok truncated=False
+[L0 14] agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 response='use strict';  const collectors = require('./lib/collectors');  const DEFAULT_OPTIONS = {   sources: ['github', 'docs', 'codebase'],   depth: 'thorough',   issueLimit: collectors.github.DEFAULT_OPTIONS.issueLimit,   prLimit: collectors.gith
+[L0 10/59] #14 agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 status=ok truncated=False
+[L0 13] agent-sh__agentsys_lib_discovery_index__vm_l1 response=const fs = require('fs'); const path = require('path');  let _cache = null; let _cacheRoot = null;  function parseFrontmatter(content) {   if (typeof content !== 'string') {     return {};   }    const match = content.match(/^---\s*\r?\n([\
+[L0 11/59] #13 agent-sh__agentsys_lib_discovery_index__vm_l1 status=ok truncated=False
+[L0 17] depjs__dep_lib_install_installer_bin__vm_l1 response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import fs from 'fs'; import path from 'path';  const shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/; const nm =
+[L0 12/59] #17 depjs__dep_lib_install_installer_bin__vm_l1 status=ok truncated=False
+[L0 15] agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 response='use strict';  const fs = require('fs'); const path = require('path');  let agentPatterns = {}; let atomicWrite; let fixer; let reporter;  try {   ({ agentPatterns } = require('../work/agent-sh__agentsys/lib/enhance/agent-patterns.js')); }
+[L0 13/59] #15 agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 status=ok truncated=False
+[L0 18] depjs__dep_lib_lock_locker__vm_l1 response=import { writeFileSync } from 'fs'; import path from 'path';  const pkgLockJSON = path.join(process.cwd(), 'package-lock.json');  const toIntegrity = value => {   if (value == null) return value;   if (typeof value === 'string') return valu
+[L0 14/59] #18 depjs__dep_lib_lock_locker__vm_l1 status=ok truncated=False
+[L0 19] depjs__dep_lib_run__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  const pathKey = () => (process.platform === 'win32' ? 'Path' : 'PATH');  const binEnv = (env = process.env) => {   const key = pathKey();   const binPath
+[L0 15/59] #19 depjs__dep_lib_run__vm_l1 status=ok truncated=False
+[L0 16/59] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 status=empty_response truncated=False
+[L0 22] dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 response="use strict";  var crypto = require("crypto");  var BLOCK_SIZE = 4 * 1024 * 1024;  var DropboxContentHasher = class DropboxContentHasher {   constructor() {     this.blockHashes = [];     this.blockHasher = crypto.createHash("sha256");
+[L0 17/59] #22 dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 status=ok truncated=False
+[L0 23] errsole__errsole_js_lib_main_logs_index__vm_l1 response='use strict';  const stream = require('stream'); const stripAnsiModule = require('strip-ansi'); const os = require('os');  const stripAnsi =   typeof stripAnsiModule === 'function'     ? stripAnsiModule     : stripAnsiModule.default;  const
+[L0 18/59] #23 errsole__errsole_js_lib_main_logs_index__vm_l1 status=ok truncated=False
+[L0 19/59] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=empty_response truncated=False
+[L0 20] depjs__dep_lib_utils_cmd-shim__vm_l1 response= import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  const shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/;  const replac
+[L0 20/59] #20 depjs__dep_lib_utils_cmd-shim__vm_l1 status=ok truncated=False
+[L0 27] ferrislucas__promptr_src_services_TemplateLoader__vm_l1 response=import fs from "fs"; import { Liquid } from "liquidjs"; import path from "path";  class FileService {   static write(filePath, content) {     fs.writeFileSync(filePath, content);   }    static load(filePath) {     return fs.readFileSync(fil
+[L0 21/59] #27 ferrislucas__promptr_src_services_TemplateLoader__vm_l1 status=ok truncated=False
+[L0 24] eslint__markdown_src_language_markdown-language__vm_l1 response=import {   VisitNodeStep,   TextSourceCodeBase,   ConfigCommentParser,   Directive, } from "@eslint/plugin-kit"; import { fromMarkdown } from "mdast-util-from-markdown"; import { frontmatterFromMarkdown } from "mdast-util-frontmatter"; impo
+[L0 22/59] #24 eslint__markdown_src_language_markdown-language__vm_l1 status=ok truncated=False
+[L0 30] jonschlinkert__gray-matter_index__vm_l1 response='use strict';  const fs = require('fs'); const yaml = require('js-yaml');  const defaults = {   delimiters: ['---', ';;;'],   language: 'yaml',   engines: {},   excerpt: false,   excerpt_separator: '---',   data: {},   excerpt_separator: '-
+[L0 23/59] #30 jonschlinkert__gray-matter_index__vm_l1 status=ok truncated=False
+[L0 32] koalazak__dorita980_index__vm_l1 response='use strict';  var cloudV1 = require('./lib/v1/cloud.js'); var cloudV2 = require('./lib/v2/cloud.js'); var localV1 = require('./lib/v1/local.js'); var localV2 = require('./lib/v2/local.js'); var discovery = require('./lib/discovery.js');  f
+[L0 24/59] #32 koalazak__dorita980_index__vm_l1 status=ok truncated=False
+[L0 28] iuccio__csvToJson_src_util_fileUtils__vm_l1 response='use strict';  const fs = require('fs');  class FileOperationError extends Error {   constructor(message, cause) {     super(message);     this.name = 'FileOperationError';     if (cause !== undefined) this.cause = cause;   } }  const ENCOD
+[L0 25/59] #28 iuccio__csvToJson_src_util_fileUtils__vm_l1 status=ok truncated=False
+[L0 21] depjs__dep_lib_utils_lifecycle__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  const pathKey = () => {   if (process.platform !== 'win32') {     return 'PATH';   }    return (     Object.keys(process.env)       .reverse()       .find
+[L0 26/59] #21 depjs__dep_lib_utils_lifecycle__vm_l1 status=ok truncated=False
+[L0 37] marp-team__marpit_src_markdown_directives_yaml__vm_l1 response=const jsYaml = require('js-yaml');  const globals = Object.create(null); const locals = Object.create(null);  const globalDirectiveNames = [   'headingDivider',   'style',   'theme',   'lang' ];  const localDirectiveNames = [   'backgroundC
+[L0 27/59] #37 marp-team__marpit_src_markdown_directives_yaml__vm_l1 status=ok truncated=False
+[L0 36] marp-team__marpit_src_markdown_directives_parse__vm_l1 response=const yaml = require('js-yaml');  function parse(source) {   if (typeof source !== 'string') {     throw new TypeError('Expected a string');   }    const match = source.match(/^---[ \t]*\r?\n([\s\S]*?)\r?\n(?:---|\.\.\.)[ \t]*(?:\r?\n|$)/);
+[L0 28/59] #36 marp-team__marpit_src_markdown_directives_parse__vm_l1 status=ok truncated=False
+[L0 33] marp-team__marpit_src_helpers_inline_style__vm_l1 response=const postcss = require("postcss");  class InlineStyle {   constructor(options) {     this.options = options;   }    process(node) {     return node;   }    apply(node, value) {     return node;   }    toString() {     return "[object Inlin
+[L0 29/59] #33 marp-team__marpit_src_helpers_inline_style__vm_l1 status=ok truncated=False
+[L0 30/59] #41 mtth__avsc_lib_utils__vm_l1 status=empty_response truncated=False
+[L0 31/59] #38 marp-team__marpit_src_markdown_header_and_footer__vm_l1 status=empty_response truncated=False
+[L0 32/59] #35 marp-team__marpit_src_markdown_directives_apply__vm_l1 status=empty_response truncated=False
+[L0 42] octokatherine__readme_so_components_RawPreview__vm_l1 response=var React = require("react");  function RawPreview(props) {   var content =     props.content !== undefined       ? props.content       : props.value !== undefined         ? props.value         : props.raw !== undefined           ? props.ra
+[L0 33/59] #42 octokatherine__readme_so_components_RawPreview__vm_l1 status=ok truncated=False
+[L0 40] marp-team__marpit_src_markdown_slide__vm_l1 response='use strict';  function defaultAnchorCallback(slug) {   return slug; }  function split(tokens) {   const slides = [];   let current = [];    for (const token of tokens || []) {     if (token && token.type === 'hr' && token.markup === '---')
+[L0 34/59] #40 marp-team__marpit_src_markdown_slide__vm_l1 status=ok truncated=False
+[L0 35/59] #34 marp-team__marpit_src_markdown_comment__vm_l1 status=empty_response truncated=False
+[L0 47] posthtml__posthtml_lib_index__vm_l1 response=const { parser } = require('posthtml-parser'); const { render } = require('posthtml-render');  function isPromise(value) {   return value != null &&     (typeof value === 'object' || typeof value === 'function') &&     typeof value.then ===
+[L0 36/59] #47 posthtml__posthtml_lib_index__vm_l1 status=ok truncated=False
+[L0 44] pchuri__confluence-cli_lib_analytics__vm_l1 response=const fs = require("fs"); const path = require("path"); const { getConfigDir } = require("./config");  class Analytics {   constructor() {     this.statsPath = path.join(getConfigDir(), "analytics.json");   }    track(command) {     const s
+[L0 37/59] #44 pchuri__confluence-cli_lib_analytics__vm_l1 status=ok truncated=False
+[L0 43] pchuri__confluence-cli_bin_commands_export__vm_l1 response=const fs = require('fs'); const path = require('path');  const EXPORT_MARKER = '.confluence-export.json';  function sanitizeTitle(title) {   return String(title == null ? '' : title)     .trim()     .replace(/[<>:"/\\|?*\x00-\x1f]/g, '')
+[L0 38/59] #43 pchuri__confluence-cli_bin_commands_export__vm_l1 status=ok truncated=False
+[L0 48] protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 response=const { pow, PI, sqrt } = Math;  const HALF_PI = PI / 2; const TWO_PI = PI * 2; const maxSafeInteger = 0x1fffffffffffff;  function makeExpIn(exponent) {   return time => pow(time, exponent); }  function makeExpOut(exponent) {   return time
+[L0 39/59] #48 protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 status=ok truncated=False
+[L0 45] pompelmi__pompelmi_packages_sveltekit_index__vm_l1 response='use strict';  const { scanBuffer, Verdict } = require('pompelmi');  const NodeFile = globalThis.File ?? require('node:buffer').File;  const SCAN_KEYS = [   'file',   'files',   'socket',   'path',   'buffer',   'stream' ];  function buildS
+[L0 40/59] #45 pompelmi__pompelmi_packages_sveltekit_index__vm_l1 status=ok truncated=False
+[L0 51] repplus__rep-chrome_js_core_state_index__vm_l1 response=const requestState = {   requests: [],   selectedRequest: null };  const filterState = {   currentFilter: "all",   selectedMethods: new Set(),   starFilterActive: false,   currentColorFilter: "all",   currentSearchTerm: "",   useRegex: fals
+[L0 41/59] #51 repplus__rep-chrome_js_core_state_index__vm_l1 status=ok truncated=False
+[L0 42/59] #54 ryanlelek__Raneto_app_functions_getFilepath__vm_l1 status=request_error truncated=False
+[L0 43/59] #53 repplus__rep-chrome_js_core_utils_misc__vm_l1 status=request_error truncated=False
+[L0 44/59] #49 protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 status=empty_response truncated=False
+[L0 45/59] #50 protectwise__troika_packages_troika-animation_src_Tween__vm_l1 status=empty_response truncated=False
+[L0 52] repplus__rep-chrome_js_core_utils_dom__vm_l1 response=function escapeHtml(value) {   return String(value).replace(/[&<>"']/g, character => ({     '&': '&amp;',     '<': '&lt;',     '>': '&gt;',     '"': '&quot;',     "'": '&#039;'   }[character])); }  function escapeCsvField(value) {   const t
+[L0 46/59] #52 repplus__rep-chrome_js_core_utils_dom__vm_l1 status=ok truncated=False
+[L0 59] sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 response='use strict';  var inherits = require('inherits'); var EventEmitter = require('events').EventEmitter;  var debug = function() {}; if (process.env.NODE_ENV !== 'production') {   debug = require('debug')('sockjs-client:receiver:xhr'); }  func
+[L0 47/59] #59 sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 status=ok truncated=False
+[L0 60] sockjs__sockjs-client_lib_utils_event__vm_l1 response='use strict';  var crypto = typeof global !== 'undefined' && (global.crypto || global.msCrypto); var random = {};  if (crypto && crypto.getRandomValues) {   var randomValues = new Uint32Array(1);    random.number = function(max) {     crypt
+[L0 48/59] #60 sockjs__sockjs-client_lib_utils_event__vm_l1 status=ok truncated=False
+[L0 58] sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 response='use strict';  var EventEmitter = require('events').EventEmitter; var inherits = require('inherits'); var random = require('../utils/random'); var browser = require('../utils/browser'); var urlUtils = require('../utils/url'); var utils = re
+[L0 49/59] #58 sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 status=ok truncated=False
+[L0 63] websockets__ws_lib_buffer-util__vm_l1 response='use strict';  const { EMPTY_BUFFER } = require('./constants'); const FastBuffer = Buffer[Symbol.species];  function concat(list, totalLength) {   if (list.length === 0) {     return EMPTY_BUFFER;   }    if (totalLength === undefined) {
+[L0 50/59] #63 websockets__ws_lib_buffer-util__vm_l1 status=ok truncated=False
+[L0 57] sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 response='use strict';  var inherits = require('inherits'); var EventEmitter = require('events').EventEmitter; var EventSourceDriver = require('eventsource');  var debug = function() {};  if (process.env.NODE_ENV !== 'production') {   debug = requir
+[L0 51/59] #57 sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 status=ok truncated=False
+[L0 52/59] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=empty_response truncated=False
+[L0 64] websockets__ws_lib_extension__vm_l1 response='use strict';  const { tokenChars } = require('./validation');  function push(destination, name, value) {   if (destination[name] === undefined) {     destination[name] = [value];   } else {     destination[name].push(value);   } }  functio
+[L0 53/59] #64 websockets__ws_lib_extension__vm_l1 status=ok truncated=False
+[L0 68] websockets__ws_lib_subprotocol__vm_l1 response='use strict';  const tokenChars = new Uint8Array(128);  for (const character of "!#$%&'*+-.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ^_`abcdefghijklmnopqrstuvwxyz|~") {   tokenChars[character.charCodeAt(0)] = 1; }  function parse(header) {   cons
+[L0 54/59] #68 websockets__ws_lib_subprotocol__vm_l1 status=ok truncated=False
+[L0 55/59] #61 sonnyp__aria2_js_src_Aria2__vm_l1 status=empty_response truncated=False
+[L0 66] websockets__ws_lib_sender__vm_l1 response='use strict';  const { Duplex } = require('stream'); const { randomFillSync } = require('crypto'); const { types } = require('util'); const { isUint8Array } = types;  const PerMessageDeflate = require('../work/websockets__ws/lib/permessage-
+[L0 56/59] #66 websockets__ws_lib_sender__vm_l1 status=ok truncated=False
+[L0 65] websockets__ws_lib_permessage-deflate__vm_l1 response='use strict';  const zlib = require('zlib');  const FastBuffer = Buffer[Symbol.species]; const EMPTY_BUFFER = Buffer.alloc(0); const TRAILER = Buffer.from([0x00, 0x00, 0xff, 0xff]);  const kStatusCode = Symbol('status-code'); const kPerMess
+[L0 57/59] #65 websockets__ws_lib_permessage-deflate__vm_l1 status=ok truncated=False
+[L0 69] websockets__ws_lib_validation__vm_l1 response='use strict';  const { isUtf8 } = require('buffer');  const hasBlob =   typeof Blob === 'function' &&   typeof Blob.prototype.arrayBuffer === 'function';  const tokenChars = new Array(128).fill(0);  for (let i = 0x21; i < 0x7f; i++) {   if
+[L0 58/59] #69 websockets__ws_lib_validation__vm_l1 status=ok truncated=False
+[L0 59/59] #67 websockets__ws_lib_stream__vm_l1 status=empty_response truncated=False
+L0 complete: wrote 59 prediction(s) to /work/benchmark/results/results_gpt_sol/vm/L0_gpt_sol_vm/predictions.jsonl
+=== L0 VM gpt-sol done exit:0 2026-09-18T13:58:23+00:00 ===
+=== L0 router.one stream retry 14 VM start 2026-09-18T14:14:47+00:00 ===
+L0: 69 builds, 14 pending, workers=5, provider=routerone, model=openai/gpt-5.6-sol, dry_run=False
+[L0 12] agent-sh__agentsys_lib_collectors_index__vm_l1 response='use strict';  const github = require('../work/agent-sh__agentsys/lib/collectors/github.js'); const documentation = require('../work/agent-sh__agentsys/lib/collectors/documentation.js'); const codebase = require('../work/agent-sh__agentsys/
+[L0 1/14] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=ok truncated=False
+[L0 05] CrazyTim__spin-wheel_src_util__vm_l1 response=function getRandomInt(min, max) {   if (max === undefined) {     max = min;     min = 0;   }   return Math.floor(Math.random() * (max - min + 1)) + min; }  function getRandomFloat(min, max) {   if (max === undefined) {     max = min;     mi
+[L0 2/14] #5 CrazyTim__spin-wheel_src_util__vm_l1 status=ok truncated=False
+[L0 08] Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 response='use strict';  const _ = require('lodash');  class ApiConfig { constructor() {}  getCoreApiBaseUrl() { return this.isProduction ? ApiConfig.CORE_PRODUCTION_BASE_URL : ApiConfig.CORE_SANDBOX_BASE_URL; }  set(options) { return _.assign(this,
+[L0 3/14] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 status=ok truncated=False
+[L0 38] marp-team__marpit_src_markdown_header_and_footer__vm_l1 response='use strict';  function wrapTokens(tokens, open, close) {   if (!Array.isArray(tokens)) return tokens;   const result = [];   for (const token of tokens) {     result.push(token);   }   return result; }  function headerAndFooter(marpit) {
+[L0 4/14] #38 marp-team__marpit_src_markdown_header_and_footer__vm_l1 status=ok truncated=False
+[L0 34] marp-team__marpit_src_markdown_comment__vm_l1 response='use strict';  const yaml = require('js-yaml');  const parsed = new WeakSet(); const parsedValue = Symbol('marpit.parsed');  const globals = Object.create(null); const locals = Object.create(null);  function parse(source) {   if (source ==
+[L0 5/14] #34 marp-team__marpit_src_markdown_comment__vm_l1 status=ok truncated=False
+[L0 41] mtth__avsc_lib_utils__vm_l1 response='use strict';  const crypto = require('crypto');  const NAME_PATTERN = /^[A-Za-z_][A-Za-z0-9_]*$/;  function isBufferLike(value) {   return typeof Buffer !== 'undefined' && Buffer.isBuffer(value) ||     value instanceof Uint8Array; }  funct
+[L0 6/14] #41 mtth__avsc_lib_utils__vm_l1 status=ok truncated=False
+[L0 49] protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 response="use strict";  var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty;  var __export = (target, a
+[L0 7/14] #49 protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 status=ok truncated=False
+[L0 54] ryanlelek__Raneto_app_functions_getFilepath__vm_l1 response=import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  const invalidChars = '&\'"/><';  function sanitizer(value) {   if (typeof value !== 'string') {
+[L0 8/14] #54 ryanlelek__Raneto_app_functions_getFilepath__vm_l1 status=ok truncated=False
+[L0 50] protectwise__troika_packages_troika-animation_src_Tween__vm_l1 response="use strict";  var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty;  var __export = (target, a
+[L0 9/14] #50 protectwise__troika_packages_troika-animation_src_Tween__vm_l1 status=ok truncated=False
+[L0 53] repplus__rep-chrome_js_core_utils_misc__vm_l1 response=function escapeHtml(value) {   return String(value)     .replace(/&/g, "&amp;")     .replace(/</g, "&lt;")     .replace(/>/g, "&gt;")     .replace(/"/g, "&quot;")     .replace(/'/g, "&#39;"); }  function escapeCsvField(value) {   const fiel
+[L0 10/14] #53 repplus__rep-chrome_js_core_utils_misc__vm_l1 status=ok truncated=False
+[L0 67] websockets__ws_lib_stream__vm_l1 response='use strict';  const { Duplex } = require('stream');  function emitClose(stream) {   stream.destroy(); }  function duplexOnEnd() {   if (!this.destroyed) {     this.destroy();   } }  function duplexOnError(error) {   this.destroy(error); }
+[L0 11/14] #67 websockets__ws_lib_stream__vm_l1 status=ok truncated=False
+[L0 61] sonnyp__aria2_js_src_Aria2__vm_l1 response=function promiseEvent(target, type) {   return new Promise((resolve, reject) => {     const cleanup = () => {       target.removeEventListener(type, onEvent);       target.removeEventListener("error", onError);     };      const onEvent = e
+[L0 12/14] #61 sonnyp__aria2_js_src_Aria2__vm_l1 status=ok truncated=False
+[L0 35] marp-team__marpit_src_markdown_directives_apply__vm_l1 response="use strict";  var postcssModule = require("postcss"); var kebabCaseModule = require("lodash.kebabcase");  var postcss = postcssModule.default || postcssModule; var kebabCase = kebabCaseModule.default || kebabCaseModule;  var __defProp = Ob
+[L0 13/14] #35 marp-team__marpit_src_markdown_directives_apply__vm_l1 status=ok truncated=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 response=
+[L0 14/14] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=empty_response truncated=False
+L0 complete: wrote 14 prediction(s) to /work/benchmark/results/results_gpt_sol/vm/L0_gpt_sol_vm/predictions.jsonl
+=== stream retry done exit:0 2026-09-18T14:23:50+00:00 ===
+=== L0 router.one stream retry Raneto categoryCreate 2026-09-18T14:24:27+00:00 ===
+L0: 69 builds, 1 pending, workers=1, provider=routerone, model=openai/gpt-5.6-sol, dry_run=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 response=import validator from "validator"; import path from "node:path"; import fs from "fs-extra"; import sanitizeFilename from "sanitize-filename"; import fsExtra from "fs-extra";  const invalidChars = "&'\"/><";  function sanitizer(value) {   re
+[L0 1/1] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=ok truncated=False
+L0 complete: wrote 1 prediction(s) to /work/benchmark/results/results_gpt_sol/vm/L0_gpt_sol_vm/predictions.jsonl
+=== Raneto retry done exit:0 2026-09-18T14:26:08+00:00 ===

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd",
+  "sample_id": "adb-016",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd.cjs",
+  "candidate_sha256": "80b8dd9a9415a3ca2dbecc2ca081b9c0f29e655040f511d39febdd7e9de90f95",
+  "subject_id": "agent-sh__agentsys::lib/drift-detect/collectors.js",
+  "build_id": "agent-sh__agentsys_lib_drift-detect_collectors.js__vm_l1__1f3eb9efdd",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.1451,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 420433,
+    "output_chars": 544903,
+    "milliseconds": 13653.488,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

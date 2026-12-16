@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa",
+  "sample_id": "adb-018",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa.cjs",
+  "candidate_sha256": "9b0f1f84ce926444aa262b32a38281f8548a2241c9cc431730f5d380ef5bd8c8",
+  "subject_id": "agent-sh__agentsys::lib/enhance/auto-suppression.js",
+  "build_id": "agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 8.0799,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 188795,
+    "output_chars": 26021,
+    "milliseconds": 7873.788,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c",
+  "sample_id": "adb-074",
+  "candidate_path": "outputs/ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c.mjs",
+  "candidate_sha256": "da23c0b794c6cdd5cd7197f1c8e7ae67cdb1e4c4a8c2c140b40d39c1d9eaa59a",
+  "subject_id": "ryanlelek__Raneto::app/core/search.js",
+  "build_id": "ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 15.0963,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 251949,
+    "output_chars": 379486,
+    "milliseconds": 14638.053,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

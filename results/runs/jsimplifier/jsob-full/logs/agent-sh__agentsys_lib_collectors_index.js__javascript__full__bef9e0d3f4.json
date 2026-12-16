@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4",
+  "sample_id": "adb-014",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4.cjs",
+  "candidate_sha256": "3bcd840108f60a769059014e0ab5c67070a437c93a2e120e2bc669ee777c596b",
+  "subject_id": "agent-sh__agentsys::lib/collectors/index.js",
+  "build_id": "agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 21.5118,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4/deobfuscated_agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4.cjs\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: [1:87184-1:87185]: Unexpected token: ')'\nwebcrack processing error: Unexpected token (1:87184)\n"
+}

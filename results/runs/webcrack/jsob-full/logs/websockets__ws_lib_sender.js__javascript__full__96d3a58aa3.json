@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.websockets__ws_lib_sender.js__javascript__full__96d3a58aa3",
+  "sample_id": "adb-090",
+  "candidate_path": "outputs/websockets__ws_lib_sender.js__javascript__full__96d3a58aa3.cjs",
+  "candidate_sha256": "645ab1275bfd637f33a823df9c506a1056b956339086d6af077c06356fc3bff6",
+  "subject_id": "websockets__ws::lib/sender.js",
+  "build_id": "websockets__ws_lib_sender.js__javascript__full__96d3a58aa3",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 5.9969,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 259305,
+    "output_chars": 31774,
+    "milliseconds": 5665.935,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

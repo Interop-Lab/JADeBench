@@ -1,0 +1,86 @@
+=== L0 gpt-5.6-sol soleapi sample69 start 2026-09-20T07:54:26+00:00 ===
+L0: 69 builds, 69 pending, workers=5, provider=soleapi, model=gpt-5.6-sol, dry_run=False
+[L0 1/69] #4 jsdeobs_p03155_1__javascript__full status=request_error truncated=False
+[L0 2/69] #2 jsdeobs_p00310_1__javascript__full status=request_error truncated=False
+[L0 3/69] #3 jsdeobs_p03407_1__javascript__full status=request_error truncated=False
+[L0 4/69] #1 jsdeobs_p00375_1__javascript__full status=request_error truncated=False
+[L0 5/69] #5 jsdeobs_p03737_1__javascript__full status=request_error truncated=False
+[L0 6/69] #7 jsdeobs_p03587_1__javascript__full status=ok truncated=False
+[L0 7/69] #9 jsdeobs_p03210_1__javascript__full status=ok truncated=False
+Terminated
+=== L0 gpt-5.6-sol soleapi sample69 done exit:143 2026-09-20T07:58:56+00:00 ===
+=== L0 gpt-5.6-sol soleapi sample69 resume workers=2 2026-09-20T08:04:19+00:00 ===
+L0: 69 builds, 67 pending, workers=2, provider=soleapi, model=gpt-5.6-sol, dry_run=False
+[L0 1/67] #2 jsdeobs_p00310_1__javascript__full status=ok truncated=False
+[L0 2/67] #1 jsdeobs_p00375_1__javascript__full status=request_error truncated=False
+[L0 3/67] #4 jsdeobs_p03155_1__javascript__full status=ok truncated=False
+[L0 4/67] #3 jsdeobs_p03407_1__javascript__full status=request_error truncated=False
+[L0 5/67] #6 jsdeobs_p02724_1__javascript__full status=ok truncated=False
+[L0 6/67] #8 jsdeobs_p03485_1__javascript__full status=ok truncated=False
+=== L0 gpt-5.6-sol soleapi responses noproxy 2026-09-20T08:15:40+00:00 ===
+L0: 69 builds, 63 pending, workers=4, provider=soleapi, model=gpt-5.6-sol, dry_run=False
+[L0 1/63] #1 jsdeobs_p00375_1__javascript__full status=ok truncated=False
+[L0 2/63] #3 jsdeobs_p03407_1__javascript__full status=ok truncated=False
+[L0 3/63] #5 jsdeobs_p03737_1__javascript__full status=ok truncated=False
+[L0 4/63] #11 jsdeobs_p03005_1__javascript__full status=ok truncated=False
+[L0 5/63] #13 jsdeobs_p00139_1__javascript__full status=ok truncated=False
+[L0 6/63] #10 jsdeobs_p03047_1__javascript__full status=ok truncated=False
+[L0 7/63] #16 jsdeobs_p03316_1__javascript__full status=ok truncated=False
+[L0 8/63] #15 jsdeobs_p03193_1__javascript__full status=ok truncated=False
+[L0 9/63] #12 jsdeobs_p01899_1__javascript__full status=ok truncated=False
+[L0 10/63] #14 jsdeobs_p02393_1__javascript__full status=ok truncated=False
+[L0 11/63] #17 jsdeobs_p03657_1__javascript__full status=ok truncated=False
+[L0 12/63] #20 jsdeobs_p04030_1__javascript__full status=ok truncated=False
+[L0 13/63] #19 jsdeobs_p03720_1__javascript__full status=ok truncated=False
+[L0 14/63] #18 jsdeobs_p03610_1__javascript__full status=ok truncated=False
+[L0 15/63] #21 jsdeobs_p02445_1__javascript__full status=ok truncated=False
+[L0 16/63] #22 jsdeobs_p01117_1__javascript__full status=ok truncated=False
+[L0 17/63] #23 jsdeobs_p03136_1__javascript__full status=ok truncated=False
+[L0 18/63] #24 jsdeobs_p02443_1__javascript__full status=ok truncated=False
+[L0 19/63] #26 jsdeobs_p02779_1__javascript__full status=ok truncated=False
+[L0 20/63] #27 jsdeobs_p02607_1__javascript__full status=ok truncated=False
+[L0 21/63] #28 jsdeobs_p02856_1__javascript__full status=ok truncated=False
+[L0 22/63] #25 jsdeobs_p03799_1__javascript__full status=ok truncated=False
+[L0 23/63] #31 jsdeobs_p03331_1__javascript__full status=ok truncated=False
+[L0 24/63] #33 jsdeobs_p03778_1__javascript__full status=ok truncated=False
+[L0 25/63] #29 jsdeobs_p03387_1__javascript__full status=ok truncated=False
+[L0 26/63] #32 jsdeobs_p02988_1__javascript__full status=ok truncated=False
+[L0 27/63] #34 jsdeobs_p00275_1__javascript__full status=ok truncated=False
+[L0 28/63] #35 jsdeobs_p00322_1__javascript__full status=ok truncated=False
+[L0 29/63] #36 jsdeobs_p01267_1__javascript__full status=ok truncated=False
+[L0 30/63] #30 jsdeobs_p00195_1__javascript__full status=ok truncated=False
+[L0 31/63] #37 jsdeobs_p01303_1__javascript__full status=ok truncated=False
+[L0 32/63] #38 jsdeobs_p02984_1__javascript__full status=ok truncated=False
+[L0 33/63] #40 jsdeobs_p03361_1__javascript__full status=ok truncated=False
+[L0 34/63] #42 jsdeobs_p02831_1__javascript__full status=ok truncated=False
+[L0 35/63] #41 jsdeobs_p00196_1__javascript__full status=ok truncated=False
+[L0 36/63] #43 jsdeobs_p03334_1__javascript__full status=ok truncated=False
+[L0 37/63] #39 jsdeobs_p03929_1__javascript__full status=ok truncated=False
+[L0 38/63] #44 jsdeobs_p00735_1__javascript__full status=ok truncated=False
+[L0 39/63] #48 jsdeobs_p01093_1__javascript__full status=ok truncated=False
+[L0 40/63] #47 jsdeobs_p02234_1__javascript__full status=ok truncated=False
+[L0 41/63] #46 jsdeobs_p02257_1__javascript__full status=ok truncated=False
+[L0 42/63] #45 jsdeobs_p02847_1__javascript__full status=ok truncated=False
+[L0 43/63] #49 jsdeobs_p03194_1__javascript__full status=ok truncated=False
+[L0 44/63] #50 jsdeobs_p02385_1__javascript__full status=ok truncated=False
+[L0 45/63] #51 jsdeobs_p01086_1__javascript__full status=ok truncated=False
+[L0 46/63] #52 jsdeobs_p03201_1__javascript__full status=ok truncated=False
+[L0 47/63] #53 jsdeobs_p00222_1__javascript__full status=ok truncated=False
+[L0 48/63] #56 jsdeobs_p03363_1__javascript__full status=ok truncated=False
+[L0 49/63] #54 jsdeobs_p03329_1__javascript__full status=ok truncated=False
+[L0 50/63] #57 jsdeobs_p00592_1__javascript__full status=ok truncated=False
+[L0 51/63] #58 jsdeobs_p03888_1__javascript__full status=ok truncated=False
+[L0 52/63] #55 jsdeobs_p02838_1__javascript__full status=ok truncated=False
+[L0 53/63] #61 jsdeobs_p03164_1__javascript__full status=ok truncated=False
+[L0 54/63] #59 jsdeobs_p03078_1__javascript__full status=ok truncated=False
+[L0 55/63] #60 jsdeobs_p03840_1__javascript__full status=ok truncated=False
+[L0 56/63] #62 jsdeobs_p03006_1__javascript__full status=ok truncated=False
+[L0 57/63] #63 jsdeobs_p03202_1__javascript__full status=ok truncated=False
+[L0 58/63] #66 jsdeobs_p00811_1__javascript__full status=ok truncated=False
+[L0 59/63] #65 jsdeobs_p02249_1__javascript__full status=ok truncated=False
+[L0 60/63] #67 jsdeobs_p02862_1__javascript__full status=ok truncated=False
+[L0 61/63] #64 jsdeobs_p03240_1__javascript__full status=ok truncated=False
+[L0 62/63] #68 jsdeobs_p03723_1__javascript__full status=ok truncated=False
+[L0 63/63] #69 jsdeobs_p02802_1__javascript__full status=ok truncated=False
+L0 complete: wrote 63 prediction(s) to /work/benchmark/results/L0_gpt_sol_sample69/predictions.jsonl
+=== L0 gpt-5.6-sol soleapi responses done exit:0 2026-09-20T08:35:00+00:00 ===

@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd",
+  "sample_id": "adb-016",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd.cjs",
+  "candidate_sha256": "26a2a1251e0efa4f4576665147c8f3b492c1a2600cc0f4c3500b16c6e33a5173",
+  "subject_id": "agent-sh__agentsys::lib/drift-detect/collectors.js",
+  "build_id": "agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 51.8799,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd/deobfuscated_agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd.cjs\n",
+  "stderr_tail": "webcrack processing error: Script execution timed out.\n"
+}

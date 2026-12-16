@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.websockets__ws_lib_stream.js__javascript__full__9603a346af",
+  "sample_id": "adb-091",
+  "candidate_path": "outputs/websockets__ws_lib_stream.js__javascript__full__9603a346af.cjs",
+  "candidate_sha256": "fe28c185d6a491b3b7816eb6ff5547c1d5d6dad05edd597b52f66dc29bb0cc56",
+  "subject_id": "websockets__ws::lib/stream.js",
+  "build_id": "websockets__ws_lib_stream.js__javascript__full__9603a346af",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 28.2357,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/websockets__ws_lib_stream.js__javascript__full__9603a346af',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/websockets__ws_lib_stream.js__javascript__full__9603a346af.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/websockets__ws_lib_stream.js__javascript__full__9603a346af/deobfuscated_websockets__ws_lib_stream.js__javascript__full__9603a346af.cjs\n",
+  "stderr_tail": "webcrack processing error: Script execution timed out.\n"
+}

@@ -1,0 +1,114 @@
+jsimplifier: 103 builds in corpus, 7 skipped, 1 already done, 102 to run
+output: /work/benchmark/results/jsimplifier/jsob_corpus_full
+[1/102] 0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130 ok
+[2/102] 0xranx__OpenContext_src_core_store-native.js__javascript__full__2cbde2e788 FAILED
+[3/102] 0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2 ok
+[4/102] CrazyTim__spin-wheel_src_util.js__javascript__full__1a787bfae5 ok
+[5/102] Midtrans__midtrans-nodejs-client_lib_apiConfig.js__javascript__full__a0849b10ee ok
+[6/102] Midtrans__midtrans-nodejs-client_lib_httpClient.js__javascript__full__c179b1956f ok
+[7/102] agent-sh__agentsys_lib_adapter-transforms.js__javascript__full__adeacda7a8 ok
+[8/102] agent-sh__agentsys_lib_collectors_github.js__javascript__full__7add476581 FAILED
+[9/102] agent-sh__agentsys_lib_discovery_index.js__javascript__full__33b4b7a9b0 ok
+[10/102] agent-sh__agentsys_lib_collectors_index.js__javascript__full__bef9e0d3f4 ok
+[11/102] agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd ok
+[12/102] agent-sh__agentsys_lib_enhance_auto-suppression.js__javascript__full__a753b272fa ok
+[13/102] depjs__dep_lib_install_installer_bin.js__javascript__full__9d9bdd4a2c ok
+[14/102] depjs__dep_lib_lock_locker.js__javascript__full__2577d1bd63 ok
+[15/102] depjs__dep_lib_run.js__javascript__full__115c01fd09 ok
+[16/102] depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7 ok
+[17/102] depjs__dep_lib_utils_lifecycle.js__javascript__full__b156c77c41 ok
+[18/102] dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3 ok
+[19/102] errsole__errsole.js_lib_main_logs_index.js__javascript__full__ce88f0f991 FAILED
+[20/102] eslint__markdown_src_language_markdown-language.js__javascript__full__90d1270c71 ok
+[21/102] eslint__markdown_src_language_markdown-source-code.js__javascript__full__50f95c02c4 ok
+[22/102] CrazyTim__spin-wheel_src_item.js__javascript__full__33c11f3c6f ok
+[23/102] CrazyTim__spin-wheel_src_wheel.js__javascript__full__137e3007d5 FAILED
+[24/102] jatinkrmalik__LLMFeeder_extension_token-counter.js__javascript__full__8df4a83450 ok
+[25/102] jonschlinkert__gray-matter_index.js__javascript__full__30f20d43ad ok
+[26/102] marp-team__marpit_src_helpers_inline_style.js__javascript__full__e6ab425ded ok
+[27/102] marp-team__marpit_src_markdown_comment.js__javascript__full__0dbdc567a2 ok
+[28/102] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__javascript__full__c193f2d8e7 ok
+[29/102] marp-team__marpit_src_markdown_directives_apply.js__javascript__full__75d012c4d5 ok
+[30/102] marp-team__marpit_src_markdown_directives_parse.js__javascript__full__f8af5c47e5 ok
+[31/102] marp-team__marpit_src_markdown_directives_yaml.js__javascript__full__9574ef9135 ok
+[32/102] marp-team__marpit_src_markdown_heading_divider.js__javascript__full__468c33e3d8 ok
+[33/102] marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102 ok
+[34/102] marp-team__marpit_src_markdown_slide.js__javascript__full__9badbb4071 ok
+[35/102] octokatherine__readme.so_components_RawPreview.js__javascript__full__7feb2d73d4 ok
+[36/102] mtth__avsc_lib_utils.js__javascript__full__f434520cfa ok
+[37/102] pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2 ok
+[38/102] pchuri__confluence-cli_lib_analytics.js__javascript__full__e84d05ecab ok
+[39/102] posthtml__posthtml_lib_index.js__javascript__full__2f68fa67b7 ok
+[40/102] protectwise__troika_packages_troika-animation_src_MultiTween.js__javascript__full__453ebadd60 ok
+[41/102] protectwise__troika_packages_troika-animation_src_SpringTween.js__javascript__full__f8e33639b8 ok
+[42/102] repplus__rep-chrome_js_core_state_index.js__javascript__full__c1eb3ae23a ok
+[43/102] protectwise__troika_packages_troika-animation_src_Tween.js__javascript__full__74ad00be43 ok
+[44/102] repplus__rep-chrome_js_core_utils_dom.js__javascript__full__6ae778ce35 ok
+[45/102] repplus__rep-chrome_js_core_utils_misc.js__javascript__full__f5d8bc63ac ok
+[46/102] ryanlelek__Raneto_app_functions_getFilepath.js__javascript__full__cb0838f128 ok
+[47/102] ryanlelek__Raneto_app_routes_categoryCreate.route.js__javascript__full__60bece75f4 ok
+[48/102] seppevs__migrate-mongo_lib_env_config.js__javascript__full__0685e04e15 ok
+[49/102] sockjs__sockjs-client_lib_transport_receiver_eventsource.js__javascript__full__a97acf0e4e ok
+[50/102] sockjs__sockjs-client_lib_transport_receiver_xhr.js__javascript__full__a85bd3e16b ok
+[51/102] sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e ok
+[52/102] sonnyp__aria2.js_src_JSONRPCClient.js__javascript__full__60d0be6e4c ok
+[53/102] sockjs__sockjs-client_lib_transport_receiver_jsonp.js__javascript__full__6f34207904 ok
+[54/102] websockets__ws_lib_buffer-util.js__javascript__full__da2ae9dbc0 ok
+[55/102] websockets__ws_lib_extension.js__javascript__full__8c91e2b061 ok
+[56/102] websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460 ok
+[57/102] websockets__ws_lib_sender.js__javascript__full__96d3a58aa3 ok
+[58/102] websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e ok
+[59/102] websockets__ws_lib_validation.js__javascript__full__b461670fdf ok
+[60/102] LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__javascript__full__0abf1879d5 ok
+[61/102] websockets__ws_lib_stream.js__javascript__full__9603a346af ok
+[62/102] adobe__jsonschema2md_lib_markdownBuilder.js__javascript__full__a25fe199ed ok
+[63/102] agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff ok
+[64/102] cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986 ok
+[65/102] iuccio__csvToJson_src_util_fileUtils.js__javascript__full__f11927fb64 ok
+[66/102] cli-table__cli-table3_src_utils.js__javascript__full__462d62946d ok
+[67/102] confuser__graphql-constraint-directive_index.js__javascript__full__7572c48fa2 ok
+[68/102] agent-sh__agentsys_lib_enhance_agent-analyzer.js__javascript__full__9a6da8f7a9 ok
+[69/102] doyensec__electronegativity_src_locales_i18n.js__javascript__full__ccd3a2d1f9 ok
+[70/102] dropbox__dropbox-sdk-js_src_filedownload.js__javascript__full__cdd6aafcdc ok
+[71/102] dropbox__dropbox-sdk-js_src_response.js__javascript__full__9f9ae3524e ok
+[72/102] errsole__errsole.js_lib_main_server_controllers_appController.js__javascript__full__220676b26b ok
+[73/102] errsole__errsole.js_lib_main_server_controllers_logController.js__javascript__full__7163652447 ok
+[74/102] errsole__errsole.js_lib_main_server_controllers_userController.js__javascript__full__4330ba9214 ok
+[75/102] errsole__errsole.js_lib_main_server_middleware_auth.js__javascript__full__cae77d333e ok
+[76/102] errsole__errsole.js_lib_main_server_utils_alerts.js__javascript__full__ca531e5292 ok
+[77/102] gulpjs__liftoff_index.js__javascript__full__19e16af93f ok
+[78/102] gulpjs__liftoff_lib_find_config.js__javascript__full__4e74efb3c2 ok
+[79/102] iuccio__csvToJson_index.js__javascript__full__6296ffa97c ok
+[80/102] iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7 ok
+[81/102] metalsmith__metalsmith_lib_debug.js__javascript__full__2a80f56476 ok
+[82/102] mtth__avsc_lib_specs.js__javascript__full__1cc045c05d ok
+[83/102] octokatherine__readme.so_components_DownloadModal.js__javascript__full__a5899cb8b4 ok
+[84/102] octokatherine__readme.so_components_EditorColumn.js__javascript__full__9531cff1de ok
+[85/102] octokatherine__readme.so_components_Nav.js__javascript__full__ba6436a54c ok
+[86/102] octokatherine__readme.so_components_SectionsColumn.js__javascript__full__5a13ee4494 ok
+[87/102] octokatherine__readme.so_components_SortableItem.js__javascript__full__be3cf3c983 ok
+[88/102] octokatherine__readme.so_components_Tabs.js__javascript__full__8663e45b00 ok
+[89/102] agent-sh__agentsys_bin_dev-cli.js__javascript__full__e4b945051f FAILED
+[90/102] pompelmi__pompelmi_src_BufferScanner.js__javascript__full__0ffb3b05ad ok
+[91/102] repplus__rep-chrome_js_features_extractors_secrets.js__javascript__full__d311ed5504 ok
+[92/102] mapbox__pbf_index.js__javascript__full__9f8e995e7e FAILED
+[93/102] cli-table__cli-table3_src_table.js__javascript__full__a166226d13 FAILED
+[94/102] ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf ok
+[95/102] ryanlelek__Raneto_app_core_page.js__javascript__full__ae4f034c3a ok
+[96/102] ryanlelek__Raneto_app_core_search.js__javascript__full__90f3992a6c ok
+[97/102] ryanlelek__Raneto_app_functions_contentProcessors.js__javascript__full__46952d2862 ok
+[98/102] seppevs__migrate-mongo_lib_actions_create.js__javascript__full__28344d5e00 ok
+[99/102] spite__ccapture.js_src_createMotionBlur.js__javascript__full__93a3f04177 ok
+[100/102] seppevs__migrate-mongo_lib_actions_up.js__javascript__full__380ea58a84 ok
+[101/102] websockets__ws_lib_receiver.js__javascript__full__3fecddecf9 ok
+[102/102] pchuri__confluence-cli_lib_macro-converter.js__javascript__full__31380d675c FAILED
+finished: 94 ok, 8 failed
+
+
+===== merged from experiments/jsimplifier_runs/jsob =====
+
+jsimplifier: 2 builds in corpus, 0 skipped, 0 already done, 2 to run
+output: /work/benchmark/jsimp_2_results/jsob
+[1/2] ferrislucas__promptr_src_services_ConfigService.js__javascript__full__247253d471 ok
+[2/2] LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89 ok
+finished: 2 ok, 0 failed

@@ -16,9 +16,10 @@ PYTHONHASHSEED=0 python3 evaluators/tests/test_codebleu_recovery.py
 python3 scripts/reproduce_syntax.py
 ```
 
-Do not commit credentials, local configuration, logs, transcripts, package
+Do not commit credentials, local configuration, raw logs, raw transcripts, package
 environments, or downloaded repositories. Canonical released result trees are
-versioned under `results/runs`; local experiments belong outside that tree.
+versioned under `results/runs` and `results/codenet100/runs`. Keep local experiments
+outside those trees. Verify curated logs with `python3 scripts/check_run_logs.py`.
 New benchmark programs require a pinned upstream revision, a redistributable
 license, copied license text, and an entry in the attribution files.
 

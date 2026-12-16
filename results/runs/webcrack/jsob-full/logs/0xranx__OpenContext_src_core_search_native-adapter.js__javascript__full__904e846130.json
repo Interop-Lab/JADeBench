@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130",
+  "sample_id": "adb-002",
+  "candidate_path": "outputs/0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130.cjs",
+  "candidate_sha256": "4640bae3ad8a5244e3279680447eaec281fdc1e3119763dbe735854ae1d79ef6",
+  "subject_id": "0xranx__OpenContext::src/core/search/native-adapter.js",
+  "build_id": "0xranx__OpenContext_src_core_search_native-adapter.js__javascript__full__904e846130",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.8539,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 74326,
+    "output_chars": 9867,
+    "milliseconds": 2785.089,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

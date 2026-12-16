@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986",
+  "sample_id": "adb-019",
+  "candidate_path": "outputs/cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986.cjs",
+  "candidate_sha256": "1e580895dfc13bb1ba209154705607ce9b726bab72c3fd2556eb3a917ee023d1",
+  "subject_id": "cli-table__cli-table3::src/cell.js",
+  "build_id": "cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 3.2223,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986/deobfuscated_cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986.cjs\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: [1:44829-1:44830]: Expected ')'\nwebcrack processing error: Unexpected token, expected \",\" (1:44829)\n"
+}

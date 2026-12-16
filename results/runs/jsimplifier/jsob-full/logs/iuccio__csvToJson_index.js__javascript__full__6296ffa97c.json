@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.iuccio__csvToJson_index.js__javascript__full__6296ffa97c",
+  "sample_id": "adb-035",
+  "candidate_path": "outputs/iuccio__csvToJson_index.js__javascript__full__6296ffa97c.cjs",
+  "candidate_sha256": "625c97781235c9e2708e57c476fe315727ecc2330b87e5abee9aad89756264d0",
+  "subject_id": "iuccio__csvToJson::index.js",
+  "build_id": "iuccio__csvToJson_index.js__javascript__full__6296ffa97c",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 3.3601,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/iuccio__csvToJson_index.js__javascript__full__6296ffa97c',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/iuccio__csvToJson_index.js__javascript__full__6296ffa97c.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/iuccio__csvToJson_index.js__javascript__full__6296ffa97c/deobfuscated_iuccio__csvToJson_index.js__javascript__full__6296ffa97c.cjs\n",
+  "stderr_tail": "webcrack processing error: Unexpected token, expected \",\" (6428:41)\n"
+}

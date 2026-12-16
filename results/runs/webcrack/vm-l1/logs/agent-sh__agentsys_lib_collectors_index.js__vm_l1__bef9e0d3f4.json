@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4",
+  "sample_id": "adb-014",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4.cjs",
+  "candidate_sha256": "25a7b8cb451ef48a26d41189bca35257ba8f3b717f6599e8a04aed5e8aad51c4",
+  "subject_id": "agent-sh__agentsys::lib/collectors/index.js",
+  "build_id": "agent-sh__agentsys_lib_collectors_index.js__vm_l1__bef9e0d3f4",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.495,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 420933,
+    "output_chars": 545862,
+    "milliseconds": 14039.235,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

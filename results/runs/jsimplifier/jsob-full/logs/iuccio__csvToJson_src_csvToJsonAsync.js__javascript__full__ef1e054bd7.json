@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7",
+  "sample_id": "adb-036",
+  "candidate_path": "outputs/iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7.cjs",
+  "candidate_sha256": "cb326eb0d23fc19213a24ce5cb8a106e6adb95d7a7dbcc400541ba329c86d439",
+  "subject_id": "iuccio__csvToJson::src/csvToJsonAsync.js",
+  "build_id": "iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 3.0388,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7/deobfuscated_iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7.cjs\n",
+  "stderr_tail": "webcrack processing error: Unexpected token (10586:36)\n"
+}

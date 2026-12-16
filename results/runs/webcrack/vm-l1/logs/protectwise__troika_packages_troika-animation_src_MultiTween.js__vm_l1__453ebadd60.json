@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60",
+  "sample_id": "adb-065",
+  "candidate_path": "outputs/protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60.cjs",
+  "candidate_sha256": "871f3524a2f9b2b3946f879ee0109d8024d784aaa75950c700309cb09f5422a8",
+  "subject_id": "protectwise__troika::packages/troika-animation/src/MultiTween.js",
+  "build_id": "protectwise__troika_packages_troika-animation_src_MultiTween.js__vm_l1__453ebadd60",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.9798,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 257912,
+    "output_chars": 385153,
+    "milliseconds": 14624.963,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

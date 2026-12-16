@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991",
+  "sample_id": "adb-030",
+  "candidate_path": "outputs/errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991.cjs",
+  "candidate_sha256": "0edd42fdd27f1135c77a04a0f0cec928c920ab2401855c15d2b17bb1a7ffcdb8",
+  "subject_id": "errsole__errsole.js::lib/main/logs/index.js",
+  "build_id": "errsole__errsole.js_lib_main_logs_index.js__vm_l1__ce88f0f991",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 13.2951,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 239917,
+    "output_chars": 368116,
+    "milliseconds": 12869.807,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

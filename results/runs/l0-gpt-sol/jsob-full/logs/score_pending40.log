@@ -1,0 +1,44 @@
+=== score L0_gpt_sol pending start 2026-09-23T06:55:52+00:00 ===
+109 prediction(s): 40 to score, 69 already in /work/benchmark/results/L0_result/L0_gpt_sol/scores.jsonl
+[1/40] openai/gpt-5.6-sol@L0.LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__javascript__full__0abf1879d5  status=ok syntax=1 exec=0.0 sim=0.013784
+[2/40] openai/gpt-5.6-sol@L0.agent-sh__agentsys_bin_dev-cli.js__javascript__full__e4b945051f  status=ok syntax=0 exec=0.0 sim=0.310293
+[3/40] openai/gpt-5.6-sol@L0.adobe__jsonschema2md_lib_markdownBuilder.js__javascript__full__a25fe199ed  status=ok syntax=1 exec=1.0 sim=0.214601
+[4/40] openai/gpt-5.6-sol@L0.dropbox__dropbox-sdk-js_src_response.js__javascript__full__9f9ae3524e  status=ok syntax=1 exec=0.0 sim=0.251892
+[5/40] openai/gpt-5.6-sol@L0.cli-table__cli-table3_src_cell.js__javascript__full__fd2c77f986  status=ok syntax=1 exec=0.144 sim=0.15287
+[6/40] openai/gpt-5.6-sol@L0.confuser__graphql-constraint-directive_index.js__javascript__full__7572c48fa2  status=ok syntax=1 exec=0.0 sim=0.205391
+[7/40] openai/gpt-5.6-sol@L0.cli-table__cli-table3_src_table.js__javascript__full__a166226d13  status=ok syntax=1 exec=1.0 sim=0.1373
+[8/40] openai/gpt-5.6-sol@L0.errsole__errsole.js_lib_main_server_controllers_appController.js__javascript__full__220676b26b  status=ok syntax=1 exec=1.0 sim=0.365115
+[9/40] openai/gpt-5.6-sol@L0.cli-table__cli-table3_src_utils.js__javascript__full__462d62946d  status=ok syntax=1 exec=0.5 sim=0.417724
+[10/40] openai/gpt-5.6-sol@L0.errsole__errsole.js_lib_main_server_middleware_auth.js__javascript__full__cae77d333e  status=ok syntax=1 exec=1.0 sim=0.314055
+[11/40] openai/gpt-5.6-sol@L0.errsole__errsole.js_lib_main_server_controllers_logController.js__javascript__full__7163652447  status=ok syntax=1 exec=1.0 sim=0.243647
+[12/40] openai/gpt-5.6-sol@L0.agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff  status=ok syntax=1 exec=1.0 sim=0.078244
+[13/40] openai/gpt-5.6-sol@L0.errsole__errsole.js_lib_main_server_utils_alerts.js__javascript__full__ca531e5292  status=ok syntax=1 exec=1.0 sim=0.466908
+[14/40] openai/gpt-5.6-sol@L0.gulpjs__liftoff_index.js__javascript__full__19e16af93f  status=ok syntax=1 exec=0.0 sim=0.416404
+[15/40] openai/gpt-5.6-sol@L0.doyensec__electronegativity_src_locales_i18n.js__javascript__full__ccd3a2d1f9  status=ok syntax=1 exec=1.0 sim=0.118754
+[16/40] openai/gpt-5.6-sol@L0.gulpjs__liftoff_lib_find_config.js__javascript__full__4e74efb3c2  status=ok syntax=1 exec=1.0 sim=0.51344
+[17/40] openai/gpt-5.6-sol@L0.mtth__avsc_lib_specs.js__javascript__full__1cc045c05d  status=ok syntax=1 exec=0.0 sim=0.086542
+[18/40] openai/gpt-5.6-sol@L0.iuccio__csvToJson_index.js__javascript__full__6296ffa97c  status=ok syntax=1 exec=1.0 sim=0.057903
+[19/40] openai/gpt-5.6-sol@L0.iuccio__csvToJson_src_csvToJsonAsync.js__javascript__full__ef1e054bd7  status=ok syntax=1 exec=1.0 sim=0.138786
+[20/40] openai/gpt-5.6-sol@L0.pchuri__confluence-cli_lib_macro-converter.js__javascript__full__31380d675c  status=ok syntax=0 exec=0.0 sim=9.9e-05
+[21/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_DownloadModal.js__javascript__full__a5899cb8b4  status=ok syntax=1 exec=1.0 sim=0.551081
+[22/40] openai/gpt-5.6-sol@L0.ryanlelek__Raneto_app_core_page.js__javascript__full__ae4f034c3a  status=ok syntax=1 exec=1.0 sim=0.600223
+[23/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_EditorColumn.js__javascript__full__9531cff1de  status=ok syntax=1 exec=1.0 sim=0.52831
+[24/40] openai/gpt-5.6-sol@L0.pompelmi__pompelmi_src_BufferScanner.js__javascript__full__0ffb3b05ad  status=ok syntax=1 exec=1.0 sim=0.580931
+[25/40] openai/gpt-5.6-sol@L0.repplus__rep-chrome_js_features_extractors_secrets.js__javascript__full__d311ed5504  status=ok syntax=1 exec=1.0 sim=0.447431
+[26/40] openai/gpt-5.6-sol@L0.metalsmith__metalsmith_lib_debug.js__javascript__full__2a80f56476  status=ok syntax=1 exec=0.0 sim=0.170021
+[27/40] openai/gpt-5.6-sol@L0.ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf  status=ok syntax=1 exec=1.0 sim=0.595351
+[28/40] openai/gpt-5.6-sol@L0.spite__ccapture.js_src_createMotionBlur.js__javascript__full__93a3f04177  status=ok syntax=1 exec=1.0 sim=0.714624
+[29/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_SectionsColumn.js__javascript__full__5a13ee4494  status=ok syntax=1 exec=1.0 sim=0.396146
+[30/40] openai/gpt-5.6-sol@L0.ryanlelek__Raneto_app_functions_contentProcessors.js__javascript__full__46952d2862  status=ok syntax=1 exec=0.842 sim=0.663755
+[31/40] openai/gpt-5.6-sol@L0.seppevs__migrate-mongo_lib_actions_up.js__javascript__full__380ea58a84  status=ok syntax=1 exec=1.0 sim=0.639564
+[32/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_Tabs.js__javascript__full__8663e45b00  status=ok syntax=0 exec=0.0 sim=0.078929
+[33/40] openai/gpt-5.6-sol@L0.seppevs__migrate-mongo_lib_actions_create.js__javascript__full__28344d5e00  status=ok syntax=1 exec=1.0 sim=0.591917
+[34/40] openai/gpt-5.6-sol@L0.ryanlelek__Raneto_app_core_search.js__javascript__full__90f3992a6c  status=ok syntax=1 exec=1.0 sim=0.572506
+[35/40] openai/gpt-5.6-sol@L0.dropbox__dropbox-sdk-js_src_filedownload.js__javascript__full__cdd6aafcdc  status=ok syntax=0 exec=0.0 sim=0.663023
+[36/40] openai/gpt-5.6-sol@L0.mapbox__pbf_index.js__javascript__full__9f8e995e7e  status=ok syntax=0 exec=0.0 sim=0.011605
+[37/40] openai/gpt-5.6-sol@L0.errsole__errsole.js_lib_main_server_controllers_userController.js__javascript__full__4330ba9214  status=ok syntax=0 exec=0.0 sim=0.210789
+[38/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_SortableItem.js__javascript__full__be3cf3c983  status=ok syntax=1 exec=1.0 sim=0.346062
+[39/40] openai/gpt-5.6-sol@L0.octokatherine__readme.so_components_Nav.js__javascript__full__ba6436a54c  status=ok syntax=1 exec=1.0 sim=0.430011
+[40/40] openai/gpt-5.6-sol@L0.websockets__ws_lib_receiver.js__javascript__full__3fecddecf9  status=ok syntax=1 exec=0.0 sim=0.242685
+wrote 40 score(s) to /work/benchmark/results/L0_result/L0_gpt_sol/scores.jsonl
+=== score exit 0 2026-09-23T06:57:17+00:00 ===

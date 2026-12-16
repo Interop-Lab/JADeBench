@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e",
+  "sample_id": "adb-092",
+  "candidate_path": "outputs/websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e.cjs",
+  "candidate_sha256": "91af8bb6b3842a0e45f75c8c15a61e74fd93803462b3a3b3cd57eae79a3b8b91",
+  "subject_id": "websockets__ws::lib/subprotocol.js",
+  "build_id": "websockets__ws_lib_subprotocol.js__javascript__full__d2575a615e",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 3.0058,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 57277,
+    "output_chars": 5989,
+    "milliseconds": 2753.829,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

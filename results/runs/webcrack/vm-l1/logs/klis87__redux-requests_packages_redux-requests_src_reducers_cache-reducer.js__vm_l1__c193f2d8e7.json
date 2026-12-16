@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7",
+  "sample_id": "adb-040",
+  "candidate_path": "outputs/klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7.cjs",
+  "candidate_sha256": "704d6665433d72a3789f3ed72ef422fd366f60aeb1d61b764620103741f9cd46",
+  "subject_id": "klis87__redux-requests::packages/redux-requests/src/reducers/cache-reducer.js",
+  "build_id": "klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 12.8011,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 247361,
+    "output_chars": 374525,
+    "milliseconds": 12240.067,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

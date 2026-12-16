@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177",
+  "sample_id": "adb-086",
+  "candidate_path": "outputs/spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177.mjs",
+  "candidate_sha256": "737e33939556a18585d4293a6916dcfa39dce53320f72ff3f09aee86a0b91d4d",
+  "subject_id": "spite__ccapture.js::src/createMotionBlur.js",
+  "build_id": "spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 5.2949,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000',\n  skipPreprocessing: true\n}\nProcessing single file: /work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177/input.mjs\nSkipping preprocessing module\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177/deobfuscated_input.mjs/deobfuscated.js\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: Unknown node type StaticBlock.\nunminify failed: did not recognize object of type \"PropertyDefinition\"\n"
+}

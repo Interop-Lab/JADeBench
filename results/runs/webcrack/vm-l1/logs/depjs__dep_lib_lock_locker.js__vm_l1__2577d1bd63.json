@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63",
+  "sample_id": "adb-024",
+  "candidate_path": "outputs/depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63.mjs",
+  "candidate_sha256": "32633c1014e1a80b6f52660690a6d36b4a91e1f8fd32f9f2b1091be254487226",
+  "subject_id": "depjs__dep::lib/lock/locker.js",
+  "build_id": "depjs__dep_lib_lock_locker.js__vm_l1__2577d1bd63",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 12.2626,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 235663,
+    "output_chars": 363630,
+    "milliseconds": 11552.538,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

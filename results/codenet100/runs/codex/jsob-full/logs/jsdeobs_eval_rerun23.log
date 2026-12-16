@@ -1,0 +1,98 @@
+09-27 14:28:50 | INFO | load deobfuscation results: /work/benchmark/results/codenet_results/codex_gpt_sol_sample100_full/jsdeobs_eval_rerun23.jsonl
+09-27 14:28:50 | INFO | [+] Start evaluation...
+09-27 14:28:50 | INFO | [+] Creating a container 'eval_js_codex_rerun23' from image 'node:18.19.0'
+b94f0e853a98b0384d93972b3d72c7c158c23ad8f9db1aae6850f8fa30b468d2
+
+filter:   0%|          | 0/23 [00:00<?, ?it/s]
+filter:   4%|▍         | 1/23 [00:00<00:12,  1.75it/s]
+filter:   9%|▊         | 2/23 [00:01<00:12,  1.72it/s]
+filter:  13%|█▎        | 3/23 [00:01<00:11,  1.72it/s]
+filter:  17%|█▋        | 4/23 [00:02<00:11,  1.71it/s]
+filter:  22%|██▏       | 5/23 [00:02<00:10,  1.71it/s]
+filter:  26%|██▌       | 6/23 [00:03<00:09,  1.71it/s]
+filter:  30%|███       | 7/23 [00:04<00:09,  1.73it/s]
+filter:  35%|███▍      | 8/23 [00:04<00:08,  1.73it/s]
+filter:  39%|███▉      | 9/23 [00:05<00:08,  1.74it/s]
+filter:  43%|████▎     | 10/23 [00:05<00:07,  1.72it/s]
+filter:  48%|████▊     | 11/23 [00:06<00:06,  1.72it/s]
+filter:  52%|█████▏    | 12/23 [00:07<00:06,  1.69it/s]
+filter:  57%|█████▋    | 13/23 [00:07<00:05,  1.67it/s]
+filter:  61%|██████    | 14/23 [00:08<00:05,  1.67it/s]
+filter:  65%|██████▌   | 15/23 [00:08<00:04,  1.66it/s]
+filter:  70%|██████▉   | 16/23 [00:09<00:04,  1.65it/s]
+filter:  74%|███████▍  | 17/23 [00:10<00:03,  1.63it/s]
+filter:  78%|███████▊  | 18/23 [00:10<00:03,  1.65it/s]
+filter:  83%|████████▎ | 19/23 [00:11<00:02,  1.64it/s]
+filter:  87%|████████▋ | 20/23 [00:11<00:01,  1.61it/s]
+filter:  91%|█████████▏| 21/23 [00:12<00:01,  1.57it/s]
+filter:  96%|█████████▌| 22/23 [00:13<00:00,  1.59it/s]
+filter: 100%|██████████| 23/23 [00:13<00:00,  1.59it/s]
+filter: 100%|██████████| 23/23 [00:13<00:00,  1.66it/s]
+
+syntax evaluation:   0%|          | 0/23 [00:00<?, ?it/s]
+syntax evaluation:   4%|▍         | 1/23 [00:00<00:05,  4.22it/s]
+syntax evaluation:   9%|▊         | 2/23 [00:00<00:04,  4.23it/s]
+syntax evaluation:  13%|█▎        | 3/23 [00:00<00:04,  4.12it/s]
+syntax evaluation:  17%|█▋        | 4/23 [00:00<00:04,  4.20it/s]
+syntax evaluation:  22%|██▏       | 5/23 [00:01<00:04,  4.19it/s]
+syntax evaluation:  26%|██▌       | 6/23 [00:01<00:04,  4.17it/s]
+syntax evaluation:  30%|███       | 7/23 [00:01<00:03,  4.20it/s]
+syntax evaluation:  35%|███▍      | 8/23 [00:01<00:03,  4.16it/s]
+syntax evaluation:  39%|███▉      | 9/23 [00:02<00:03,  4.09it/s]
+syntax evaluation:  43%|████▎     | 10/23 [00:02<00:03,  4.09it/s]
+syntax evaluation:  48%|████▊     | 11/23 [00:02<00:02,  4.05it/s]
+syntax evaluation:  52%|█████▏    | 12/23 [00:02<00:02,  4.01it/s]
+syntax evaluation:  57%|█████▋    | 13/23 [00:03<00:02,  4.01it/s]
+syntax evaluation:  61%|██████    | 14/23 [00:03<00:02,  4.10it/s]
+syntax evaluation:  65%|██████▌   | 15/23 [00:03<00:01,  4.02it/s]
+syntax evaluation:  70%|██████▉   | 16/23 [00:03<00:01,  4.01it/s]
+syntax evaluation:  74%|███████▍  | 17/23 [00:04<00:01,  3.97it/s]
+syntax evaluation:  78%|███████▊  | 18/23 [00:04<00:01,  3.94it/s]
+syntax evaluation:  83%|████████▎ | 19/23 [00:04<00:01,  3.94it/s]
+syntax evaluation:  87%|████████▋ | 20/23 [00:04<00:00,  3.93it/s]
+syntax evaluation:  91%|█████████▏| 21/23 [00:05<00:00,  3.90it/s]
+syntax evaluation:  96%|█████████▌| 22/23 [00:05<00:00,  3.91it/s]
+syntax evaluation: 100%|██████████| 23/23 [00:05<00:00,  3.97it/s]
+syntax evaluation: 100%|██████████| 23/23 [00:05<00:00,  4.04it/s]
+09-27 14:29:10 | WARNING | [+] Syntax pass rate: 21/23 = 0.9130434782608695
+09-27 14:29:10 | INFO | [+] Start following evaluations...
+
+evaluation:   0%|          | 0/23 [00:00<?, ?it/s]
+evaluation:   4%|▍         | 1/23 [00:00<00:04,  4.82it/s]
+evaluation:   9%|▊         | 2/23 [00:00<00:05,  3.78it/s]
+evaluation:  13%|█▎        | 3/23 [00:00<00:04,  4.13it/s]
+evaluation:  17%|█▋        | 4/23 [00:01<00:05,  3.61it/s]
+evaluation:  22%|██▏       | 5/23 [00:01<00:05,  3.41it/s]
+evaluation:  26%|██▌       | 6/23 [00:01<00:04,  3.77it/s]
+evaluation:  30%|███       | 7/23 [00:01<00:03,  4.02it/s]
+evaluation:  35%|███▍      | 8/23 [00:01<00:03,  4.83it/s]
+evaluation:  39%|███▉      | 9/23 [00:02<00:02,  5.59it/s]
+evaluation:  43%|████▎     | 10/23 [00:02<00:02,  5.29it/s]
+evaluation:  48%|████▊     | 11/23 [00:02<00:02,  4.45it/s]
+evaluation:  52%|█████▏    | 12/23 [00:02<00:02,  3.98it/s]
+evaluation:  57%|█████▋    | 13/23 [00:03<00:02,  3.74it/s]
+evaluation:  65%|██████▌   | 15/23 [00:03<00:01,  5.86it/s]
+evaluation:  70%|██████▉   | 16/23 [00:03<00:01,  6.36it/s]
+evaluation:  74%|███████▍  | 17/23 [00:03<00:01,  4.99it/s]
+evaluation:  78%|███████▊  | 18/23 [00:04<00:01,  3.49it/s]
+evaluation:  83%|████████▎ | 19/23 [00:04<00:01,  3.36it/s]
+evaluation:  87%|████████▋ | 20/23 [00:05<00:01,  2.65it/s]
+evaluation:  91%|█████████▏| 21/23 [00:05<00:00,  2.80it/s]
+evaluation:  96%|█████████▌| 22/23 [00:05<00:00,  3.16it/s]
+evaluation: 100%|██████████| 23/23 [00:05<00:00,  4.05it/s]
+09-27 14:29:26 | INFO | [+] Save metrics into file: /work/benchmark/results/codenet_results/codex_gpt_sol_sample100_full/jsdeobs_eval_rerun23.metrics.jsonl
+{
+    "syntax_pass": 0.9130434782608695,
+    "exe_pass": 1.0,
+    "code_bleu_codebleu": 0.29731467353869107,
+    "code_bleu_ngram_match_score": 0.06406481154711911,
+    "code_bleu_weighted_ngram_match_score": 0.0789824735918589,
+    "code_bleu_syntax_match_score": 0.6624930681824214,
+    "code_bleu_dataflow_match_score": 0.3837183408333646,
+    "code_complexity_difference_score": 0.4570201751091349,
+    "code_complexity_length_score": 0.8753266532494198,
+    "code_complexity_increase_maintainability": -0.013842591379384114,
+    "code_complexity_new_decrease_cyclomatic": 0.7990292513911809,
+    "code_complexity_new_decrease_halstead_len": 0.9356508919331412,
+    "code_complexity_new_decrease_halstead_effort": 0.9834754938109581
+}

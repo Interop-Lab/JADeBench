@@ -1,0 +1,12 @@
+L0: 5 builds, 5 pending, workers=5, provider=openrouter, model=~openai/gpt-sol-latest, dry_run=False
+[L0 05] sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c response=function promiseEvent(target, type) {   return new Promise((resolve, reject) => {     const cleanup = () => {       target.removeEventListener(type, onEvent);       target.removeEventListener("error", onError);     };      const onEvent = e
+[L0 1/5] #5 sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c status=ok truncated=False
+[L0 02] agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa response='use strict';  const fs = require('fs'); const os = require('os'); const path = require('path'); const { execFileSync } = require('child_process');  const CONFIDENCE_THRESHOLD = 0.9; const MAX_SUPPRESSIONS_PER_PROJECT = 100; const SUPPRESSI
+[L0 2/5] #2 agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa status=ok truncated=False
+[L0 01] LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 response=class FormulaError extends Error {   constructor(message) {     super(message);     this.name = "FormulaError";   }    toString() {     return this.message;   } }  FormulaError.NULL = new FormulaError("#NULL!"); FormulaError.DIV0 = new Form
+[L0 3/5] #1 LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 status=ok truncated=False
+[L0 03] marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 response="use strict";  Object.defineProperty(exports, "__esModule", { value: true });  function createDividerToken(headingToken) {   const Token = headingToken && headingToken.constructor;   const divider =     typeof Token === "function"       ? n
+[L0 4/5] #3 marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 status=ok truncated=False
+[L0 04] pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd response='use strict';  const { Verdict } = require('pompelmi');  function createMockScanner(scan) {   if (typeof scan !== 'function') {     throw new TypeError('scan must be a function');   }    return {     scan(...args) {       return scan(...arg
+[L0 5/5] #4 pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd status=ok truncated=False
+L0 complete: wrote 5 prediction(s) to /work/benchmark/results/L0_gpt_sol_vm/predictions.jsonl

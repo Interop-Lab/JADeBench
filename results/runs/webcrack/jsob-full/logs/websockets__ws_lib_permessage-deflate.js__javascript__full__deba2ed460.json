@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460",
+  "sample_id": "adb-089",
+  "candidate_path": "outputs/websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460.cjs",
+  "candidate_sha256": "d07bbde3c2683f9edbab1c8aed5563809d9b4d8b2d8d9fdba1fd14937f64e296",
+  "subject_id": "websockets__ws::lib/permessage-deflate.js",
+  "build_id": "websockets__ws_lib_permessage-deflate.js__javascript__full__deba2ed460",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 4.0382,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 118159,
+    "output_chars": 14960,
+    "milliseconds": 3941.135,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

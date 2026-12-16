@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.mapbox__pbf_index.js__vm_l1__9f8e995e7e",
+  "sample_id": "adb-041",
+  "candidate_path": "outputs/mapbox__pbf_index.js__vm_l1__9f8e995e7e.mjs",
+  "candidate_sha256": "51c31a4d5d752cbd9df3b14cb56140cea44b928b303747b5d250584c22013fc8",
+  "subject_id": "mapbox__pbf::index.js",
+  "build_id": "mapbox__pbf_index.js__vm_l1__9f8e995e7e",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 16.2026,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 270154,
+    "output_chars": 397965,
+    "milliseconds": 15483.869,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

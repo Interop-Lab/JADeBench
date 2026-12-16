@@ -1,0 +1,10 @@
+L0: 109 builds, 4 pending, workers=4, provider=sophnet, model=Kimi-K2.5, dry_run=False
+[L0 73] agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff response='use strict';  const fs = require('fs'); const path = require('path'); const { execFileSync } = require('child_process');  const DEFAULT_OPTIONS = {   repoPath: '.',   docPath: 'docs',   repoMapPath: '.repo-map.json',   maxDepth: 10,   maxD
+[L0 1/4] #73 agent-sh__agentsys_lib_collectors_docs-patterns.js__javascript__full__2e219c7aff status=ok truncated=True
+[L0 88] iuccio__csvToJson_index.js__javascript__full__6296ffa97c response='use strict';  const fs = require('fs'); const path = require('path');  // Error classes class CsvToJsonError extends Error {     constructor(message, code, details = {}) {         super(message);         this.code = code;         this.deta
+[L0 2/4] #88 iuccio__csvToJson_index.js__javascript__full__6296ffa97c status=ok truncated=True
+[L0 70] LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__javascript__full__0abf1879d5 response=```javascript var __getOwnPropNames = Object.getOwnPropertyNames; var __commonJS = (cb, mod) => function __require() {   return mod || (0, cb[__getOwnPropNames(cb)[0]])((mod = { exports: {} }).exports, mod), mod.exports; };  var require_col
+[L0 3/4] #70 LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__javascript__full__0abf1879d5 status=ok truncated=True
+[L0 92] mtth__avsc_lib_specs.js__javascript__full__1cc045c05d response='use strict'; var __getOwnPropNames = Object.getOwnPropertyNames,     __commonJS = (_0x55ac9a, _0x2d3bb4) => function _0x417e8f() {         const _0x2add02 = {};         _0x2add02.exports = {};         return _0x2d3bb4 || (0x4 * 0x486 + 0xd
+[L0 4/4] #92 mtth__avsc_lib_specs.js__javascript__full__1cc045c05d status=ok truncated=True
+L0 complete: wrote 4 prediction(s) to /work/benchmark/results/L0_result/L0_kimi/predictions.jsonl

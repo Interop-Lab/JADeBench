@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf",
+  "sample_id": "adb-072",
+  "candidate_path": "outputs/ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf.mjs",
+  "candidate_sha256": "981d6251f29804a642a0d7a890b606b43730e277c9fa269bca98d0a157c5d9a8",
+  "subject_id": "ryanlelek__Raneto::app/core/contents.js",
+  "build_id": "ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 6.1597,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf.mjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf/deobfuscated_ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf.mjs/deobfuscated.js\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting dynamic analysis (includes code execution)...\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nExecuting mixed analysis (static + dynamic)...\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf/deobfuscated_ryanlelek__Raneto_app_core_contents.js__javascript__full__123f42bdbf.mjs\n",
+  "stderr_tail": "Browserslist: browsers data (caniuse-lite) is 19 months old. Please run:\n  npx update-browserslist-db@latest\n  Why you should do it regularly: https://github.com/browserslist/update-db#readme\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 6 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 7 using gscope\nast_reduce: Invalid scope type: number 18 using gscope\nast_reduce: Invalid scope type: object null using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\nast_reduce: Invalid scope type: number 4 using gscope\n"
+}

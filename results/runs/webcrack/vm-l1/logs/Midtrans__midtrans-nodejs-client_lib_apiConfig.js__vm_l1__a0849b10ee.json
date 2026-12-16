@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee",
+  "sample_id": "adb-009",
+  "candidate_path": "outputs/Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee.cjs",
+  "candidate_sha256": "5cdb87057de006d45bd4b3a22a38f1630367781af5488d266d42ffcda6f9e4db",
+  "subject_id": "Midtrans__midtrans-nodejs-client::lib/apiConfig.js",
+  "build_id": "Midtrans__midtrans-nodejs-client_lib_apiConfig.js__vm_l1__a0849b10ee",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.3602,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 227715,
+    "output_chars": 357069,
+    "milliseconds": 13952.354,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

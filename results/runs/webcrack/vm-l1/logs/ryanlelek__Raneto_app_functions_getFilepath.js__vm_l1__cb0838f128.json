@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128",
+  "sample_id": "adb-076",
+  "candidate_path": "outputs/ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128.mjs",
+  "candidate_sha256": "c2d04ea0c9f29f81f9ff11a6f5984150817dfe3f7f8b2ec1151bcacd95df71a7",
+  "subject_id": "ryanlelek__Raneto::app/functions/getFilepath.js",
+  "build_id": "ryanlelek__Raneto_app_functions_getFilepath.js__vm_l1__cb0838f128",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 15.0541,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 227851,
+    "output_chars": 354943,
+    "milliseconds": 14484.213,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2",
+  "sample_id": "adb-061",
+  "candidate_path": "outputs/pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2.cjs",
+  "candidate_sha256": "40a4cb589eabf6c213bba3f6090bb99ac8bd57fd38fd6a5db6bf44ed2751f937",
+  "subject_id": "pompelmi__pompelmi::packages/sveltekit/index.js",
+  "build_id": "pompelmi__pompelmi_packages_sveltekit_index.js__javascript__full__19db957fe2",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.3236,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 13555,
+    "output_chars": 2175,
+    "milliseconds": 2003.214,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

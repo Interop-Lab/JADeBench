@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7",
+  "sample_id": "adb-026",
+  "candidate_path": "outputs/depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7.mjs",
+  "candidate_sha256": "b694be03833be0ca6a3108006d96cf26797c55053585056e9d6ec45242a155f0",
+  "subject_id": "depjs__dep::lib/utils/cmd-shim.js",
+  "build_id": "depjs__dep_lib_utils_cmd-shim.js__javascript__full__87f3c5ccd7",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 1.2765,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 44578,
+    "output_chars": 6275,
+    "milliseconds": 1132.33,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

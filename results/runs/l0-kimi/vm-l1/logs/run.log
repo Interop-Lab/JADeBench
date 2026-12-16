@@ -1,0 +1,152 @@
+=== L0 Kimi-K2.5 VM start 2026-09-15T14:56:49+00:00 ===
+L0: 10 builds, 10 pending, workers=4, provider=sophnet, model=Kimi-K2.5, dry_run=False
+[L0 03] eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 response=```javascript import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit';  const lineEndingPattern = /\r\n|[\r\n]/u; const illegalShorthandTailPattern = /\]\[\s+\]$/u; const htmlCommentPattern = /
+[L0 1/10] #3 eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 status=ok truncated=False
+[L0 05] jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 response=```javascript const TokenCounter = (function() {     'use strict';          const DEFAULT_ENCODING = 'cl100k_base';     const ENCODINGS = {         'CL100K_BASE': 'cl100k_base',         'O200K_BASE': 'o200k_base',         'P50K_BASE': 'p50k
+[L0 2/10] #5 jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 status=ok truncated=False
+[L0 02] agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa response=```javascript const fs = require('fs'); const path = require('path'); const { execFileSync } = require('child_process');  let AI_STATE_DIR, PLUGIN_ROOT; try {   const crossPlatform = require('../work/agent-sh__agentsys/lib/cross-platform/in
+[L0 3/10] #2 agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa status=ok truncated=False
+[L0 06] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 response=```javascript var SUCCESS_SUFFIX = '_SUCCESS'; var ERROR_SUFFIX = '_ERROR'; var ABORT_SUFFIX = '_ABORT'; var CLEAR_REQUESTS_CACHE = 'CLEAR_REQUESTS_CACHE'; var RESET_REQUESTS = 'RESET_REQUESTS'; var ABORT_REQUESTS = 'ABORT_REQUESTS'; var SE
+[L0 4/10] #6 klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 status=ok truncated=False
+[L0 07] marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 response=```javascript const headingDivider = (() => {   const plugin = require('../work/marp-team__marpit/src/plugin.js');      function _headingDivider() {     return plugin.default(_headingDivider);   }      return _headingDivider; })();  functio
+[L0 5/10] #7 marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 status=ok truncated=False
+[L0 08] pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd response='use strict';  const { Verdict } = require('pompelmi');  function createMockScanner() {     return {         scan: async function(filePath) {             return { verdict: Verdict.CLEAN, path: filePath };         }     }; }  function mockCl
+[L0 6/10] #8 pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd status=ok truncated=False
+[L0 09] seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 response=```javascript import { createRequire } from 'module'; import { pathToFileURL } from 'url'; import path from 'path'; import { promises as fs } from 'fs';  const DEFAULT_CONFIG_FILE_NAME = 'migrate-mongo-config.js'; let customConfigContent =
+[L0 7/10] #9 seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 status=ok truncated=False
+[L0 01] LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 response=```javascript var vm_0x14b56e = vm_0x5b64; (function (_0x3a3e9e, _0x191b4c) {   var _0x17cb6b = vm_0x5b64, _0x1826b9 = _0x3a3e9e();   while (!![]) {     try {       var _0x1a7b6d = parseInt(_0x17cb6b(0x1f3)) / 0x1 * (parseInt(_0x17cb6b(0x26
+[L0 8/10] #1 LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 status=ok truncated=False
+[L0 10] sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c response=```javascript const vm_0x29616d = vm_0x5a01; (function(_0x1189b9, _0x59bed6) {     const _0x2e3b75 = vm_0x5a01,         _0x58263d = _0x1189b9();     while (!![]) {         try {             const _0x45d625 = -parseInt(_0x2e3b75(0x1d4)) / 0x
+[L0 9/10] #10 sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c status=ok truncated=False
+[L0 04] ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 response=import fs from 'fs';  let vm_0xa4e174 = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : void 0; let vm_0xe0d7ec_77e520 =
+[L0 10/10] #4 ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 status=ok truncated=False
+L0 complete: wrote 10 prediction(s) to /work/benchmark/results/L0_kimi_vm/predictions.jsonl
+=== L0 Kimi-K2.5 VM done exit:0 2026-09-15T15:00:32+00:00 ===
+=== L0 Kimi-K2.5 vm_corpus_l1_passed resume start 2026-09-18T07:25:03+00:00 ===
+skipping 10 existing predictions; 59 pending; workers=5
+L0: 69 builds, 59 pending, workers=5, provider=sophnet, model=Kimi-K2.5, dry_run=False
+[L0 01] 0xranx__OpenContext_src_core_config__vm_l1 response=```javascript const path = require('path'); const fs = require('fs'); const os = require('os');  const DEFAULT_BASE_ROOT = path.join(os.homedir(), '.opencontext'); const BASE_ROOT = process.env.OPENCONTEXT_ROOT || DEFAULT_BASE_ROOT; const C
+[L0 1/59] #1 0xranx__OpenContext_src_core_config__vm_l1 status=ok truncated=False
+[L0 02] 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 response=```javascript const vm_0x9ba7aa_c88f85 = globalThis['__vm_0x9ba7aa_c88f85'] || (globalThis['__vm_0x9ba7aa_c88f85'] = {});  (function() {     try { vm_0x9ba7aa_c88f85['module'] = module; } catch(e) {}     try { vm_0x9ba7aa_c88f85['exports']
+[L0 2/59] #2 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 status=ok truncated=False
+[L0 08] Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 response='use strict';  const _ = require('lodash');  class ApiConfig {   constructor() {     this.serverKey = '';     this.clientKey = '';     this.isProduction = false;     this.isSanitized = false;     this.is3ds = false;   }    get() {     retur
+[L0 3/59] #8 Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 status=ok truncated=False
+[L0 09] Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 response='use strict';  const axios = require('axios').default; const querystring = require('querystring');  class MidtransError extends Error {   constructor(message, statusCode, rawResponse) {     super(message);     this.name = 'MidtransError';
+[L0 4/59] #9 Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 status=ok truncated=False
+[L0 10] agent-sh__agentsys_lib_adapter-transforms__vm_l1 response=```javascript const discovery = require('../work/agent-sh__agentsys/lib/discovery/index.js');  /**  * Adapter Transform Functions  *  * Shared transforms for converting Claude Code plugin content into  * OpenCode and Codex adapter formats.
+[L0 5/59] #10 agent-sh__agentsys_lib_adapter-transforms__vm_l1 status=ok truncated=False
+[L0 05] CrazyTim__spin-wheel_src_util__vm_l1 response=```javascript const vm_0x8fe4b4 = vm_0x4d85; (function(_0x2424fb, _0x510e93) {     const _0x21b84d = vm_0x4d85,         _0x3c9f19 = _0x2424fb();     while (!![]) {         try {             const _0x3002e6 = parseInt(_0x21b84d(0x1ad)) / 0x1
+[L0 6/59] #5 CrazyTim__spin-wheel_src_util__vm_l1 status=ok truncated=False
+[L0 7/59] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=request_error truncated=False
+[L0 11] agent-sh__agentsys_lib_collectors_github__vm_l1 response='use strict'; const {execFileSync} = require('child_process');  const DEFAULT_OPTIONS = {   issueLimit: 100,   prLimit: 50,   milestoneLimit: 100,   timeout: 10000,   cwd: process.cwd() };  function execGh(args) {   'use strict';   return e
+[L0 8/59] #11 agent-sh__agentsys_lib_collectors_github__vm_l1 status=ok truncated=False
+[L0 13] agent-sh__agentsys_lib_discovery_index__vm_l1 response=/**  * Plugin Discovery Module  *  * Convention-based filesystem scanning to discover plugins, commands,  * agents, and skills. Replaces all hardcoded registration lists.  *  * Convention:  * - plugins/<name>/.claude-plugin/plugin.json -> p
+[L0 9/59] #13 agent-sh__agentsys_lib_discovery_index__vm_l1 status=ok truncated=False
+[L0 14] agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 response='use strict';  const vm_0x2c8a73 = vm_0x1c10;  (function(_0x3cb6ef, _0x2003a2) {     const _0x49ea12 = vm_0x1c10,         _0xfd1382 = _0x3cb6ef();     while (!![]) {         try {             const _0x376234 = parseInt(_0x49ea12(0x76)) / 0x
+[L0 10/59] #14 agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 status=ok truncated=False
+[L0 17] depjs__dep_lib_install_installer_bin__vm_l1 response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path'; import path from 'path'; import fs from 'fs'; import { readFile as readFile2 } from 'fs/promises'; import path2 from 'p
+[L0 11/59] #17 depjs__dep_lib_install_installer_bin__vm_l1 status=ok truncated=False
+[L0 03] 0xranx__OpenContext_src_core_store-native__vm_l1 response=```javascript var vm_0x4140a8 = vm_0x47de; function vm_0x1312() {     var _0x2c0377 = ['removeDoc', 'Method is not callable', 'module', '7PS7F7qHHVQYH/fznDKqnu//nyASHKb5IoxrMofLHufHQ8LutibqIo/qt3xV1iZ20yAJtyxqMoILpsSUSLTdClSgnusdnKG3t4pJH/f
+[L0 12/59] #3 0xranx__OpenContext_src_core_store-native__vm_l1 status=ok truncated=False
+[L0 04] CrazyTim__spin-wheel_src_item__vm_l1 response=const vm_0x3aa87b = vm_0x1506; (function (_0x32bd01, _0x271f7f) {   const _0x3162ac = vm_0x1506, _0x39b263 = _0x32bd01();   while (!![]) {     try {       const _0xfde437 = -parseInt(_0x3162ac(0x175)) / 0x1 * (parseInt(_0x3162ac(0x169)) / 0
+[L0 13/59] #4 CrazyTim__spin-wheel_src_item__vm_l1 status=ok truncated=False
+[L0 19] depjs__dep_lib_run__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs'; import path2 from 'path'; import fs2 from 'fs';  const globalThisRef = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? win
+[L0 14/59] #19 depjs__dep_lib_run__vm_l1 status=ok truncated=False
+[L0 20] depjs__dep_lib_utils_cmd-shim__vm_l1 response=import { chmod, mkdir, readFile, stat, unlink, writeFile } from 'fs/promises'; import { dirname, relative } from 'path';  const shebangExpr = /^#!\s*(?:\/usr\/bin\/env\s+(?:-S\s+)?((?:[^ \t=]+=[^ \t=]+\s+)*))?([^ \t]+)(.*)$/;  function repl
+[L0 15/59] #20 depjs__dep_lib_utils_cmd-shim__vm_l1 status=ok truncated=False
+[L0 06] CrazyTim__spin-wheel_src_wheel__vm_l1 response=```javascript const vm_0x3170b5 = vm_0x3bec; (function(_0xb3e1da, _0x3afd21) {     const _0x1108fd = vm_0x3bec,         _0x3cbc7f = _0xb3e1da();     while (!![]) {         try {             const _0x36501c = -parseInt(_0x1108fd(0x1c0)) / 0x
+[L0 16/59] #6 CrazyTim__spin-wheel_src_wheel__vm_l1 status=ok truncated=False
+[L0 22] dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 response=```javascript const crypto = require("crypto");  const BLOCK_SIZE = 4 * 1024 * 1024;  class DropboxContentHasher {   constructor() {     this._blockHasher = crypto.createHash("sha256");     this._overallHasher = crypto.createHash("sha256");
+[L0 17/59] #22 dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 status=ok truncated=False
+[L0 21] depjs__dep_lib_utils_lifecycle__vm_l1 response=import { spawn } from 'child_process'; import path from 'path'; import fs from 'fs';  function pathKey() {     const platform = process.platform;     if (platform === 'win32') {         return 'Path';     }     return 'PATH'; }  const path_
+[L0 18/59] #21 depjs__dep_lib_utils_lifecycle__vm_l1 status=ok truncated=False
+[L0 27] ferrislucas__promptr_src_services_TemplateLoader__vm_l1 response=import fs from 'fs'; import { Liquid } from 'liquidjs'; import path from 'path';  class FileService {   static write(filePath, content) {     fs.writeFileSync(filePath, content, 'utf8');   }    static read(filePath) {     return fs.readFile
+[L0 19/59] #27 ferrislucas__promptr_src_services_TemplateLoader__vm_l1 status=ok truncated=False
+[L0 24] eslint__markdown_src_language_markdown-language__vm_l1 response=```javascript import { VisitNodeStep, TextSourceCodeBase, ConfigCommentParser, Directive } from '@eslint/plugin-kit'; import { fromMarkdown } from 'mdast-util-from-markdown'; import { frontmatterFromMarkdown } from 'mdast-util-frontmatter';
+[L0 20/59] #24 eslint__markdown_src_language_markdown-language__vm_l1 status=ok truncated=False
+[L0 28] iuccio__csvToJson_src_util_fileUtils__vm_l1 response='use strict';  const fs = require('fs');  class FileOperationError extends Error {   constructor(message) {     super(message);     this.name = 'FileOperationError';   } }  const ENCODED_FILE_ENCODINGS = new Set(['base64', 'hex']);  class F
+[L0 21/59] #28 iuccio__csvToJson_src_util_fileUtils__vm_l1 status=ok truncated=False
+[L0 30] jonschlinkert__gray-matter_index__vm_l1 response='use strict';  const vm_0x5e3864_ed96a5 = {};  (function() {     try { vm_0x5e3864_ed96a5.module = module; } catch(e) {}     try { vm_0x5e3864_ed96a5.exports = exports; } catch(e) {}     try { vm_0x5e3864_ed96a5.require = require; } catch(e
+[L0 22/59] #30 jonschlinkert__gray-matter_index__vm_l1 status=ok truncated=False
+[L0 33] marp-team__marpit_src_helpers_inline_style__vm_l1 response=```javascript const postcss = require("postcss");  class InlineStyle {   constructor(options) {     this.options = options;   }    process(css, opts) {     return postcss(this.options.plugins).process(css, opts);   }    async processAsync(c
+[L0 23/59] #33 marp-team__marpit_src_helpers_inline_style__vm_l1 status=ok truncated=False
+[L0 34] marp-team__marpit_src_markdown_comment__vm_l1 response=```javascript const vm_0x4abedd = {}; const vm_0x30c82d = {};  let vm_0x39134c = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ?
+[L0 24/59] #34 marp-team__marpit_src_markdown_comment__vm_l1 status=ok truncated=False
+[L0 15] agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 response=```javascript const vm_0x407f1c = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : void 0; const vm_0x558a8b_8de9e1 = vm_
+[L0 25/59] #15 agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 status=ok truncated=False
+[L0 18] depjs__dep_lib_lock_locker__vm_l1 response=import { writeFileSync } from 'fs'; import path from 'path';  let globalContext = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof window !== 'undefined' ? window : typeof self !== 'undefined'
+[L0 26/59] #18 depjs__dep_lib_lock_locker__vm_l1 status=ok truncated=False
+[L0 37] marp-team__marpit_src_markdown_directives_yaml__vm_l1 response=This is a heavily obfuscated JavaScript file that appears to be a VM-based obfuscator (likely a custom JavaScript obfuscator). Let me analyze and deobfuscate it.  The code shows patterns of: 1. String encryption/encoding with hex references
+[L0 27/59] #37 marp-team__marpit_src_markdown_directives_yaml__vm_l1 status=ok truncated=False
+[L0 36] marp-team__marpit_src_markdown_directives_parse__vm_l1 response=I need to deobfuscate this heavily obfuscated JavaScript code. Looking at the structure, this appears to be a sophisticated obfuscation scheme with:  1. Hex-encoded function/variable names (e.g., `vm_0x8273c`, `_0xe16ce5`) 2. String array o
+[L0 28/59] #36 marp-team__marpit_src_markdown_directives_parse__vm_l1 status=ok truncated=False
+[L0 38] marp-team__marpit_src_markdown_header_and_footer__vm_l1 response=```javascript var __create = Object.create; var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __getProtoOf = Object.getPrototypeOf; var __h
+[L0 29/59] #38 marp-team__marpit_src_markdown_header_and_footer__vm_l1 status=ok truncated=False
+[L0 23] errsole__errsole_js_lib_main_logs_index__vm_l1 response='use strict';  const vm_0x233baf = vm_0x9860;  (function(_0x476b71, _0x355123) {     const _0x190266 = vm_0x9860;     const _0x4bf152 = _0x476b71();     while (!![]) {         try {             const _0x12e764 = -parseInt(_0x190266(0x2ad))
+[L0 30/59] #23 errsole__errsole_js_lib_main_logs_index__vm_l1 status=ok truncated=False
+[L0 42] octokatherine__readme_so_components_RawPreview__vm_l1 response=```javascript const React = require('react');  function RawPreview() {   return React.createElement('div', { className: 'raw-preview' }, 'Raw Preview Content'); }  module.exports = { default: RawPreview }; ```
+[L0 31/59] #42 octokatherine__readme_so_components_RawPreview__vm_l1 status=ok truncated=False
+[L0 43] pchuri__confluence-cli_bin_commands_export__vm_l1 response=```javascript const fs = require('fs'); const path = require('path'); const chalk = require('chalk'); const { sanitizeFilename } = require('./file-utils.js');  const EXPORT_MARKER = '.confluence-export.json';  function writeExportMarker(dir
+[L0 32/59] #43 pchuri__confluence-cli_bin_commands_export__vm_l1 status=ok truncated=False
+[L0 32] koalazak__dorita980_index__vm_l1 response='use strict';  const vm_0x4e89e6 = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : void 0;  const vm_0x7d0c5c_a6a7ee = v
+[L0 33/59] #32 koalazak__dorita980_index__vm_l1 status=ok truncated=False
+[L0 41] mtth__avsc_lib_utils__vm_l1 response='use strict';  const globalThis = typeof globalThis !== 'undefined' ? globalThis : typeof window !== 'undefined' ? window : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : void 0;  const NAME_PATTERN = /^[A-Za-
+[L0 34/59] #41 mtth__avsc_lib_utils__vm_l1 status=ok truncated=False
+[L0 47] posthtml__posthtml_lib_index__vm_l1 response=```javascript const {parser} = require('posthtml-parser'); const {render} = require('posthtml-render');  class PostHTML {   constructor(plugins) {     this.plugins = plugins || [];     this.version = pkg.version;     this.api = new Api();
+[L0 35/59] #47 posthtml__posthtml_lib_index__vm_l1 status=ok truncated=False
+[L0 40] marp-team__marpit_src_markdown_slide__vm_l1 response=```javascript let globalThis = typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : void 0; let vm_0x4cf741_f56387 = globalTh
+[L0 36/59] #40 marp-team__marpit_src_markdown_slide__vm_l1 status=ok truncated=False
+[L0 49] protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 response=```javascript var __defProp = Object.defineProperty; var __getOwnPropDesc = Object.getOwnPropertyDescriptor; var __getOwnPropNames = Object.getOwnPropertyNames; var __hasOwnProp = Object.prototype.hasOwnProperty; var __export = (target, all
+[L0 37/59] #49 protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 status=ok truncated=False
+[L0 35] marp-team__marpit_src_markdown_directives_apply__vm_l1 response=```javascript var vm_0x225f51 = vm_0x47f8; (function (_0x2431bc, _0x50ac1e) {   var _0x5655db = vm_0x47f8,     _0xbe6229 = _0x2431bc();   while (!![]) {     try {       var _0x31de1f =         -parseInt(_0x5655db(0x275)) / 0x1 * (-parseInt(
+[L0 38/59] #35 marp-team__marpit_src_markdown_directives_apply__vm_l1 status=ok truncated=False
+[L0 48] protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 response=```javascript const {pow, PI, sqrt} = Math; const HALF_PI = PI / 2; const TWO_PI = PI * 2;  function makeInOut(easeIn, easeOut) {     return function(t) {         return t < 0.5 ? easeIn(t * 2) / 2 : easeOut(t * 2 - 1) / 2 + 0.5;     }; }
+[L0 39/59] #48 protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 status=ok truncated=False
+[L0 52] repplus__rep-chrome_js_core_utils_dom__vm_l1 response=```javascript function escapeHtml(str) {     if (typeof str !== 'string') return str;     return str         .replace(/&/g, '&amp;')         .replace(/</g, '&lt;')         .replace(/>/g, '&gt;')         .replace(/"/g, '&quot;')         .rep
+[L0 40/59] #52 repplus__rep-chrome_js_core_utils_dom__vm_l1 status=ok truncated=False
+[L0 50] protectwise__troika_packages_troika-animation_src_Tween__vm_l1 response=```javascript const { pow, PI, sqrt } = Math; const HALF_PI = PI / 2; const TWO_PI = PI * 2;  function makeInOut(easeIn, easeOut) {     return function(t) {         return t < 0.5 ? easeIn(t * 2) / 2 : easeOut(t * 2 - 1) / 2 + 0.5;     }; }
+[L0 41/59] #50 protectwise__troika_packages_troika-animation_src_Tween__vm_l1 status=ok truncated=False
+[L0 44] pchuri__confluence-cli_lib_analytics__vm_l1 response=```javascript const vm_0x3aadc1 = vm_0x4700; (function(_0x2ea453, _0x20fcfe) {     const _0x289e5f = vm_0x4700,         _0x465ab8 = _0x2ea453();     while (!![]) {         try {             const _0x185ccb = parseInt(_0x289e5f(0x214)) / 0x1
+[L0 42/59] #44 pchuri__confluence-cli_lib_analytics__vm_l1 status=ok truncated=False
+[L0 54] ryanlelek__Raneto_app_functions_getFilepath__vm_l1 response=```javascript import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  let globalThisRef = typeof globalThis !== 'undefined' ? globalThis :     typeof glo
+[L0 43/59] #54 ryanlelek__Raneto_app_functions_getFilepath__vm_l1 status=ok truncated=False
+[L0 55] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 response=```javascript import validator from 'validator'; import path from 'node:path'; import fs from 'fs-extra'; import sanitizeFilename from 'sanitize-filename';  const invalidChars = '&\'" /><';  function sanitizer(input) {   if (typeof input !=
+[L0 44/59] #55 ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 status=ok truncated=False
+[L0 57] sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 response='use strict';  const inherits = require('inherits'); const EventEmitter = require('events').EventEmitter; const EventSourceDriver = require('eventsource');  function debug() {} if (process.env.NODE_ENV !== 'production') {   globalThis.debug
+[L0 45/59] #57 sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 status=ok truncated=False
+[L0 59] sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 response='use strict';  var inherits = require('inherits'); var EventEmitter = require('events').EventEmitter;  function XhrReceiver(url, AjaxObject) {   EventEmitter.call(this);   this.url = url;   this.AjaxObject = AjaxObject;   this._chunkHandler
+[L0 46/59] #59 sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 status=ok truncated=False
+[L0 60] sockjs__sockjs-client_lib_utils_event__vm_l1 response='use strict';  (function() {   var globalContext = typeof globalThis !== 'undefined' ? globalThis : typeof global !== 'undefined' ? global : typeof self !== 'undefined' ? self : typeof window !== 'undefined' ? window : void 0;   var vmConte
+[L0 47/59] #60 sockjs__sockjs-client_lib_utils_event__vm_l1 status=ok truncated=False
+[L0 45] pompelmi__pompelmi_packages_sveltekit_index__vm_l1 response='use strict';  const vm_0x1f899a = vm_0x12cf;  (function(_0x4a0a13, _0x34f982) {     const _0x26d193 = vm_0x12cf;     const _0x36d327 = _0x4a0a13();     while (!![]) {         try {             const _0x2f6551 = parseInt(_0x26d193(0x115)) /
+[L0 48/59] #45 pompelmi__pompelmi_packages_sveltekit_index__vm_l1 status=ok truncated=False
+[L0 63] websockets__ws_lib_buffer-util__vm_l1 response='use strict';  const EMPTY_BUFFER = Buffer.alloc(0); const FastBuffer = Buffer[Symbol.species];  function concat(list, totalLength) {   if (list.length === 0) return EMPTY_BUFFER;   if (list.length === 1) return list[0];      const target =
+[L0 49/59] #63 websockets__ws_lib_buffer-util__vm_l1 status=ok truncated=False
+[L0 51] repplus__rep-chrome_js_core_state_index__vm_l1 response=```javascript const vm_0x369931 = vm_0x33bc; (function (_0x13193d, _0x124b58) {   const _0x5211e8 = vm_0x33bc, _0x47a425 = _0x13193d();   while (!![]) {     try {       const _0xac5167 = parseInt(_0x5211e8(0x1d4)) / 0x1 * (parseInt(_0x5211e
+[L0 50/59] #51 repplus__rep-chrome_js_core_state_index__vm_l1 status=ok truncated=False
+[L0 53] repplus__rep-chrome_js_core_utils_misc__vm_l1 response=```javascript const vm_0x61ad3d = vm_0xe6d3; (function(_0x9928dd, _0x41609) {     const _0x34e28 = vm_0xe6d3,         _0x12eecf = _0x9928dd();     while (!![]) {         try {             const _0x2052b2 = parseInt(_0x34e28(0x142)) / 0x1 *
+[L0 51/59] #53 repplus__rep-chrome_js_core_utils_misc__vm_l1 status=ok truncated=False
+[L0 65] websockets__ws_lib_permessage-deflate__vm_l1 response='use strict';  const zlib = require('zlib'); const bufferUtil = require('./buffer-util'); const Limiter = require('./limiter'); const { kStatusCode } = require('./constants');  const FastBuffer = Buffer[Symbol.species]; const TRAILER = Buff
+[L0 52/59] #65 websockets__ws_lib_permessage-deflate__vm_l1 status=ok truncated=False
+[L0 58] sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 response='use strict';  let globalThis = typeof globalThis !== 'undefined' ? globalThis : typeof self !== 'undefined' ? self : typeof global !== 'undefined' ? global : typeof window !== 'undefined' ? window : void 0;  let vm_0x32ef2c_a00b23 = global
+[L0 53/59] #58 sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 status=ok truncated=False
+[L0 67] websockets__ws_lib_stream__vm_l1 response=```javascript 'use strict';  const { Duplex } = require('stream');  function emitClose() {   'use strict';   return vm_0x5626d2_4f99c3(arguments, 0xb, new.target, this, undefined, typeof emitClose !== 'undefined' ? emitClose : undefined, 0x
+[L0 54/59] #67 websockets__ws_lib_stream__vm_l1 status=ok truncated=False
+[L0 69] websockets__ws_lib_validation__vm_l1 response='use strict';  const tokenChars = [   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0,   1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0,   0,
+[L0 55/59] #69 websockets__ws_lib_validation__vm_l1 status=ok truncated=False
+[L0 68] websockets__ws_lib_subprotocol__vm_l1 response='use strict';  const tokenChars = [   0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,   0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0, 1, 1,   1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 1,
+[L0 56/59] #68 websockets__ws_lib_subprotocol__vm_l1 status=ok truncated=False
+[L0 66] websockets__ws_lib_sender__vm_l1 response='use strict';  const { Duplex } = require('stream'); const { randomFillSync } = require('crypto'); const { types: { isUint8Array } } = require('util');  const EMPTY_BUFFER = Buffer.alloc(0); const kWebSocket = Symbol('kWebSocket'); const NO
+[L0 57/59] #66 websockets__ws_lib_sender__vm_l1 status=ok truncated=False
+[L0 61] sonnyp__aria2_js_src_Aria2__vm_l1 response=const vm_0x574a3b = vm_0x5bce; (function (_0x4a6cbc, _0x1f1e04) {   const _0x44889e = vm_0x5bce, _0x2883c1 = _0x4a6cbc();   while (!![]) {     try {       const _0x461a66 = parseInt(_0x44889e(0x259)) / 0x1 * (parseInt(_0x44889e(0x26e)) / 0x
+[L0 58/59] #61 sonnyp__aria2_js_src_Aria2__vm_l1 status=ok truncated=False
+[L0 64] websockets__ws_lib_extension__vm_l1 response='use strict';  const vm_0x4fbdd5 = vm_0x2f2a;  (function(_0x3f89e5, _0x2faac5) {     const _0x163a01 = vm_0x2f2a;     const _0x326094 = _0x3f89e5();     while (!![]) {         try {             const _0x632f96 = -parseInt(_0x163a01(0x128))
+[L0 59/59] #64 websockets__ws_lib_extension__vm_l1 status=ok truncated=False
+L0 complete: wrote 59 prediction(s) to /work/benchmark/results/L0_kimi_vm/predictions.jsonl
+=== L0 Kimi VM done exit:0 2026-09-18T07:47:48+00:00 ===
+=== L0 Kimi-K2.5 VM retry truncated collectors_index 2026-09-18T07:48:11+00:00 ===
+L0: 69 builds, 1 pending, workers=1, provider=sophnet, model=Kimi-K2.5, dry_run=False
+[L0 12] agent-sh__agentsys_lib_collectors_index__vm_l1 response='use strict';  const vm_0x2a6e56 = vm_0x56b7; (function(_0x4be786, _0x367028) {     const _0x52d219 = vm_0x56b7,         _0xf6fbe1 = _0x4be786();     while (!![]) {         try {             const _0x5393b4 = -parseInt(_0x52d219(0x22e)) / 0
+[L0 1/1] #12 agent-sh__agentsys_lib_collectors_index__vm_l1 status=ok truncated=True
+L0 complete: wrote 1 prediction(s) to /work/benchmark/results/L0_kimi_vm/predictions.jsonl
+=== L0 Kimi VM truncated retry done exit:0 2026-09-18T07:53:30+00:00 ===

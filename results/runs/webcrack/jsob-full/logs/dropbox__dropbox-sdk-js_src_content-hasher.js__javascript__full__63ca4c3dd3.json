@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3",
+  "sample_id": "adb-028",
+  "candidate_path": "outputs/dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3.cjs",
+  "candidate_sha256": "3345663b0baa1c312ddf8bcf44974a9806c29c861d11659b822a5619d1067071",
+  "subject_id": "dropbox__dropbox-sdk-js::src/content-hasher.js",
+  "build_id": "dropbox__dropbox-sdk-js_src_content-hasher.js__javascript__full__63ca4c3dd3",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 2.1659,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 31544,
+    "output_chars": 4075,
+    "milliseconds": 1970.864,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

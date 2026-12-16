@@ -7,3 +7,4 @@
 *.py text eol=lf
 *.sh text eol=lf
 *.lock text eol=lf
+results/**/logs/*.log text eol=lf

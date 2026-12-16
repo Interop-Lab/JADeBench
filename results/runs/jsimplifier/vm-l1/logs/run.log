@@ -1,0 +1,115 @@
+jsimplifier: 103 builds in corpus, 6 skipped, 0 already done, 103 to run
+output: /work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre
+[1/103] 0xranx__OpenContext_src_core_config__vm_l1 ok
+[2/103] 0xranx__OpenContext_src_core_store-native__vm_l1 ok
+[3/103] 0xranx__OpenContext_src_core_search_native-adapter__vm_l1 ok
+[4/103] CrazyTim__spin-wheel_src_util__vm_l1 ok
+[5/103] Midtrans__midtrans-nodejs-client_lib_apiConfig__vm_l1 ok
+[6/103] Midtrans__midtrans-nodejs-client_lib_httpClient__vm_l1 ok
+[7/103] agent-sh__agentsys_lib_adapter-transforms__vm_l1 ok
+[8/103] agent-sh__agentsys_lib_collectors_github__vm_l1 ok
+[9/103] agent-sh__agentsys_lib_discovery_index__vm_l1 ok
+[10/103] CrazyTim__spin-wheel_src_item__vm_l1 ok
+[11/103] CrazyTim__spin-wheel_src_wheel__vm_l1 ok
+[12/103] agent-sh__agentsys_lib_enhance_agent-analyzer__vm_l1 ok
+[13/103] depjs__dep_lib_install_installer_bin__vm_l1 ok
+[14/103] agent-sh__agentsys_lib_enhance_auto-suppression.js__vm_l1__a753b272fa ok
+[15/103] depjs__dep_lib_lock_locker__vm_l1 ok
+[16/103] depjs__dep_lib_run__vm_l1 ok
+[17/103] depjs__dep_lib_utils_cmd-shim__vm_l1 ok
+[18/103] depjs__dep_lib_utils_lifecycle__vm_l1 ok
+[19/103] dropbox__dropbox-sdk-js_src_content-hasher__vm_l1 ok
+[20/103] errsole__errsole_js_lib_main_logs_index__vm_l1 ok
+[21/103] eslint__markdown_src_language_markdown-language__vm_l1 ok
+[22/103] eslint__markdown_src_language_markdown-source-code.js__vm_l1__50f95c02c4 ok
+[23/103] jatinkrmalik__LLMFeeder_extension_token-counter.js__vm_l1__8df4a83450 ok
+[24/103] jonschlinkert__gray-matter_index__vm_l1 ok
+[25/103] klis87__redux-requests_packages_redux-requests_src_reducers_cache-reducer.js__vm_l1__c193f2d8e7 ok
+[26/103] marp-team__marpit_src_helpers_inline_style__vm_l1 ok
+[27/103] marp-team__marpit_src_markdown_comment__vm_l1 ok
+[28/103] marp-team__marpit_src_markdown_directives_apply__vm_l1 ok
+[29/103] marp-team__marpit_src_markdown_directives_parse__vm_l1 ok
+[30/103] marp-team__marpit_src_markdown_directives_yaml__vm_l1 ok
+[31/103] marp-team__marpit_src_markdown_header_and_footer__vm_l1 ok
+[32/103] marp-team__marpit_src_markdown_heading_divider.js__vm_l1__468c33e3d8 ok
+[33/103] marp-team__marpit_src_markdown_slide__vm_l1 ok
+[34/103] agent-sh__agentsys_lib_collectors_index__vm_l1 ok
+[35/103] octokatherine__readme_so_components_RawPreview__vm_l1 ok
+[36/103] agent-sh__agentsys_lib_drift-detect_collectors__vm_l1 ok
+[37/103] pompelmi__pompelmi_packages_sveltekit_index__vm_l1 ok
+[38/103] pompelmi__pompelmi_packages_testing_index.js__vm_l1__8af060f4dd ok
+[39/103] posthtml__posthtml_lib_index__vm_l1 ok
+[40/103] pchuri__confluence-cli_lib_analytics__vm_l1 ok
+[41/103] protectwise__troika_packages_troika-animation_src_MultiTween__vm_l1 ok
+[42/103] protectwise__troika_packages_troika-animation_src_SpringTween__vm_l1 ok
+[43/103] protectwise__troika_packages_troika-animation_src_Tween__vm_l1 ok
+[44/103] repplus__rep-chrome_js_core_utils_dom__vm_l1 ok
+[45/103] iuccio__csvToJson_src_util_fileUtils__vm_l1 ok
+[46/103] repplus__rep-chrome_js_core_state_index__vm_l1 ok
+[47/103] ryanlelek__Raneto_app_functions_getFilepath__vm_l1 ok
+[48/103] ryanlelek__Raneto_app_routes_categoryCreate_route__vm_l1 ok
+[49/103] seppevs__migrate-mongo_lib_env_config.js__vm_l1__0685e04e15 ok
+[50/103] sockjs__sockjs-client_lib_transport_receiver_eventsource__vm_l1 ok
+[51/103] repplus__rep-chrome_js_core_utils_misc__vm_l1 ok
+[52/103] sockjs__sockjs-client_lib_transport_receiver_xhr__vm_l1 ok
+[53/103] sonnyp__aria2_js_src_Aria2__vm_l1 ok
+[54/103] sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c ok
+[55/103] websockets__ws_lib_buffer-util__vm_l1 ok
+[56/103] sockjs__sockjs-client_lib_transport_receiver_jsonp__vm_l1 ok
+[57/103] websockets__ws_lib_extension__vm_l1 ok
+[58/103] websockets__ws_lib_sender__vm_l1 ok
+[59/103] websockets__ws_lib_subprotocol__vm_l1 ok
+[60/103] websockets__ws_lib_validation__vm_l1 ok
+[61/103] mtth__avsc_lib_utils__vm_l1 ok
+[62/103] adobe__jsonschema2md_lib_markdownBuilder.js__vm_l1__a25fe199ed ok
+[63/103] websockets__ws_lib_permessage-deflate__vm_l1 ok
+[64/103] websockets__ws_lib_stream__vm_l1 ok
+[65/103] cli-table__cli-table3_src_cell.js__vm_l1__fd2c77f986 ok
+[66/103] cli-table__cli-table3_src_table.js__vm_l1__a166226d13 ok
+[67/103] cli-table__cli-table3_src_utils.js__vm_l1__462d62946d ok
+[68/103] LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5 ok
+[69/103] doyensec__electronegativity_src_locales_i18n.js__vm_l1__ccd3a2d1f9 ok
+[70/103] agent-sh__agentsys_bin_dev-cli.js__vm_l1__e4b945051f ok
+[71/103] dropbox__dropbox-sdk-js_src_response.js__vm_l1__9f9ae3524e ok
+[72/103] errsole__errsole.js_lib_main_server_controllers_appController.js__vm_l1__220676b26b ok
+[73/103] errsole__errsole.js_lib_main_server_controllers_logController.js__vm_l1__7163652447 ok
+[74/103] errsole__errsole.js_lib_main_server_controllers_userController.js__vm_l1__4330ba9214 ok
+[75/103] dropbox__dropbox-sdk-js_src_filedownload.js__vm_l1__cdd6aafcdc ok
+[76/103] errsole__errsole.js_lib_main_server_middleware_auth.js__vm_l1__cae77d333e ok
+[77/103] errsole__errsole.js_lib_main_server_utils_alerts.js__vm_l1__ca531e5292 ok
+[78/103] gulpjs__liftoff_index.js__vm_l1__19e16af93f ok
+[79/103] gulpjs__liftoff_lib_find_config.js__vm_l1__4e74efb3c2 ok
+[80/103] confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2 ok
+[81/103] agent-sh__agentsys_lib_collectors_docs-patterns.js__vm_l1__2e219c7aff ok
+[82/103] metalsmith__metalsmith_lib_debug.js__vm_l1__2a80f56476 ok
+[83/103] mtth__avsc_lib_specs.js__vm_l1__1cc045c05d ok
+[84/103] octokatherine__readme.so_components_DownloadModal.js__vm_l1__a5899cb8b4 ok
+[85/103] octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de ok
+[86/103] octokatherine__readme.so_components_Nav.js__vm_l1__ba6436a54c ok
+[87/103] octokatherine__readme.so_components_SectionsColumn.js__vm_l1__5a13ee4494 ok
+[88/103] octokatherine__readme.so_components_SortableItem.js__vm_l1__be3cf3c983 ok
+[89/103] octokatherine__readme.so_components_Tabs.js__vm_l1__8663e45b00 ok
+[90/103] iuccio__csvToJson_index.js__vm_l1__6296ffa97c ok
+[91/103] iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7 ok
+[92/103] pompelmi__pompelmi_src_BufferScanner.js__vm_l1__0ffb3b05ad ok
+[93/103] ryanlelek__Raneto_app_core_contents.js__vm_l1__123f42bdbf ok
+[94/103] repplus__rep-chrome_js_features_extractors_secrets.js__vm_l1__d311ed5504 ok
+[95/103] ryanlelek__Raneto_app_core_page.js__vm_l1__ae4f034c3a ok
+[96/103] ryanlelek__Raneto_app_core_search.js__vm_l1__90f3992a6c ok
+[97/103] ryanlelek__Raneto_app_functions_contentProcessors.js__vm_l1__46952d2862 ok
+[98/103] seppevs__migrate-mongo_lib_actions_create.js__vm_l1__28344d5e00 ok
+[99/103] seppevs__migrate-mongo_lib_actions_up.js__vm_l1__380ea58a84 ok
+[100/103] spite__ccapture.js_src_createMotionBlur.js__vm_l1__93a3f04177 ok
+[101/103] mapbox__pbf_index.js__vm_l1__9f8e995e7e ok
+[102/103] pchuri__confluence-cli_lib_macro-converter.js__vm_l1__31380d675c ok
+[103/103] websockets__ws_lib_receiver.js__vm_l1__3fecddecf9 ok
+finished: 103 ok, 0 failed
+
+
+===== merged from experiments/jsimplifier_runs/vm =====
+
+jsimplifier: 2 builds in corpus, 0 skipped, 0 already done, 2 to run
+output: /work/benchmark/jsimp_2_results/vm
+[1/2] ferrislucas__promptr_src_services_ConfigService.js__vm_l1__247253d471 ok
+[2/2] LesterLyu__fast-formula-parser_formulas_error.js__vm_l1__34cab29f89 ok
+finished: 2 ok, 0 failed

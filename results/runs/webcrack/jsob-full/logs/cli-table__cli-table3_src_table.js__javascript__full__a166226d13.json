@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.cli-table__cli-table3_src_table.js__javascript__full__a166226d13",
+  "sample_id": "adb-020",
+  "candidate_path": "outputs/cli-table__cli-table3_src_table.js__javascript__full__a166226d13.cjs",
+  "candidate_sha256": "3d6c12d903083a1c9597b53dc4d0704d277a457f32030c926c63f6d758912dbf",
+  "subject_id": "cli-table__cli-table3::src/table.js",
+  "build_id": "cli-table__cli-table3_src_table.js__javascript__full__a166226d13",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 6.2367,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 336778,
+    "output_chars": 37644,
+    "milliseconds": 6071.005,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5",
+  "sample_id": "adb-008",
+  "candidate_path": "outputs/LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5.cjs",
+  "candidate_sha256": "56fb7691b9f51b3dfb174c662faa9d67dfd22c8e66c41dadae41e2fc2a2562ce",
+  "subject_id": "LesterLyu__fast-formula-parser::grammar/dependency/hooks.js",
+  "build_id": "LesterLyu__fast-formula-parser_grammar_dependency_hooks.js__vm_l1__0abf1879d5",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 15.8145,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 311001,
+    "output_chars": 438511,
+    "milliseconds": 15013.901,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.mtth__avsc_lib_utils.js__vm_l1__f434520cfa",
+  "sample_id": "adb-052",
+  "candidate_path": "outputs/mtth__avsc_lib_utils.js__vm_l1__f434520cfa.cjs",
+  "candidate_sha256": "60de1ab850ea2ddfc342f8130a197370942d858b39ebab0d48c5507363a70a38",
+  "subject_id": "mtth__avsc::lib/utils.js",
+  "build_id": "mtth__avsc_lib_utils.js__vm_l1__f434520cfa",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 13.5277,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 281972,
+    "output_chars": 410959,
+    "milliseconds": 12939.024,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

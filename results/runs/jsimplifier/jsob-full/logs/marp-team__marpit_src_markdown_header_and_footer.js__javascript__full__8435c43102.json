@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102",
+  "sample_id": "adb-047",
+  "candidate_path": "outputs/marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102.cjs",
+  "candidate_sha256": "d0a49427991a6fa32163ac52ceba4b33257efbc1b687c6d5c0b812eded4be756",
+  "subject_id": "marp-team__marpit::src/markdown/header_and_footer.js",
+  "build_id": "marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 12.5908,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102.cjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nSaved original input code\nDone! You can find your unminified code in /work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102/deobfuscated_marp-team__marpit_src_markdown_header_and_footer.js__javascript__full__8435c43102.cjs\n",
+  "stderr_tail": "webcrack processing error: Script execution timed out.\n"
+}

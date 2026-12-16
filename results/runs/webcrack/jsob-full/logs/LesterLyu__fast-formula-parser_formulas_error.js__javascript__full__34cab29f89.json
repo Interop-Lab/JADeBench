@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89",
+  "sample_id": "adb-007",
+  "candidate_path": "outputs/LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89.cjs",
+  "candidate_sha256": "ba80662663b56564f99a5ca508061d8cdebca553253e97e4630212e7fa64c655",
+  "subject_id": "LesterLyu__fast-formula-parser::formulas/error.js",
+  "build_id": "LesterLyu__fast-formula-parser_formulas_error.js__javascript__full__34cab29f89",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 6.655,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 150310,
+    "output_chars": 18832,
+    "milliseconds": 6419.984,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

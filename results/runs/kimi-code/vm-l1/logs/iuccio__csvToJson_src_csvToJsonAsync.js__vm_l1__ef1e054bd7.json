@@ -1,0 +1,43 @@
+{
+  "prediction_id": "openai/gpt-5.6-sol@kimi_code_vm.iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7",
+  "sample_id": "adb-036",
+  "candidate_path": "outputs/iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7.js",
+  "candidate_sha256": "4a9c058c8be59d90d7930bc61d9c9e1aa73ae4672e9701c5a3881e92ba1dc05f",
+  "subject_id": "iuccio__csvToJson::src/csvToJsonAsync.js",
+  "build_id": "iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7",
+  "system": "openai/gpt-5.6-sol@kimi_code_vm",
+  "level": "kimi_code",
+  "model": "openai/gpt-5.6-sol",
+  "status": "under_deobfuscated",
+  "source_chars": 286373,
+  "prompt_sha256": "59fedf38fb658bea4f4b4fa41919b428fe247645351d1f63951d684c6fe14638",
+  "prompt": "Deobfuscate `subject.cjs` and write the recovered JavaScript to `answer.js`.\n\n`answer.js` is for a programmer who will read and change it. When you\nfinish, the file should be ordinary source: names that say what a value\nis for, control flow a person can follow, and formatting you would accept\nin a code review. A maintainer should not need a decoder, a string table,\nor an interpreter to understand it. Keep runtime behavior, the module\nsystem, and public exports. Resolve string encodings, aliases, dispatch\ntables, flattened control flow, injected dead code, and misleading\nidentifiers when the source supports it. Do not invent APIs that are not\nin the input.\n\n`answer.js` already contains a syntax-valid, behavior-preserving safety draft\n(often a copy of the obfuscated input). That draft is only a crash cushion:\nit is NOT an acceptable final answer. Leaving `answer.js` nearly identical to\n`subject.cjs`, or only adding comments/headers on top of the obfuscated body, is a\nfailed task. You must replace the body with recovered code as soon as the\nstring table is decoded. Do not end the session with \"WIP\", \"initiated\", or\n\"ready for the next iteration\" while the body is still obfuscated.\n\nNever delete `answer.js` or replace it with empty/incomplete syntax-invalid\ncode. Improve it early; keep each promoted version `node --check` clean. The\nharness periodically saves syntax-valid versions and will reject finals that\nare still near-copies of the input. Write a short `CHECKPOINT.md` with what is\ndecoded, what remains, and the next concrete action so a later run can\ncontinue. If decoder/helper files are already present, they came from a prior\nrun: inspect and reuse them. `CHECKPOINT.md` is mid-run notes, not a substitute\nfor a recovered `answer.js`.\n\nRecover only from `subject.cjs` in this workspace. Do not search the web,\nGitHub, npm, or any upstream repository. Looking up the original project\nand copying it is a failed task.\n\n`subject.cjs` is in this workspace and is the full obfuscated program (often\none long minified line). The file is on disk; you have it. Do not dump the\nentire one-liner into the next model request. Use bash/Node against the file\ninstead. Scripts see the whole program. Keep stdout small: write decoded\nstrings to a file and echo a count plus a few samples. Do not print the\nraw file, the string table, or an extracted function. For example\n`wc -c subject.cjs`, `head -c 4000 subject.cjs`, then a short decoder script that\nwrites `decoded.json`. Do not wrap `subject.cjs` into another file and then\nexecute that copy.\nThe program contains anti-debug and infinite-loop traps. Extract a\ndecoder first; do not run the full file as the first attempt. Do not\n`import` or execute `subject.cjs`, and do not import a decoder that loads\nthe full file. Write `_decode.mjs` and run `node _decode.mjs` instead.\nWrite `decoded.json`. Executing `subject.cjs` can hang; do not retry that.\nDecoder and rewrite scripts are not the trap. On those shell calls set\n`timeout_ms` to 120000. Do not wrap them in `timeout 2s` or\n`timeout 5s`. If a script is still making progress, let it finish. A\ntimeout means change the script, not abandon the file.\n\nSkip `package.json`, `sandbox.json`, and `AGENTS.md`. Do not write\noutside this directory. Do not run `find /` or search the rest of the\nmachine. After the string table is decoded (`decoded.json` or\n`_decoded_stage1.mjs`), rewrite `answer.js` and keep going in this same\nsession until the file reads as maintained source. Inlining strings is\nonly a step. Stop when you would hand the file to another programmer\nwithout an apology: the decoder and string table are gone, control flow\nis ordinary, and the names are ones a person chose. `node --check` and a\nshorter file do not make an unreadable program done. A long file needs\nthe same kind of result as a short one. Do not keep editing the decoder\nor polishing CHECKPOINT.md instead. A summary with no recovered\n`answer.js` is a failed task.\n",
+  "answer_source": "under_deobfuscated",
+  "syntax_ok": true,
+  "syntax_detail": "",
+  "error": "error: failed to run prompt: provider.connection_error: Connection error.",
+  "metadata": {
+    "returncode": 1,
+    "error": "error: failed to run prompt: provider.connection_error: Connection error.",
+    "passes": 2,
+    "usage_source": "kimi_session",
+    "last_text": "",
+    "hung_after_final": false,
+    "hung_after_final_phase": null,
+    "idle_after_final_seconds": 45.0,
+    "stdout_length": 1834,
+    "stderr_length": 219,
+    "stdout_tail": "{\"role\":\"meta\",\"type\":\"system.version\",\"version\":\"0.42.0\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":1,\"next_attempt\":2,\"max_attempts\":10,\"delay_ms\":574.3884616130953,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":2,\"next_attempt\":3,\"max_attempts\":10,\"delay_ms\":1055.9218643354652,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":3,\"next_attempt\":4,\"max_attempts\":10,\"delay_ms\":2379.28933814169,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":4,\"next_attempt\":5,\"max_attempts\":10,\"delay_ms\":4126.04374788471,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":5,\"next_attempt\":6,\"max_attempts\":10,\"delay_ms\":8497.870321196546,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":6,\"next_attempt\":7,\"max_attempts\":10,\"delay_ms\":17870.007191354776,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":7,\"next_attempt\":8,\"max_attempts\":10,\"delay_ms\":34705.52187564899,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":8,\"next_attempt\":9,\"max_attempts\":10,\"delay_ms\":38709.933323043806,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n{\"role\":\"meta\",\"type\":\"turn.step.retrying\",\"failed_attempt\":9,\"next_attempt\":10,\"max_attempts\":10,\"delay_ms\":35593.32794834288,\"error_name\":\"APIConnectionError\",\"error_message\":\"Connection error.\"}\n",
+    "stderr_tail": "error: failed to run prompt: provider.connection_error: Connection error.\nSee log: /work/benchmark/.cache/adb-kimi-home/runs/iuccio__csvToJson_src_csvToJsonAsync.js__vm_l1__ef1e054bd7/kimi-code-home/logs/kimi-code.log\n",
+    "usage": {
+      "prompt_tokens": 83342,
+      "completion_tokens": 12091,
+      "cache_read_tokens": 1704176,
+      "cache_write_tokens": 0,
+      "total_tokens": 1799609
+    },
+    "stdout_captured_chars": 1834,
+    "stderr_captured_chars": 219,
+    "truncated": false
+  }
+}

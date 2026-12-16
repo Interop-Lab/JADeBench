@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de",
+  "sample_id": "adb-054",
+  "candidate_path": "outputs/octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de.cjs",
+  "candidate_sha256": "26c65638f1209657064a697e1edf7daba05b32ca7a4786454acfb5310f48b7a9",
+  "subject_id": "octokatherine__readme.so::components/EditorColumn.js",
+  "build_id": "octokatherine__readme.so_components_EditorColumn.js__vm_l1__9531cff1de",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 14.5606,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 238394,
+    "output_chars": 366132,
+    "milliseconds": 13997.448,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

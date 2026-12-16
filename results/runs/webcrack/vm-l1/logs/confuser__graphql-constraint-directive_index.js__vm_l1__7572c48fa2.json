@@ -1,0 +1,27 @@
+{
+  "prediction_id": "webcrack@S1.confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2",
+  "sample_id": "adb-022",
+  "candidate_path": "outputs/confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2.cjs",
+  "candidate_sha256": "c2a47fad7dc657d7f695175b85b219468124ccf2d5b0fbd00500192a6b7b2ee7",
+  "subject_id": "confuser__graphql-constraint-directive::index.js",
+  "build_id": "confuser__graphql-constraint-directive_index.js__vm_l1__7572c48fa2",
+  "tool": "webcrack",
+  "version": "2.16.0",
+  "ok": true,
+  "seconds": 15.8646,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "webcrack",
+    "version": "2.16.0",
+    "input_chars": 277225,
+    "output_chars": 405624,
+    "milliseconds": 15206.869,
+    "detail": {
+      "bundle_type": null,
+      "bundle_modules": null
+    }
+  }
+}

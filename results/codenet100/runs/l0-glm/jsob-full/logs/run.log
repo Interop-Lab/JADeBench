@@ -1,0 +1,202 @@
+L0: 100 builds, 100 pending, workers=8, provider=sophnet, model=GLM-5.2, dry_run=False
+[L0 02] jsdeobs_p00310_1__javascript__full response=```javascript var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var [p, m, c] = input.trim().split(' ').map(Number); console.log(p + m + c); ```
+[L0 1/100] #2 jsdeobs_p00310_1__javascript__full status=ok truncated=False
+[L0 03] jsdeobs_p03407_1__javascript__full response=function Main(input) {   var nums = input.split(' ').map(s => parseInt(s));   console.log(nums[0] + nums[1] >= nums[2] ? 'Yes' : 'No'); } Main(require('fs').readFileSync('/dev/stdin', 'utf8').trim());
+[L0 2/100] #3 jsdeobs_p03407_1__javascript__full status=ok truncated=False
+[L0 05] jsdeobs_p03737_1__javascript__full response=Let me analyze this obfuscated JavaScript step by step.  The code uses a string decoder `_0x4126` with base64 + RC4-like decryption. After resolving the string array and decoder calls, I can trace the `Main` function:  - It takes an input s
+[L0 3/100] #5 jsdeobs_p03737_1__javascript__full status=ok truncated=False
+[L0 08] jsdeobs_p03485_1__javascript__full response=const input = require('fs').readFileSync('stdin', 'utf8'); const numbers = input.split(' '); let sum = 0; numbers.forEach(function (n) {   sum += Number(n); }); console.log(Math.round(sum / numbers.length));
+[L0 4/100] #8 jsdeobs_p03485_1__javascript__full status=ok truncated=False
+[L0 10] jsdeobs_p03047_1__javascript__full response=function Main(input) {   var lines = input.trim().split('\n');   var a = lines[0];   var b = lines[1];   var result = a + b - 0;   console.log(result); } Main(require('fs')['readFileSync']('/dev/stdin', 'utf8'));
+[L0 5/100] #10 jsdeobs_p03047_1__javascript__full status=ok truncated=False
+[L0 09] jsdeobs_p03210_1__javascript__full response='use strict'; function Main(input) {   const lines = input.split('\n')[0];   if (lines == 'Hello' || lines == 'World' || lines == 'JavaScript') {     console.log('YES');   } else {     console.log('NO');   } } Main(require('fs').readFileSyn
+[L0 6/100] #9 jsdeobs_p03210_1__javascript__full status=ok truncated=False
+[L0 06] jsdeobs_p02724_1__javascript__full response=```javascript function Main(input) {   var _0x4263ef = {};   _0x4263ef['multiply'] = function(a, b) { return a * b; };   _0x4263ef['divide'] = function(a, b) { return a / b; };   _0x4263ef['divide2'] = function(a, b) { return a / b; };   _0
+[L0 7/100] #6 jsdeobs_p02724_1__javascript__full status=ok truncated=False
+[L0 11] jsdeobs_p03005_1__javascript__full response='use strict'; const main = input => {   input = input.trim().split('\n');   const a = parseInt(input[0].split(' ')[0]);   const b = parseInt(input[1].split(' ')[0]);   console.log(b - a > 0 ? 1 : a - b); }; main(require('fs').readFileSync('
+[L0 8/100] #11 jsdeobs_p03005_1__javascript__full status=ok truncated=False
+[L0 12] jsdeobs_p01899_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); var [n, d] = arr.shift().split(' ').map(Number); var p = arr.shift().split(' ').map(Number); var sum = 0; p.forEach(_0x336dcb => {   sum += Ma
+[L0 9/100] #12 jsdeobs_p01899_1__javascript__full status=ok truncated=False
+[L0 04] jsdeobs_p03155_1__javascript__full response=const fs = require('fs'); const input = fs.readFileSync('/dev/stdin', 'utf8').trim();  function Main(input) {   const nums = input.split('\n').map(Number);   console.log((nums[0] * -1 + nums[1]) * (nums[2] * -1 + nums[3])); }  Main(input);
+[L0 10/100] #4 jsdeobs_p03155_1__javascript__full status=ok truncated=False
+[L0 16] jsdeobs_p03316_1__javascript__full response=const fs = require('fs'); const input = fs.readFileSync('/dev/stdin', 'utf8');  function main(input) {   const chars = input.split('').reverse().join('');   let sum = 0;   for (let i = 0; i < chars.length; i++) {     sum += parseInt(chars[i
+[L0 11/100] #16 jsdeobs_p03316_1__javascript__full status=ok truncated=False
+[L0 07] jsdeobs_p03587_1__javascript__full response='use strict'; const main = input => {   input = input.trim().split('\n');   const firstLine = input[0].split('');   console.log(firstLine.filter(c => c === '1').length); }; main(require('fs').readFileSync('/dev/stdin', 'utf8'));
+[L0 12/100] #7 jsdeobs_p03587_1__javascript__full status=ok truncated=False
+[L0 01] jsdeobs_p00375_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var a = input - 1000; console.log((a - 500) / 60);
+[L0 13/100] #1 jsdeobs_p00375_1__javascript__full status=ok truncated=False
+[L0 17] jsdeobs_p03657_1__javascript__full response='use strict';  function Main(input) {   const lines = input.split('\n');   const parts = lines[0].split(' ');    if (parts[0] % 2 === 0 || parts[1] % 3 === 0 || (parts[2] + parts[3]) % 7 === 0) {     console.log('pass');   } else {     cons
+[L0 14/100] #17 jsdeobs_p03657_1__javascript__full status=ok truncated=False
+[L0 18] jsdeobs_p03610_1__javascript__full response=function Main(input) {   input = input.trim();   input = input.split('\n');   input = input[0];   var result = '';   for (var i = 0; i <= input.length; i++) {     result += input[i];   }   console.log(result); }  Main(require('fs').readFile
+[L0 15/100] #18 jsdeobs_p03610_1__javascript__full status=ok truncated=False
+[L0 15] jsdeobs_p03193_1__javascript__full response=function Main(input) {   var lines = input.split('\n');   var first = lines[0].split(' ').map(Number);   var count = 0;   for (var i = 1; i < lines.length; i++) {     var parts = lines[i].split(' ').map(Number);     if (parts[0] < first[0]
+[L0 16/100] #15 jsdeobs_p03193_1__javascript__full status=ok truncated=False
+[L0 19] jsdeobs_p03720_1__javascript__full response=```javascript 'use strict'; let lines = require('fs').readFileSync('/dev/stdin', 'utf8').split('\n'),     N = +lines[0].split(' ')[0],     ABs = lines.slice(1).map(line => line.split(' ').map(Number)),     res = []; for (let i = 0; i < N; i
+[L0 17/100] #19 jsdeobs_p03720_1__javascript__full status=ok truncated=False
+[L0 13] jsdeobs_p00139_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.replace(/\n$/, '').split('\n'); var n = Arr.length; for (var i = 0; i < n; i++) {   if (/^>'(=+)#\1~$/.test(Arr[i]))     console.log('A');   else {     if (/^>\^(
+[L0 18/100] #13 jsdeobs_p00139_1__javascript__full status=ok truncated=False
+[L0 20] jsdeobs_p04030_1__javascript__full response='use strict';  function Main(input) {   const firstLine = input.split('\n')[0];   const chars = firstLine.split('');   const stack = [];    for (const ch of chars) {     if (ch === 'B') {       stack.pop();     } else {       stack.push(ch)
+[L0 19/100] #20 jsdeobs_p04030_1__javascript__full status=ok truncated=False
+[L0 14] jsdeobs_p02393_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'), cnt, i, j; input = input.split(' '); for (cnt = 0; cnt < 3; cnt++) {   for (i = 0; i < 4; i++) {     input[i] > input[i + 1] && (j = input[i], input[i] = input[i + 1], input[i +
+[L0 20/100] #14 jsdeobs_p02393_1__javascript__full status=ok truncated=False
+[L0 22] jsdeobs_p01117_1__javascript__full response=var input = require('fs')['readFileSync']('/dev/stdin', 'utf8'); var arr = input['trim']()['split']('\n'); while (true) {   var [n, m] = arr['shift']()['split'](' ')['map'](Number);   if (n == 0 && m == 0) break;   var h = [];   for (var i
+[L0 21/100] #22 jsdeobs_p01117_1__javascript__full status=ok truncated=False
+[L0 23] jsdeobs_p03136_1__javascript__full response='use strict';  const main = input => {   input = input.trim().split('\n');   const n = parseInt(input[0].split(' ')[1]);   let arr = input[1].split(' ').map(x => parseInt(x)).sort((a, b) => b - a);   const max = arr.shift();   const sum = a
+[L0 22/100] #23 jsdeobs_p03136_1__javascript__full status=ok truncated=False
+[L0 25] jsdeobs_p03799_1__javascript__full response=function Main(input) {   var parts = input.split(' ');   var a = Number(parts[0]);   var b = Number(parts[1]);   var result = 0;   if (b > a / 2) {     result += Math.floor(a / 2);   } else {     result += b;     a -= result * 2;     result
+[L0 23/100] #25 jsdeobs_p03799_1__javascript__full status=ok truncated=False
+[L0 24] jsdeobs_p02443_1__javascript__full response=const input = require('fs').readFileSync('/dev/stdin', 'utf8'); const arr = input.trim().split('\n'); const n = arr.shift() - 0; const a = arr.shift().split(' ').map(Number); const q = arr.shift() - 0; for (let i = 0; i < q; i++) {   const
+[L0 24/100] #24 jsdeobs_p02443_1__javascript__full status=ok truncated=False
+[L0 21] jsdeobs_p02445_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); var n = arr.shift() - 0; var a = arr.shift().split(' ').map(Number); var q = arr.shift() - 0; for (var i = 0; i < q; i++) {   var [b, e, t] =
+[L0 25/100] #21 jsdeobs_p02445_1__javascript__full status=ok truncated=False
+[L0 26] jsdeobs_p02779_1__javascript__full response='use strict'; function Main(input) {   input = input.trim().split('\n');   const N = Number(input[0].trim());   const A = input[1].trim().split(' ').map(Number);   let result = 'YES';   for (let i = 0; i < N; i++) {     let x = A.slice(i +
+[L0 26/100] #26 jsdeobs_p02779_1__javascript__full status=ok truncated=False
+[L0 31] jsdeobs_p03331_1__javascript__full response=```javascript function main(input) {   var n = parseInt(input, 10);   var digits = n.toString().length;   var divisor = Math.pow(10, digits - 1);   var result = [];   for (var i = 0; i < digits; i++) {     result.push(Math.floor(n / divisor
+[L0 27/100] #31 jsdeobs_p03331_1__javascript__full status=ok truncated=False
+[L0 28] jsdeobs_p02856_1__javascript__full response=function Main(input) {   input = input.trim().split('\n').map(function(line) {     return line.split(' ');   });   let N = parseInt(input[0][0], 10);   let sum = 0;   let sumY = 0;   for (let i = 0; i < N; i++) {     sum += parseInt(input[i
+[L0 28/100] #28 jsdeobs_p02856_1__javascript__full status=ok truncated=False
+[L0 33] jsdeobs_p03778_1__javascript__full response='use strict'; const main = input => {   input = input.split(' ').map(x => parseInt(x));   const a = input[0];   const b = input[1];   const c = input[2];   const d = b + a;   const e = c + a;   let arr = [];   if (b <= c) {     arr = [b, d,
+[L0 29/100] #33 jsdeobs_p03778_1__javascript__full status=ok truncated=False
+[L0 34] jsdeobs_p00275_1__javascript__full response=```javascript var input = require('fs')['readFileSync']('/dev/stdin', 'utf8'); var Arr = input['trim']()['split']('\n'); while (true) {     var N = Arr['shift']() - 0;     if (N == 0) break;     var n = [], p = 0;     for (var i = 0; i < N;
+[L0 30/100] #34 jsdeobs_p00275_1__javascript__full status=ok truncated=False
+[L0 27] jsdeobs_p02607_1__javascript__full response='use strict'; function main(input) {   let nums = input.trim().split('\n')[0].split(' ').map(Number);   let n = nums.length;   let count = 0;   for (let i = 0; i < n; i++) {     if ((i + 1) % 2 === 0) continue;     if (nums[i] % 2 === 1) co
+[L0 31/100] #27 jsdeobs_p02607_1__javascript__full status=ok truncated=False
+[L0 29] jsdeobs_p03387_1__javascript__full response=function Main(input) {   var nums = input.split('\n')[1].split(' ').map(x => parseInt(x, 10)).sort((a, b) => b - a);   var result = 0;    if ((nums[0] - nums[1]) % 3 === 0) {     result += nums[0] - nums[1];     nums[1] += result;     resul
+[L0 32/100] #29 jsdeobs_p03387_1__javascript__full status=ok truncated=False
+[L0 36] jsdeobs_p01267_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.replace(/\n$/, '').split('\n'); while (true) {   var arr = Arr.shift().split(' ').map(Number);   if (arr.join('') == '') break;   var y = Arr.shift().split(' ').m
+[L0 33/100] #36 jsdeobs_p01267_1__javascript__full status=ok truncated=False
+[L0 35] jsdeobs_p00322_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var x = input.trim().split(' ').map(Number); var cnt = 0;  for (var a = 0; a <= 5; a++) {   for (var b = 0; b <= 5; b++) {     for (var c = 0; c <= 5; c++) {       for (var d = 0
+[L0 34/100] #35 jsdeobs_p00322_1__javascript__full status=ok truncated=False
+[L0 32] jsdeobs_p02988_1__javascript__full response='use strict'; const Main = (input) => {   const lines = input.trim().split('\n');   const n = parseInt(lines[0]);   const arr = lines[1].split(' ').map(Number);   let count = 0;   for (let i = 0; i - 1 < n; i++) {     ((arr[i - 1] < arr[i])
+[L0 35/100] #32 jsdeobs_p02988_1__javascript__full status=ok truncated=False
+[L0 37] jsdeobs_p01303_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.replace(/\n$/, '').split('\n'); var N = Arr.shift() - 0; for (var I = 0; I < N; I++) {     var n = Arr.shift() - 0;     var xywh = Arr.shift().split(' ').map(Numb
+[L0 36/100] #37 jsdeobs_p01303_1__javascript__full status=ok truncated=False
+[L0 42] jsdeobs_p02831_1__javascript__full response='use strict'; const Main = input => {   const nums = input.trim().split(' ').map(n => parseInt(n, 10));   let a = nums[0], b = nums[1];   let x = 0, y = 1, prevA = a, prevB = b;   if (a >= b) {     while (b > 0) {       let r = a % b;
+[L0 37/100] #42 jsdeobs_p02831_1__javascript__full status=ok truncated=False
+[L0 40] jsdeobs_p03361_1__javascript__full response=const main = (input) => {   const lines = input.split('\n');   const [N, M] = lines[0].split(' ').map(Number);   const grid = Array(N).fill().map((_, i) =>     lines[i + 1].split('').slice(0, M).map(c => c === '#')   );   const result = gri
+[L0 38/100] #40 jsdeobs_p03361_1__javascript__full status=ok truncated=False
+[L0 38] jsdeobs_p02984_1__javascript__full response='use strict';  const main = input => {   input = input.trim().split('\n');   const n = parseInt(input[0]);   const a = input[1].split(' ').map(x => parseInt(10 * x));   let s = 0;   for (let i = 0; i < n; i++) {     s = a[i] - s;   }   let
+[L0 39/100] #38 jsdeobs_p02984_1__javascript__full status=ok truncated=False
+[L0 45] jsdeobs_p02847_1__javascript__full response=const fs = require('fs'); const input = fs.readFileSync('/dev/stdin', 'utf8').trim();  function Main(input) {   const map = {     'seven': '7',     'six': '6',     'five': '5',     'four': '4',     'three': '3',     'two': '2',     'one': '
+[L0 40/100] #45 jsdeobs_p02847_1__javascript__full status=ok truncated=False
+[L0 44] jsdeobs_p00735_1__javascript__full response=var ms = [], flag = []; for (var i = 0; i < 100000; i++) flag[i] = true; var i = 0; while (true) {     var m = 2 * i - 1, s = 4 * i + 1;     if (m > 99999) break;     i++;     if (flag[m]) ms.push(m);     if (flag[s]) ms.push(s);     var j
+[L0 41/100] #44 jsdeobs_p00735_1__javascript__full status=ok truncated=False
+[L0 41] jsdeobs_p00196_1__javascript__full response=```javascript var input = require('fs')['readFileSync']('/dev/stdin', 'utf8'); var Arr = input['trim']()['split']('\n'); while (true) {     var n = Arr['shift']() - 0;     if (n == 0) break;     var team = [];     for (var i = 0; i < n; i++
+[L0 42/100] #41 jsdeobs_p00196_1__javascript__full status=ok truncated=False
+[L0 39] jsdeobs_p03929_1__javascript__full response=Let me analyze this obfuscated JavaScript code step by step.  The code uses a string array rotation mechanism and multiple decoder functions. Let me trace through the logic:  1. `_0x1051()` returns an array of encoded strings 2. `_0x4d7c` i
+[L0 43/100] #39 jsdeobs_p03929_1__javascript__full status=ok truncated=False
+[L0 46] jsdeobs_p02257_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.trim().split('\n').map(Number); Arr.shift(); Arr.sort(function (a, b) {   return a - b; });  var max = Arr[Arr.length - 1]; var arr = [2]; for (var i = 3; i <= ma
+[L0 44/100] #46 jsdeobs_p02257_1__javascript__full status=ok truncated=False
+[L0 48] jsdeobs_p01093_1__javascript__full response=const input = require('fs').readFileSync('/dev/stdin', 'utf8'); const lines = input.trim().split('\n'); while (line = lines.shift()) {   const numbers = line.split(' ').map(Number);   if (numbers.length > 0) {     const diffList = [];     n
+[L0 45/100] #48 jsdeobs_p01093_1__javascript__full status=ok truncated=False
+[L0 43] jsdeobs_p03334_1__javascript__full response=Main(require('fs').readFileSync('/dev/stdin', 'utf8'));  function Main(input) {   input = input.split(' ').map(s => +s);   var n = input[0], a = calc(input[1]), b = calc(input[2]), results = [], idx = 0;   for (var i = 0; i < n * n; i++) {
+[L0 46/100] #43 jsdeobs_p03334_1__javascript__full status=ok truncated=False
+[L0 50] jsdeobs_p02385_1__javascript__full response=```javascript var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.trim().split('\n'); var diceA = Arr[0].split(' ').map(Number); var diceB = Arr[1].split(' ').map(Number); var NSEW = 'NSEW'.split('');  function mov
+[L0 47/100] #50 jsdeobs_p02385_1__javascript__full status=ok truncated=False
+[L0 47] jsdeobs_p02234_1__javascript__full response=var config = { file: 'input.in', newline: '\n' }; var M = require('fs').readFileSync(config.file, 'utf8').trim().split(config.newline); M = M.map(function (line) {   return line.split(' ').map(Number); }); var n = M[0][0]; var min = {}; for
+[L0 48/100] #47 jsdeobs_p02234_1__javascript__full status=ok truncated=False
+[L0 49] jsdeobs_p03194_1__javascript__full response=function Main(input) {   input = input.split(' ');   var n = parseInt(input[0], 10);   var m = parseInt(input[1], 10);   var factors = [];   var i = 2;   while (i <= n) {     while ((n - i) % i === 0) {       factors.push(i);       n = Math
+[L0 49/100] #49 jsdeobs_p03194_1__javascript__full status=ok truncated=False
+[L0 54] jsdeobs_p03329_1__javascript__full response=function equal(a, b) {   if (a === b) return true;   if (a == null || b == null) return false;   var keysA = Object.keys(a);   var keysB = Object.keys(b);   if (keysA.length != keysB.length) return false;   for (var i = 0; i < keysA.length;
+[L0 50/100] #54 jsdeobs_p03329_1__javascript__full status=ok truncated=False
+[L0 55] jsdeobs_p02838_1__javascript__full response=function Main(input) {   input = input.split('\n');   var n = parseInt(input[0], 10);   var a = input[1].split(' ');   var b = new Array(n);   for (var i = 0; i < n; i++) {     b[i] = parseInt(a[i], 10);     a[i] = Math.abs(a[i]);     a[i]
+[L0 51/100] #55 jsdeobs_p02838_1__javascript__full status=ok truncated=False
+[L0 51] jsdeobs_p01086_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n');  while (true) {   var n = arr.shift() - 1;   if (n == -1) break;   var Arr = arr.splice(0, 1, n);   Arr = Arr.map(function(x) {     return par
+[L0 52/100] #51 jsdeobs_p01086_1__javascript__full status=ok truncated=False
+[L0 58] jsdeobs_p03888_1__javascript__full response=const fs = require('fs');  var input, inputCnt;  function init(data) {   input = data.replace(/\n/g, ' ');   input = input.trim();   inputCnt = 0; }  const out = (msg) => {   console.log(msg); };  const outln = (msg) => {   console.log(msg
+[L0 53/100] #58 jsdeobs_p03888_1__javascript__full status=ok truncated=False
+[L0 56] jsdeobs_p03363_1__javascript__full response='use strict'; const main = (input) => {   const lines = input.trim().split('\n');   const n = parseInt(lines[0], 10);   const a = lines[1].split(' ').map(x => x * 1);   const b = new Array(n).fill(0);   for (let i = 0; i < n; i++) {     b[i
+[L0 54/100] #56 jsdeobs_p03363_1__javascript__full status=ok truncated=False
+[L0 53] jsdeobs_p00222_1__javascript__full response=var p = prime(1000000); var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.trim().split('\n').map(Number); for (var i = 0; i < Arr.length; i++) {   var a = Arr[i];   if (a == 0) break;   var quad = '';   for (var
+[L0 55/100] #53 jsdeobs_p00222_1__javascript__full status=ok truncated=False
+[L0 57] jsdeobs_p00592_1__javascript__full response=function time(s) {   s = s.split('').map(Number);   return s[0] * 600 + s[1] * 60 + s[2] * 10 + s[3]; }  var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n');  while (true) {   var npq = arr.shift
+[L0 56/100] #57 jsdeobs_p00592_1__javascript__full status=ok truncated=False
+[L0 52] jsdeobs_p03201_1__javascript__full response=```javascript 'use strict'; function getPair(str) {   return parseInt(str.split('').map(c => c === '1' ? '0' : '1').join(''), 2); } function main(input) {   const lines = input.split('\n').filter(line => line !== '');   const nums = lines[0
+[L0 57/100] #52 jsdeobs_p03201_1__javascript__full status=ok truncated=False
+[L0 60] jsdeobs_p03840_1__javascript__full response='use strict'; var input = require('fs')['readFileSync']('/dev/stdin', 'utf8'); var cin = input['split'](/ |\n/); var cid = 0;  function next(isStr) {   return isStr ? cin[cid++] : +cin[cid++]; }  function nexts(n, isStr) {   return isStr ?
+[L0 58/100] #60 jsdeobs_p03840_1__javascript__full status=ok truncated=False
+[L0 64] jsdeobs_p03240_1__javascript__full response='use strict'; const main = input => {   const lines = input.split('\n');   const n = parseInt(lines[0]);   let a = [];   let b = [];   let c = [];   lines.slice(1, n + 1).forEach(line => {     let parts = line.split(' ').map(x => parseInt(x
+[L0 59/100] #64 jsdeobs_p03240_1__javascript__full status=ok truncated=False
+[L0 59] jsdeobs_p03078_1__javascript__full response=const main = input => {   const lines = input.trim().split('\n');   const target = parseInt(lines[0].split(' ')[0]);   const N = parseInt(lines[1].split(' ')[0]);   const M = parseInt(lines[2].split(' ')[0]);   const K = parseInt(lines[3].s
+[L0 60/100] #59 jsdeobs_p03078_1__javascript__full status=ok truncated=False
+[L0 61] jsdeobs_p03164_1__javascript__full response=var MAX_VALUE = 1000; var inputRaw = require('fs').readFileSync('/dev/stdin', 'utf8'); var rows = inputRaw.trim().split('\n'); var row1 = rows[0].split(' ').map(Number); var N = row1[0], W = row1[1]; var list = rows.slice(1).map(function (r
+[L0 61/100] #61 jsdeobs_p03164_1__javascript__full status=ok truncated=False
+[L0 30] jsdeobs_p00195_1__javascript__full response=function _0x557b(_0x8fdda3, _0xe8924d) {   _0x8fdda3 = _0x8fdda3 - 0x1fd;   var _0x44d436 = _0x1fbe();   var _0x529381 = _0x44d436[_0x8fdda3];   if (_0x557b['AYVGwe'] === undefined) {     var _0x452b45 = function (_0x3ddf3e) {       var _0x
+[L0 62/100] #30 jsdeobs_p00195_1__javascript__full status=ok truncated=False
+[L0 69] jsdeobs_p02802_1__javascript__full response=Click to see the deobfuscated JavaScript program.
+[L0 63/100] #69 jsdeobs_p02802_1__javascript__full status=ok truncated=False
+[L0 62] jsdeobs_p03006_1__javascript__full response=const input = require('fs').readFileSync('/dev/stdin', 'utf8');  function Main(input) {   input = input.split('\n');   const N = +input[0];   if (N === 1) {     console.log(0);     return;   }   const points = input.slice(1).map(line => lin
+[L0 64/100] #62 jsdeobs_p03006_1__javascript__full status=ok truncated=False
+[L0 65] jsdeobs_p02249_1__javascript__full response=```javascript var _0x546ac5 = {}; _0x546ac5.input = 'input.txt'; _0x546ac5.split = '\n'; config = _0x546ac5; line = require('fs').readFileSync(config.input, 'utf8').split(config.split); line[0] = line[0].split(' ').map(Number); H = line[0][
+[L0 65/100] #65 jsdeobs_p02249_1__javascript__full status=ok truncated=False
+[L0 63] jsdeobs_p03202_1__javascript__full response='use strict';  function main(input) {   const lines = input.split('\n').filter(line => line !== '');   const N = lines[0];   const cards = lines[1].split(' ').map(token => Number(token));    let count = 0;   while (isPermutation(N, cards))
+[L0 66/100] #63 jsdeobs_p03202_1__javascript__full status=ok truncated=False
+[L0 70] jsdeobs_p03643_1__javascript__full response=function Main(input) {   console.log("Hello, " + input); }  Main(require('fs').readFileSync(0, 'utf-8').trim());
+[L0 67/100] #70 jsdeobs_p03643_1__javascript__full status=ok truncated=False
+[L0 71] jsdeobs_p03473_1__javascript__full response=function Main(input) {   input = input.trim();   console.log(42 + (1337 - input.length)); }  Main(require('fs').readFileSync('/dev/stdin', 'utf8'));
+[L0 68/100] #71 jsdeobs_p03473_1__javascript__full status=ok truncated=False
+[L0 73] jsdeobs_p02202_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); var n = arr.length - 1; var v = arr[1].trim().split(' ').map(Number); var sum = 0; for (var i = 0; i < n; i++) {   sum += v[i] - (i + 1); } co
+[L0 69/100] #73 jsdeobs_p02202_1__javascript__full status=ok truncated=False
+[L0 67] jsdeobs_p02862_1__javascript__full response='use strict'; const ncr = (n, r, m) => {   m = m || 1000000007;   const C = Math.min(r, n - r);   const N = Math.max(r, n - r);   const D = Math.abs(N - C);   const numerator = new Array(C + 1);   const denominator = new Array(C + 1);   let
+[L0 70/100] #67 jsdeobs_p02862_1__javascript__full status=ok truncated=False
+[L0 72] jsdeobs_p03369_1__javascript__full response=function main(input) {   var count = 0;   for (var i = 0; i < input.length; i++) {     if (input[i] == 'o') {       count++;     }   }   console.log(100 + count * 1000); }  main(require('fs').readFileSync(0, 'utf8'));
+[L0 71/100] #72 jsdeobs_p03369_1__javascript__full status=ok truncated=False
+[L0 74] jsdeobs_p03631_1__javascript__full response=function Main(input) {   var s = String(input);   if (s[0] == s[s.length - 1]) {     console.log('Yes');   } else {     console.log('No');   } } Main(require('fs')['readFileSync']('/dev/stdin'));
+[L0 72/100] #74 jsdeobs_p03631_1__javascript__full status=ok truncated=False
+[L0 77] jsdeobs_p03206_1__javascript__full response=```javascript 'use strict'; const i = require('fs').readFileSync('22.in', 'utf8'); let r = 'Days '; switch (i) {   case '22':     r = r + 'Monday';     break;   case '23':     r = r + 'Tuesday';     break;   case '24':     r = r + 'Wednesda
+[L0 73/100] #77 jsdeobs_p03206_1__javascript__full status=ok truncated=False
+[L0 76] jsdeobs_p02163_1__javascript__full response=var input = require('fs')['readFileSync']('/dev/stdin', 'utf8'); var arr = input['trim']()['split']('\n'); var n = arr['shift']() - 0; var [a, b] = [0, 1]; arr['forEach'](_0x29c001 => {   var [type, value] = _0x29c001['split'](' ')['map'](N
+[L0 74/100] #76 jsdeobs_p02163_1__javascript__full status=ok truncated=False
+[L0 66] jsdeobs_p00811_1__javascript__full response=```javascript var PRIME = prime(100000); var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); arr.forEach(function(line) {   if (line == '') return true;   var nums = line.split(' ').map(Number);
+[L0 75/100] #66 jsdeobs_p00811_1__javascript__full status=ok truncated=False
+[L0 78] jsdeobs_p01981_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n');  while (true) {   var gymd = arr.shift();   if (gymd == '#') break;   var [g, y, m, d] = gymd.split(' ');   [y, m, d] = [y - 0, m - 0, d - 0];
+[L0 76/100] #78 jsdeobs_p01981_1__javascript__full status=ok truncated=False
+[L0 68] jsdeobs_p03723_1__javascript__full response='use strict'; var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var cin = input.split(/ |\n/); var cid = 0;  function next() {     return +cin[cid++]; }  function nextstr() {     return cin[cid++]; }  function nextbig() {     re
+[L0 77/100] #68 jsdeobs_p03723_1__javascript__full status=ok truncated=False
+[L0 75] jsdeobs_p03325_1__javascript__full response='use strict';  function main(input) {   const lines = input.split('\n')[1].split(' ').map(s => Number(s));   let count = 0;   for (let n of lines) {     while (n % 3 === 0) {       n = n / 3;       count += 1;     }   }   console.log(count)
+[L0 78/100] #75 jsdeobs_p03325_1__javascript__full status=ok truncated=False
+[L0 79] jsdeobs_p02441_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); var n = arr.shift() - 0; var a = arr.shift().split(' ').map(Number); var q = arr.shift() - 0; var s = ''; for (var i = 0; i < q; i++) {   var
+[L0 79/100] #79 jsdeobs_p02441_1__javascript__full status=ok truncated=False
+[L0 80] jsdeobs_p03200_1__javascript__full response='use strict';  function main(input) {   const lines = input.split('\n').filter(line => line !== '');   const firstLine = lines[0];   const result = firstLine     .split('')     .map((char, index) => char === 'W' ? index : -1)     .filter(in
+[L0 80/100] #80 jsdeobs_p03200_1__javascript__full status=ok truncated=False
+[L0 81] jsdeobs_p03545_1__javascript__full response='use strict'; var lines = require('fs').readFileSync(0, 'utf8').split('\n'); var str = lines[0]; var n = str.length - 1; var dfs = (i, j, s) => {   if (i === n) return eval(s + str[n]) ? s + str[n] : '';   var res = dfs(i + 1, j, s + str[i]
+[L0 81/100] #81 jsdeobs_p03545_1__javascript__full status=ok truncated=False
+[L0 85] jsdeobs_p03417_1__javascript__full response=function Main(input) {   input = input.split(' ').map(x => parseInt(x));   var a = input[0];   var b = input[1];   var result = 0;    if (a === 0 && b === 0) {     result = 0;   } else {     if (a === 0 || b === 0) {       result = (a + b)
+[L0 82/100] #85 jsdeobs_p03417_1__javascript__full status=ok truncated=False
+[L0 83] jsdeobs_p03212_1__javascript__full response=function f(n, lo, hi, acc) {   if (lo > hi) return acc;   if (n === 0) return acc + 1;   acc += f(n - 1, lo, hi - 1, 0);   acc += f(n - 1, lo + 1, hi, 0);   acc += f(n - 1, lo, hi - 1, 0);   acc += f(n - 1, lo + 1, hi, 0);   return acc; }
+[L0 83/100] #83 jsdeobs_p03212_1__javascript__full status=ok truncated=False
+[L0 86] jsdeobs_p02708_1__javascript__full response=const main = (input) => {   const offset = (2 ** 3) - 1;   const [a, b] = input.trim().split(' ').map(Number);   let result = 0;   for (let i = b; i <= a - 1; i++) {     const term1 = ((i % 2) * i) + 1;     const term2 = (a - i) / 2;     co
+[L0 84/100] #86 jsdeobs_p02708_1__javascript__full status=ok truncated=False
+[L0 82] jsdeobs_p03381_1__javascript__full response=```javascript function Main(input) {   const lines = input.split('\n');   let N = parseInt(lines[0]);   let A = lines[1].split(' ').map(function(x) {     return parseInt(x);   });   let sorted = A.slice().sort(function(a, b) {     return a
+[L0 85/100] #82 jsdeobs_p03381_1__javascript__full status=ok truncated=False
+[L0 87] jsdeobs_p00140_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var Arr = input.replace(/\n$/, '').split('\n'); var n = Arr.shift() - 1;  for (var i = 0; i < n; i++) {   var arr = Arr[i].split(' ').map(Number);   var s = arr[0];   var g = arr
+[L0 86/100] #87 jsdeobs_p00140_1__javascript__full status=ok truncated=False
+[L0 84] jsdeobs_p01694_1__javascript__full response=var input = require('fs').readFileSync('/dev/stdin', 'utf8'); var arr = input.trim().split('\n'); while (true) {   var n = arr.shift() - 0;   if (n == 0) break;   var ary = arr.shift().split(' ');   var L = 0, R = 0, UD = 0, cnt = 0;   ary.
+[L0 87/100] #84 jsdeobs_p01694_1__javascript__full status=ok truncated=False
+[L0 88] jsdeobs_p00086_1__javascript__full response=```javascript var input = require('fs').readFileSync('/dev/stdin', 'utf8').trim(); var lines = input.split('\n');  while (lines.length > 0) {     var path = [];     var line;     while ((line = lines.shift()) != '') {         var nums = lin
+[L0 88/100] #88 jsdeobs_p00086_1__javascript__full status=ok truncated=False
+[L0 89] jsdeobs_p03273_1__javascript__full response=function main(input) {   const grid = input.trim().split(/\s/);   const rows = parseInt(grid[0]);   const cols = parseInt(grid[1]);   const field = [];    for (let i = 0; i < rows; i++) {     field.push(grid[i + 2]);   }    function check(r
+[L0 89/100] #89 jsdeobs_p03273_1__javascript__full status=ok truncated=False
+[L0 90] jsdeobs_p02788_1__javascript__full response=function main(input) {   var lines = input.trim().split('\n');   var n = parseInt(lines[0].split(' ')[0]) - 1;   var m = parseInt(lines[0].split(' ')[1]) - 1;   var c = parseInt(lines[0].split(' ')[2]) - 1;   var events = [];   for (var i =
+[L0 90/100] #90 jsdeobs_p02788_1__javascript__full status=ok truncated=False
+[L0 91] jsdeobs_p02792_1__javascript__full response='use strict';  const main = (input) => {   const lines = input.trim().split('\n');   const n = parseInt(lines[0]);   const counts = [];   for (let i = 0; i < 100; i++) {     counts.push(new Array(100).fill(0));   }   for (let i = 1; i <= n;
+[L0 91/100] #91 jsdeobs_p02792_1__javascript__full status=ok truncated=False
+[L0 93] jsdeobs_p02660_1__javascript__full response=function Main(input) {   var lines = input.split('\n');   var n = parseInt(lines[0]);   var result = 0;   var seen = new Set();   var current = n;    for (var i = 0; i < Math.sqrt(n); i++) {     var j = i;     for (var k = 0; j < n; k++) {
+[L0 92/100] #93 jsdeobs_p02660_1__javascript__full status=ok truncated=False
+[L0 96] jsdeobs_p03805_1__javascript__full response=function main(input) {   const [N, M] = na();   const adj = Array.from({ length: N + 1 }, () => new Set());    for (let i = 0; i < M; i++) {     const [u, v] = na();     adj[u].add(v);     adj[v].add(u);   }    let count = 0;    function df
+[L0 93/100] #96 jsdeobs_p03805_1__javascript__full status=ok truncated=False
+[L0 92] jsdeobs_p02954_1__javascript__full response=Let me analyze this obfuscated JavaScript step by step.  The code uses a string array `_0x2f67` with a rotation/shuffling mechanism, a base64+RC4 decoder `_0x1a57`, and various alias functions. Let me trace through the logic.  The `Main` fu
+[L0 94/100] #92 jsdeobs_p02954_1__javascript__full status=ok truncated=False
+[L0 95] jsdeobs_p02609_1__javascript__full response=const input = require('fs').readFileSync('/dev/stdin', 'utf8'); (input => {   const lines = input.split('\n');   const N = parseInt(lines[0], 10);   const S = lines[1];   const countOnes = n => {     let count = 0;     do {       if (n & 1)
+[L0 95/100] #95 jsdeobs_p02609_1__javascript__full status=ok truncated=False
+[L0 100] jsdeobs_p03053_1__javascript__full response=```javascript 'use strict'; function main(input) {   input = input.trim().split('\n');   input.shift();   var rows = input.length;   var cols = input[0].length;   var grid = [];   for (var i = 0; i < rows; i++) {     grid.push(input[i].spli
+[L0 96/100] #100 jsdeobs_p03053_1__javascript__full status=ok truncated=False
+[L0 97] jsdeobs_p02616_1__javascript__full response=```javascript console.log((input => {   const [[n, m], arr] = input.trim().split('\n').map(line => line.split(' ').map(x => +x));    let positives = [];   let negatives = [];    for (let i = 0; i < n; i++) {     if (arr[i] < 0) negatives.pu
+[L0 97/100] #97 jsdeobs_p02616_1__javascript__full status=ok truncated=False
+[L0 98] jsdeobs_p02941_1__javascript__full response='use strict'; const arg_str = require('fs').readFileSync('/dev/stdin', 'utf8'); const args_lines = arg_str.split('\n'); const n = args_lines[0]; const a = args_lines[1].split(' ').map(x => parseInt(x)); const b = args_lines[2].split(' ').ma
+[L0 98/100] #98 jsdeobs_p02941_1__javascript__full status=ok truncated=False
+[L0 99] jsdeobs_p03157_1__javascript__full response=console.log((input => {   const [firstLine, ...rest] = input.trim().split('\n');   const [rows, cols] = firstLine.split(' ').map(x => parseInt(x));   const visited = Array.from({ length: rows }, () => Array(cols).fill(false));   const direc
+[L0 99/100] #99 jsdeobs_p03157_1__javascript__full status=ok truncated=False
+[L0 94] jsdeobs_p03130_1__javascript__full response='use strict';  function I(source, formatter) {   this._s = source;   this._c = 0;   this._l = 0;   this._f = formatter || Number; }  I.prototype.a = function () {   var line = this._s.split('\n')[this._l];   if (!line) return;   var parts =
+[L0 100/100] #94 jsdeobs_p03130_1__javascript__full status=ok truncated=False
+L0 complete: wrote 100 prediction(s) to /work/benchmark/results/codenet_results/L0_glm_5.2_sample100/predictions.jsonl

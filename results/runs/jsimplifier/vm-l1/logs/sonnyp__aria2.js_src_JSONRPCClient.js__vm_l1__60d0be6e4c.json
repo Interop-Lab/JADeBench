@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c",
+  "sample_id": "adb-085",
+  "candidate_path": "outputs/sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c.mjs",
+  "candidate_sha256": "7e326520f2f95d6e1896389fd0aa4e569755937826a7510f44e5b181496fe8b4",
+  "subject_id": "sonnyp__aria2.js::src/JSONRPCClient.js",
+  "build_id": "sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 5.2858,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000',\n  skipPreprocessing: true\n}\nProcessing single file: /work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c/input.mjs\nSkipping preprocessing module\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/vm_corpus_l1_passed_skip_pre/scratch/sonnyp__aria2.js_src_JSONRPCClient.js__vm_l1__60d0be6e4c/deobfuscated_input.mjs/deobfuscated.js\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: Cannot transform static property in an anonymous class.\nunminify failed: did not recognize object of type \"PropertyDefinition\"\n"
+}

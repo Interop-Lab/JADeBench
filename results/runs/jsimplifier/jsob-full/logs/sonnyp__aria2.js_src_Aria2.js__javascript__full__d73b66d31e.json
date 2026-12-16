@@ -1,0 +1,16 @@
+{
+  "prediction_id": "jsimplifier.sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e",
+  "sample_id": "adb-084",
+  "candidate_path": "outputs/sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e.mjs",
+  "candidate_sha256": "2f98219841942f71da1fb619e89a53c0030a7eb4bcfc1252a89b91c7c73c5ad6",
+  "subject_id": "sonnyp__aria2.js::src/Aria2.js",
+  "build_id": "sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e",
+  "model": "none",
+  "tool": "jsimplifier",
+  "version": "1.0.0",
+  "ok": true,
+  "seconds": 2.6605,
+  "error": null,
+  "stdout_tail": "Deobfuscation options: {\n  model: 'none',\n  outputDir: '/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e',\n  baseURL: 'https://api.zhizengzeng.com/v1',\n  contextSize: '1000'\n}\nProcessing single file: /work/benchmark/corpus/jsob_corpus_full/sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e.mjs\nExecuting preprocessing module...\nExecuting static analysis module...\nFile does not contain specific elements, skipping AA/JJ decoding.\nExecuting dynamic analysis module...\nExecuting mixed analysis module...\nExecuting LLM renaming module...\nUsing AST transformations only (no AI model)\nStarting webcrack processing (with timeout)...\nwebcrack processing complete, reading output directory...\nFinished reading output directory\nProcessing file 1/1\n/work/benchmark/results/jsimplifier/jsob_corpus_full/scratch/sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e/deobfuscated_sonnyp__aria2.js_src_Aria2.js__javascript__full__d73b66d31e.mjs/deobfuscated.js\n",
+  "stderr_tail": "Static analysis pre-pass failed, continuing: Cannot transform static property in an anonymous class.\nunminify failed: did not recognize object of type \"PropertyDefinition\"\n"
+}

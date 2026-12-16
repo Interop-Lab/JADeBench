@@ -1,0 +1,29 @@
+{
+  "prediction_id": "synchrony@S1.agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd",
+  "sample_id": "adb-016",
+  "candidate_path": "outputs/agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd.cjs",
+  "candidate_sha256": "1737a2e88ffffe68b778b429bb3e210f6e6da5dedfd3fb560b26c8cb5ac2595a",
+  "subject_id": "agent-sh__agentsys::lib/drift-detect/collectors.js",
+  "build_id": "agent-sh__agentsys_lib_drift-detect_collectors.js__javascript__full__1f3eb9efdd",
+  "tool": "synchrony",
+  "version": "2.4.6",
+  "ok": true,
+  "seconds": 80.3398,
+  "error": null,
+  "stdout_tail": "",
+  "stderr_tail": "",
+  "adapter_metadata": {
+    "ok": true,
+    "tool": "synchrony",
+    "version": "2.4.6",
+    "input_chars": 1161397,
+    "output_chars": 1028048,
+    "milliseconds": 80034.305,
+    "detail": {
+      "stdout": "f0a.js = ArrayExpression\n_0x505f0a.go = ArrayExpression\n_0x2e83d5._0x52358a = CallExpression\n_0x3af2e2._0x3541a7 = CallExpression\nFound control flow node id = _0x8c6383 #fn = 1 #lit = 0\nFound control flow node id = _0x33b2cf #fn = 0 #lit = 0\nFound control flow node id = _0x37cbc6 #fn = 0 #lit = 0\nFound control flow node id = _0x38edaa #fn = 0 #lit = 0\nFound control flow node id = _0x3b98cb #fn = 0 #lit = 0\nFound control flow node id = _0x1cd6d0 #fn = 0 #lit = 0\nFound control flow node id = _0x5f530c #fn = 0 #lit = 0\nFound control flow node id = _0x2f77fd #fn = 0 #lit = 0\nFound control flow node id = _0x53c531 #fn = 0 #lit = 0\nFound control flow node id = _0x24d6c7 #fn = 0 #lit = 0\nFound control flow node id = _0x5bdc7c #fn = 0 #lit = 0\nFound control flow node id = _0x4aa791 #fn = 0 #lit = 0\nFound control flow node id = _0xf11af4 #fn = 0 #lit = 0\nFound control flow node id = _0xe821c8 #fn = 0 #lit = 0\nFound control flow node id = _0x500b74 #fn = 0 #lit = 0\nFound control flow node id = _0x145647 #fn = 0 #lit = 0\nFound control flow node id = _0x16dd0a #fn = 0 #lit = 0\nFound control flow node id = _0x110ad7 #fn = 0 #lit = 0\nFound control flow node id = _0x53c49e #fn = 0 #lit = 0\nFound control flow node id = _0x13231d #fn = 0 #lit = 0\nFound control flow node id = _0x64f1bf #fn = 0 #lit = 0\nFound control flow node id = _0x5aa969 #fn = 0 #lit = 0\nFound control flow node id = _0x31aac6 #fn = 1 #lit = 0\nFound control flow node id = _0x541aa6 #fn = 0 #lit = 0\nFound control flow node id = _0x40b9fd #fn = 0 #lit = 0\nFound control flow node id = _0x49d0c5 #fn = 0 #lit = 0\nFound control flow node id = _0x11c814 #fn = 0 #lit = 0\nFound control flow node id = _0x250010 #fn = 0 #lit = 0\nFound control flow node id = _0x28eb1c #fn = 0 #lit = 0\nFound control flow node id = _0x25cc5a #fn = 0 #lit = 0\nRunning Desequence transformer\nRunning MemberExpressionCleaner transformer\nRunning Simplify transformer\nRunning DeadCode transformer\nRunning Simplify transformer\nRunning DeadCode transformer",
+      "stderr": "ssion (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:376:5)\nCaught an error while attempting to run AST visitor!\n\nnode = Node {\n  type: 'ExpressionStatement',\n  start: 13,\n  end: 1476,\n  range: [ 13, 1476 ],\n  expression: Node {\n    type: 'CallExpression',\n    start: 14,\n    end: 1474,\n    range: [ 14, 1474 ],\n    callee: Node {\n      type: 'FunctionExpression',\n      start: 14,\n      end: 1438,\n      range: [Array],\n      id: null,\n      expression: false,\n      generator: false,\n      async: false,\n      params: [Array],\n      body: [Node]\n    },\n    arguments: [ [Node], [Node] ],\n    optional: false\n  }\n} \nerr = Error: Push/shift calculation failed (iter=21209>maxLoops=21208)\n    at calcShift (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:15832)\n    at r (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23518)\n    at ExpressionStatement (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23851)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:147)\n    at Object.skipThrough (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:186:39)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at base.Program.base.BlockStatement.base.StaticBlock (/work/benchmark/baselines/static_tools/node_modules/acorn-walk/dist/walk.js:198:7)\n    at o (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:25:133)\n    at m (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:22)\n    at ye.shiftFinder (/work/benchmark/baselines/static_tools/node_modules/deobfuscator/dist/index.js:28:23610)",
+      "emitted_file": "subject.cleaned.cjs",
+      "source_type": "script"
+    }
+  }
+}
