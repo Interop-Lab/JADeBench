@@ -81,4 +81,44 @@ Full execution scoring requires the project-specific oracle environments; see [r
 - `baselines`, `sandbox`, `corpus`, `obfuscators`: adapters and construction/evaluation tooling.
 - `samples/diverse6`: a six-subject integration fixture, not a performance result.
 
+## Benchmark projects
+
+The 93 `realworld93` modules (`adb-001` through `adb-093`) are drawn from 33 open-source GitHub repositories. Module-level paths, full 40-character commit hashes, and copied license texts are in [`benchmark/realworld93/attributions.jsonl`](benchmark/realworld93/attributions.jsonl) and [`benchmark/realworld93/THIRD_PARTY_NOTICES.md`](benchmark/realworld93/THIRD_PARTY_NOTICES.md).
+
+| # | Project | GitHub | Modules | Sample IDs | Commit | License |
+|---:|---|---|---:|---|---|---|
+| 1 | `0xranx/OpenContext` | https://github.com/0xranx/OpenContext | 3 | `adb-001`–`adb-003` | `0649e7134346` | MIT |
+| 2 | `CrazyTim/spin-wheel` | https://github.com/CrazyTim/spin-wheel | 3 | `adb-004`–`adb-006` | `819c1c10826c` | MIT |
+| 3 | `LesterLyu/fast-formula-parser` | https://github.com/LesterLyu/fast-formula-parser | 2 | `adb-007`–`adb-008` | `ed38a50f759c` | MIT |
+| 4 | `Midtrans/midtrans-nodejs-client` | https://github.com/Midtrans/midtrans-nodejs-client | 2 | `adb-009`–`adb-010` | `dc13b08d48fc` | MIT |
+| 5 | `agent-sh/agentsys` | https://github.com/agent-sh/agentsys | 8 | `adb-011`–`adb-018` | `ea77fa141037` | MIT |
+| 6 | `cli-table/cli-table3` | https://github.com/cli-table/cli-table3 | 3 | `adb-019`–`adb-021` | `80353512a331` | MIT |
+| 7 | `confuser/graphql-constraint-directive` | https://github.com/confuser/graphql-constraint-directive | 1 | `adb-022` | `9e2c82164d36` | ISC |
+| 8 | `depjs/dep` | https://github.com/depjs/dep | 5 | `adb-023`–`adb-027` | `0c9300864e8d` | MIT |
+| 9 | `dropbox/dropbox-sdk-js` | https://github.com/dropbox/dropbox-sdk-js | 2 | `adb-028`–`adb-029` | `5597be0cf8fb` | MIT |
+| 10 | `errsole/errsole.js` | https://github.com/errsole/errsole.js | 1 | `adb-030` | `f62cac167d07` | MIT |
+| 11 | `eslint/markdown` | https://github.com/eslint/markdown | 2 | `adb-031`–`adb-032` | `dd42f9e90058` | MIT |
+| 12 | `ferrislucas/promptr` | https://github.com/ferrislucas/promptr | 1 | `adb-033` | `1459f515ff27` | MIT |
+| 13 | `gulpjs/liftoff` | https://github.com/gulpjs/liftoff | 1 | `adb-034` | `15da3b376355` | MIT |
+| 14 | `iuccio/csvToJson` | https://github.com/iuccio/csvToJson | 3 | `adb-035`–`adb-037` | `7b7ae366aa48` | MIT |
+| 15 | `jatinkrmalik/LLMFeeder` | https://github.com/jatinkrmalik/LLMFeeder | 1 | `adb-038` | `1993c4066e65` | MIT |
+| 16 | `jonschlinkert/gray-matter` | https://github.com/jonschlinkert/gray-matter | 1 | `adb-039` | `310f93493817` | MIT |
+| 17 | `klis87/redux-requests` | https://github.com/klis87/redux-requests | 1 | `adb-040` | `36eff89a778f` | MIT |
+| 18 | `mapbox/pbf` | https://github.com/mapbox/pbf | 1 | `adb-041` | `4424eec59eff` | BSD-3-Clause |
+| 19 | `marp-team/marpit` | https://github.com/marp-team/marpit | 8 | `adb-042`–`adb-049` | `2a51860799c1` | MIT |
+| 20 | `metalsmith/metalsmith` | https://github.com/metalsmith/metalsmith | 1 | `adb-050` | `9190ff2b66f4` | MIT |
+| 21 | `mtth/avsc` | https://github.com/mtth/avsc | 2 | `adb-051`–`adb-052` | `91d653f72906` | MIT |
+| 22 | `octokatherine/readme.so` | https://github.com/octokatherine/readme.so | 7 | `adb-053`–`adb-059` | `90420ff0f33d` | MIT |
+| 23 | `pchuri/confluence-cli` | https://github.com/pchuri/confluence-cli | 1 | `adb-060` | `5536e239aeb5` | MIT |
+| 24 | `pompelmi/pompelmi` | https://github.com/pompelmi/pompelmi | 3 | `adb-061`–`adb-063` | `849ce1461157` | ISC |
+| 25 | `posthtml/posthtml` | https://github.com/posthtml/posthtml | 1 | `adb-064` | `4e160d3c7a5a` | MIT |
+| 26 | `protectwise/troika` | https://github.com/protectwise/troika | 3 | `adb-065`–`adb-067` | `a24a35964de2` | MIT |
+| 27 | `repplus/rep-chrome` | https://github.com/repplus/rep-chrome | 4 | `adb-068`–`adb-071` | `fc0cea7e51f9` | MIT |
+| 28 | `ryanlelek/Raneto` | https://github.com/ryanlelek/Raneto | 6 | `adb-072`–`adb-077` | `a42f280b7e49` | MIT |
+| 29 | `seppevs/migrate-mongo` | https://github.com/seppevs/migrate-mongo | 3 | `adb-078`–`adb-080` | `1f5e5f953491` | MIT |
+| 30 | `sockjs/sockjs-client` | https://github.com/sockjs/sockjs-client | 3 | `adb-081`–`adb-083` | `94b913d6b9ea` | MIT |
+| 31 | `sonnyp/aria2.js` | https://github.com/sonnyp/aria2.js | 2 | `adb-084`–`adb-085` | `99fc140e4290` | ISC |
+| 32 | `spite/ccapture.js` | https://github.com/spite/ccapture.js | 1 | `adb-086` | `f4e25a7fca62` | MIT |
+| 33 | `websockets/ws` | https://github.com/websockets/ws | 7 | `adb-087`–`adb-093` | `787ebf22ce3d` | MIT |
+
 The MIT license covers repository-authored code and documentation. Upstream programs and derivatives retain their own licenses; see [third-party notices](benchmark/realworld93/THIRD_PARTY_NOTICES.md). The [run logs](results/README.md#run-logs) include prompts and partial tool output. Read them as untrusted text. Citation metadata is in [CITATION.cff](CITATION.cff).
