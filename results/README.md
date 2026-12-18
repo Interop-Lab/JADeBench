@@ -16,7 +16,7 @@ Each released run has a `logs/` directory beside `outputs/`, `predictions.jsonl`
 
 | Runs | Sample logs | Batch logs |
 | --- | ---: | ---: |
-| 22 JADeBench paper runs and two historical Synchrony runs | 2,232 | 100 |
+| 22 JADeBench paper runs and two historical Synchrony runs | 2,232 | 99 |
 | 13 CodeNet100 runs, including reruns | 1,269 | 32 |
 
 The 2,232 sample logs cover the 2,046 paper candidates and 186 Synchrony outputs. CodeNet100 includes a larger set of historical runs than the RQ1 comparison. Batch files retain progress, retries and scoring messages. Some batches include additional subjects. Use the sample entries for denominators.

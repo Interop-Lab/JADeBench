@@ -118,7 +118,7 @@ def main():
     results = ROOT / "results"
     with ZipFile(args.archive) if args.archive else nullcontext() as archive:
         for tree, expected in (
-            (results, dict(agent=930, static_model=744, static_tool=558, batch=100,
+            (results, dict(agent=930, static_model=744, static_tool=558, batch=99,
                            identical=715, matching_head_tail=9, different=20, truncated=929)),
             (results / "codenet100", dict(agent=500, static_model=769, batch=32,
                                           identical=769, truncated=500)),
@@ -136,7 +136,7 @@ def main():
                 totals.update(verify_run(folder, run, inputs, archive))
             check(totals == Counter(expected), (tree, totals))
             print(tree.relative_to(ROOT), dict(totals))
-    print("Verified 3,501 sample logs and 132 batch logs across 37 runs.")
+    print("Verified 3,501 sample logs and 131 batch logs across 37 runs.")
 
 
 if __name__ == "__main__":
