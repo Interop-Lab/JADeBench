@@ -31,11 +31,13 @@ TEXT_SUFFIXES = {
     ".cff",
     ".cjs",
     ".css",
+    ".csv",
     ".html",
     ".js",
     ".json",
     ".jsonl",
     ".lock",
+    ".log",
     ".md",
     ".mjs",
     ".py",
@@ -55,10 +57,20 @@ SECRET_PATTERNS = (
     re.compile(r"xox[baprs]-[A-Za-z0-9-]{16,}"),
     re.compile(r"AIza[A-Za-z0-9_-]{30,}"),
     re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
+    re.compile(r"\bsk" + r"-[A-Za-z0-9_-]{24,}\b"),
+    re.compile(r"(?i)\bBearer[ \t]+[A-Za-z0-9._~+/-]{28,}={0,2}"),
+    re.compile(r"""(?i)\b(?:api[_-]?key|access[_-]?token|github[_-]?token|client_secret)"""
+               r"""["']?\s*[:=]\s*["'][A-Za-z0-9._~+/-]{20,}={0,2}["']"""),
 )
+# Include JSON-escaped Windows paths. Do not embed any particular username.
 MACHINE_PATHS = (
-    "/" + "home" + "/" + "deepsearch" + "/",
-    "/" + "Users" + "/" + "chenyiwang" + "/",
+    re.compile(r"/(?:home|Users)/[\w.-]+/"),
+    re.compile(r"(?i)[a-z]:[\\/]+Users[\\/]+[\w.-]+[\\/]+"),
+)
+MACHINE_IDENTIFIERS = (
+    re.compile(r"(?i)\b(?:desktop|laptop|win)-[a-z0-9]{6,15}\b"),
+    re.compile(r"(?m)^[ \t]*(?:HOSTNAME|COMPUTERNAME|LOGNAME|USERNAME)=[\w.-]+\s*$"),
+    re.compile(r"(?i)\b[\w.-]{1,64}@[\w.-]{1,128}:[~/]"),
 )
 
 
@@ -157,10 +169,11 @@ def main() -> int:
             if pattern.search(text):
                 errors.append("possible credential in %s" % relative)
                 break
-        for prefix in MACHINE_PATHS:
-            if prefix in text:
-                errors.append("machine-specific absolute path in %s" % relative)
-                break
+        if any(pattern.search(text) for pattern in MACHINE_PATHS):
+            errors.append("machine-specific absolute path in %s" % relative)
+        if path.suffix.lower() in {".csv", ".log", ".json", ".jsonl", ".txt"} or "logs" in parts:
+            if any(pattern.search(text) for pattern in MACHINE_IDENTIFIERS):
+                errors.append("machine identifier in %s" % relative)
 
     for error in sorted(set(errors)):
         print("ERROR: %s" % error, file=sys.stderr)

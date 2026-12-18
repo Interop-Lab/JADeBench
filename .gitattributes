@@ -5,6 +5,7 @@
 *.cjs text eol=lf
 *.mjs text eol=lf
 *.py text eol=lf
+evaluators/readability/config/llm_judge_v2_prompt.txt text eol=lf
 *.sh text eol=lf
 *.lock text eol=lf
 results/**/logs/*.log text eol=lf

@@ -10,6 +10,8 @@ The public leaderboard follows the final manuscript table, and the per-output sc
 
 ## Run logs
 
+The analysis archive described in §3.4 of the paper lacked the referenced agent transcripts. The redacted logs now included here were recovered from a separate run backup. They preserve excerpts. Even when an excerpt shows a shell call, the rest of that run's command history may be unavailable.
+
 Each released run has a `logs/` directory beside `outputs/`, `predictions.jsonl` and `scores.jsonl`. Start with the [Codex JSO/full index](runs/codex/jsob-full/logs/index.jsonl). Match a `prediction_id` to its JSON file or replace `outputs/<stem>.js` (also `.mjs` or `.cjs`) with `logs/<stem>.json`. Each index records the original archive member, its SHA-256 and the SHA-256 of the released log. Sample entries also identify the candidate by SHA-256.
 
 | Runs | Sample logs | Batch logs |

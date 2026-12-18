@@ -30,8 +30,13 @@ jobs:
       - run: npm ci --prefix corpus/tools
       - run: python3 scripts/check_repository.py
       - run: python3 scripts/check_release_safety.py
+      - run: python3 -B scripts/test_release_safety.py
       - run: python3 scripts/reproduce_results.py --check
       - run: python3 scripts/check_run_logs.py
+      - run: python3 -B evaluators/readability/check_prompt.py
+      - run: python3 scripts/audit_paper_evidence.py
+      - run: python3 scripts/check_codebleu_comparison.py
+      - run: python3 scripts/audit_rq4_cost.py
       - run: python3 scripts/reproduce_codenet_results.py --check
       - run: python3 -m compileall -q baselines corpus evaluators obfuscators sandbox scripts
       - run: python3 evaluators/tests/test_metrics.py

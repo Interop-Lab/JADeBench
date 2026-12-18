@@ -22,6 +22,25 @@ RQ4's manuscript resource summaries for the nine model-based systems are in [res
 
 **Syntax reproduction.** After installing the evaluator dependencies, run `python3 scripts/reproduce_syntax.py` to check all 2,046 Table 2 candidates and 651 RQ1 candidates. The [reconstruction](docs/REPRODUCING.md#syntax-and-export-checks) uses mixed rules, including an inferred v7 export check for all JSimplifier outputs. The original processing of 19 JSimplifier labels remains unverified. For new evaluations, the uniform v4 default matches 1,987 of 2,046 Table 2 verdicts.
 
+## Check the evidence
+
+| Topic | Where to look |
+|---|---|
+| Subject selection | [33 projects](#benchmark-projects) · [93 modules and commits](benchmark/realworld93/manifest.jsonl) · [Search queries](corpus/config/domains.json) · [Discovery script](corpus/scripts/01_discover.py) · [Filter thresholds](corpus/config/thresholds.json) |
+| Readability | [Exact system prompt](evaluators/readability/config/llm_judge_v2_prompt.txt) · [Original judge and request format](evaluators/readability/llm_judge_v2.py#L389-L399) · [Offline example and rating protocol](evaluators/readability/README.md) |
+| Agent model identifiers and test counts | [Per-run files](results/runs/) · [Archived verdicts](results/paper/ja93.jsonl) · [Counting rules and results](docs/EVIDENCE.md#model-identifiers) |
+| Runtime logs | [Coverage and truncation](results/README.md#run-logs) · [Sample index](results/runs/openhands/jsob-full/logs/index.jsonl) · [Log verifier](scripts/check_run_logs.py) |
+| CodeBLEU-R | [Stored comparison](results/audits/codebleu-comparison.csv) · [Rounding and denominators](docs/EVIDENCE.md#codebleu-r) · [Direct scoring](#verify) |
+
+The following checks run offline from the repository root with Python 3.10 or later. The [evidence guide](docs/EVIDENCE.md) explains how to inspect individual rows.
+
+```bash
+python3 -B evaluators/readability/check_prompt.py
+python3 scripts/audit_paper_evidence.py
+python3 scripts/check_run_logs.py
+python3 scripts/check_codebleu_comparison.py
+```
+
 ## Verify
 
 Python 3.9+ validates the committed records and candidate hashes. These checks use the stored scores.
@@ -77,7 +96,7 @@ Full execution scoring requires the project-specific oracle environments; see [r
 - `benchmark/realworld93`: the 93 originals, 93 JSO/full builds, 93 VM builds, manifests, and licenses.
 - `results/paper`: final-paper per-output metrics and the separate RQ1 cohort.
 - `results/runs`: submitted candidates, historical diagnostics and [redacted run logs](results/README.md#run-logs).
-- `evaluators`: full-workload execution, syntax, CodeBLEU-R, ROUGE-L, and judge protocols.
+- `evaluators` contains the scorer and the [readability judge](evaluators/readability/README.md).
 - `baselines`, `sandbox`, `corpus`, `obfuscators`: adapters and construction/evaluation tooling.
 - `samples/diverse6`: a six-subject integration fixture, not a performance result.
 
