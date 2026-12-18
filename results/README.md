@@ -12,6 +12,8 @@ The public leaderboard follows the final manuscript table, and the per-output sc
 
 The analysis archive described in §3.4 of the paper lacked the referenced agent transcripts. The redacted logs now included here were recovered from a separate run backup. They preserve excerpts. Even when an excerpt shows a shell call, the rest of that run's command history may be unavailable.
 
+The [source retrieval audit](audits/retrieval/README.md) covers the five JADeBench agents. It links the 294 matching lines to their logs and explains the three unresolved `npx` previews. Run `python3 scripts/audit_retrieval.py` from the repository root to reproduce the search offline.
+
 Each released run has a `logs/` directory beside `outputs/`, `predictions.jsonl` and `scores.jsonl`. Start with the [Codex JSO/full index](runs/codex/jsob-full/logs/index.jsonl). Match a `prediction_id` to its JSON file or replace `outputs/<stem>.js` (also `.mjs` or `.cjs`) with `logs/<stem>.json`. Each index records the original archive member, its SHA-256 and the SHA-256 of the released log. Sample entries also identify the candidate by SHA-256.
 
 | Runs | Sample logs | Batch logs |
@@ -21,7 +23,7 @@ Each released run has a `logs/` directory beside `outputs/`, `predictions.jsonl`
 
 The 2,232 sample logs cover the 2,046 paper candidates and 186 Synchrony outputs. CodeNet100 includes a larger set of historical runs than the RQ1 comparison. Batch files retain progress, retries and scoring messages. Some batches include additional subjects. Use the sample entries for denominators.
 
-- Agent logs include the prompt, exit status, available token counts and retained stdout/stderr tails, including command fragments where available. Of the 930 JADeBench agent runs, 929 retained only a suffix of at least one stream. All 500 CodeNet100 agent runs have at least one truncated stream. The `metadata` lengths and truncation flags refer to the capture before redaction. These logs cannot establish complete tool use or network activity.
+- Agent logs include the prompt, exit status, available token counts and retained stdout/stderr tails, including command fragments where available. Of the 930 JADeBench agent runs, 929 retained only part of at least one stream. All 500 CodeNet100 agent runs have at least one truncated stream. The `metadata` lengths and truncation flags refer to the capture before redaction. These logs cannot establish complete tool use or network activity.
 - Static-model logs include the recorded messages, response text, timing, token counts when available and a comparison with the published input. For JADeBench, 715 inputs match in full and nine match the recorded head and tail after driver truncation. **20 JSO/full messages across ten subjects contain different input code** from the corresponding published builds. Search for `"comparison": "different"` in the JSON logs. The captured messages are preserved. Their recorded output programs match the released candidates. All 769 CodeNet100 inputs match.
 - Static-tool logs contain the tool status, timing and recorded diagnostics.
 

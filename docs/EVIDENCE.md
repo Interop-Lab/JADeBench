@@ -4,6 +4,10 @@
 
 The original [GitHub discovery step](../corpus/scripts/01_discover.py) searched [four application domains](../corpus/config/domains.json) and deduplicated repositories by full name. Among 1,126 distinct repositories, 549 were excluded and 577 advanced. These are historical counts. The search index changes over time. The [thresholds](../corpus/config/thresholds.json) and [final module manifest](../benchmark/realworld93/manifest.jsonl) document the selection rules and the 93 retained modules from [33 projects](../README.md#benchmark-projects).
 
+## Source retrieval
+
+Run `python3 scripts/audit_retrieval.py` to check the [npm and GitHub search](../results/audits/retrieval/README.md). The script displays the three incomplete `npx` previews and the failed OpenHands fetch. To inspect any other [matched line](../results/audits/retrieval/reviewed-hits.csv), append `--show` and its CSV row number, counting the header as row 1.
+
 ## Model identifiers
 
 Run [the audit](../scripts/audit_paper_evidence.py) from the repository root. To save the source line, sample ID and outcome for each observation, choose a new directory.

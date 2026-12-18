@@ -33,6 +33,7 @@ jobs:
       - run: python3 -B scripts/test_release_safety.py
       - run: python3 scripts/reproduce_results.py --check
       - run: python3 scripts/check_run_logs.py
+      - run: python3 scripts/audit_retrieval.py
       - run: python3 -B evaluators/readability/check_prompt.py
       - run: python3 scripts/audit_paper_evidence.py
       - run: python3 scripts/check_codebleu_comparison.py

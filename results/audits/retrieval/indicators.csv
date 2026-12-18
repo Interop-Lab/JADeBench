@@ -1,0 +1,15 @@
+rule,sample,run,aux
+curl,0,0,0
+wget,0,0,0
+git_clone,0,0,0
+git_other,1,0,0
+npm_view,0,0,0
+npm_pack,0,2,0
+npm_install,2,4,0
+npm_other,0,11,0
+npx,0,69,0
+other_pkg,0,0,0
+github,189,9,0
+registry_cdn,0,2,0
+client_api,6,13,0
+owner_repo,2,4,0

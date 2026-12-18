@@ -30,6 +30,7 @@ RQ4's manuscript resource summaries for the nine model-based systems are in [res
 | Readability | [Exact system prompt](evaluators/readability/config/llm_judge_v2_prompt.txt) · [Original judge and request format](evaluators/readability/llm_judge_v2.py#L389-L399) · [Offline example and rating protocol](evaluators/readability/README.md) |
 | Agent model identifiers and test counts | [Per-run files](results/runs/) · [Archived verdicts](results/paper/ja93.jsonl) · [Counting rules and results](docs/EVIDENCE.md#model-identifiers) |
 | Runtime logs | [Coverage and truncation](results/README.md#run-logs) · [Sample index](results/runs/openhands/jsob-full/logs/index.jsonl) · [Log verifier](scripts/check_run_logs.py) |
+| Did agents retrieve benchmark source from npm or GitHub? | [Findings and limits](results/audits/retrieval/README.md) · [All 294 matches](results/audits/retrieval/reviewed-hits.csv) · [Offline check](scripts/audit_retrieval.py) |
 | CodeBLEU-R | [Stored comparison](results/audits/codebleu-comparison.csv) · [Rounding and denominators](docs/EVIDENCE.md#codebleu-r) · [Direct scoring](#verify) |
 
 The following checks run offline from the repository root with Python 3.10 or later. The [evidence guide](docs/EVIDENCE.md) explains how to inspect individual rows.
@@ -38,6 +39,7 @@ The following checks run offline from the repository root with Python 3.10 or la
 python3 -B evaluators/readability/check_prompt.py
 python3 scripts/audit_paper_evidence.py
 python3 scripts/check_run_logs.py
+python3 scripts/audit_retrieval.py
 python3 scripts/check_codebleu_comparison.py
 ```
 
