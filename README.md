@@ -28,7 +28,8 @@ RQ4's manuscript resource summaries for the nine model-based systems are in [res
 |---|---|
 | Subject selection | [33 projects](#benchmark-projects) · [93 modules and commits](benchmark/realworld93/manifest.jsonl) · [Search queries](corpus/config/domains.json) · [Discovery script](corpus/scripts/01_discover.py) · [Filter thresholds](corpus/config/thresholds.json) |
 | Readability | [Exact system prompt](evaluators/readability/config/llm_judge_v2_prompt.txt) · [Original judge and request format](evaluators/readability/llm_judge_v2.py#L389-L399) · [Offline example and rating protocol](evaluators/readability/README.md) |
-| Agent model identifiers and test counts | [Per-run files](results/runs/) · [Archived verdicts](results/paper/ja93.jsonl) · [Counting rules and results](docs/EVIDENCE.md#model-identifiers) |
+| Which model identifier did each agent record? | [Browse 930 runs and open their logs](results/audits/model-identifiers.md) · [Filterable CSV](results/audits/model-identifiers.csv) · [How the 154 aliases were counted](docs/EVIDENCE.md#model-identifiers) |
+| Test counts | [Per-run files](results/runs/) · [Archived verdicts](results/paper/ja93.jsonl) · [Counting rules and results](docs/EVIDENCE.md#test-counts) |
 | Runtime logs | [Coverage and truncation](results/README.md#run-logs) · [Sample index](results/runs/openhands/jsob-full/logs/index.jsonl) · [Log verifier](scripts/check_run_logs.py) |
 | Did agents retrieve benchmark source from npm or GitHub? | [Findings and limits](results/audits/retrieval/README.md) · [All 294 matches](results/audits/retrieval/reviewed-hits.csv) · [Offline check](scripts/audit_retrieval.py) |
 | CodeBLEU-R | [Stored comparison](results/audits/codebleu-comparison.csv) · [Rounding and denominators](docs/EVIDENCE.md#codebleu-r) · [Direct scoring](#verify) |

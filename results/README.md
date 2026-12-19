@@ -12,6 +12,8 @@ The public leaderboard follows the final manuscript table, and the per-output sc
 
 The analysis archive described in §3.4 of the paper lacked the referenced agent transcripts. The redacted logs now included here were recovered from a separate run backup. They preserve excerpts. Even when an excerpt shows a shell call, the rest of that run's command history may be unavailable.
 
+Use the [model lookup table](audits/model-identifiers.md) to open any of the 930 JADeBench agent logs by sample, protection and agent. The [per-run CSV](audits/model-identifiers.csv) includes the recorded `system` route and client-side `model` field.
+
 The [source retrieval audit](audits/retrieval/README.md) covers the five JADeBench agents. It links the 294 matching lines to their logs and explains the three unresolved `npx` previews. Run `python3 scripts/audit_retrieval.py` from the repository root to reproduce the search offline.
 
 Each released run has a `logs/` directory beside `outputs/`, `predictions.jsonl` and `scores.jsonl`. Start with the [Codex JSO/full index](runs/codex/jsob-full/logs/index.jsonl). Match a `prediction_id` to its JSON file or replace `outputs/<stem>.js` (also `.mjs` or `.cjs`) with `logs/<stem>.json`. Each index records the original archive member, its SHA-256 and the SHA-256 of the released log. Sample entries also identify the candidate by SHA-256.

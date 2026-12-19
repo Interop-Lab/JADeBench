@@ -10,14 +10,26 @@ Run `python3 scripts/audit_retrieval.py` to check the [npm and GitHub search](..
 
 ## Model identifiers
 
-Run [the audit](../scripts/audit_paper_evidence.py) from the repository root. To save the source line, sample ID and outcome for each observation, choose a new directory.
+[Browse the 930 runs](../results/audits/model-identifiers.md) by module and protection. Select a cell to open the original `system` and `model` fields in that sample's released log. For example, in JSO/full, `adb-001` records [`gpt-5.6-sol` for OpenHands](../results/runs/openhands/jsob-full/logs/0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2.json#L8-L10) and [`gpt-sol-latest` for Claude Code](../results/runs/claude-code/jsob-full/logs/0xranx__OpenContext_src_core_config.js__javascript__full__377df28cf2.json#L8-L10).
+
+The [CSV](../results/audits/model-identifiers.csv) has one row per `sample_id`, `protection` and `agent`. Filter `is_latest = 1` for all 154 alias records. The `identifier` column is derived from the part of `system` before `@`, removing the provider prefix and any leading `~`. The raw `system` value and the client-side `model` value (shown as `client_model`) are preserved separately. For instance, Claude Code records `opus[1m]` in the client field for both routes.
+
+| Recorded prefix before `@` | CSV identifier | Runs |
+|---|---|---:|
+| `openai/gpt-5.6-sol` | `gpt-5.6-sol` | 589 |
+| `gpt-5.6-sol` | `gpt-5.6-sol` | 175 |
+| `openai-responses/gpt-5.6-sol` | `gpt-5.6-sol` | 12 |
+| `~openai/gpt-sol-latest` | `gpt-sol-latest` | 125 |
+| `gpt-sol-latest` | `gpt-sol-latest` | 29 |
+
+The [audit](../scripts/audit_paper_evidence.py) checks the raw fields across scores, predictions and sample logs by `prediction_id`. Under `results/runs/<agent>/<protection>/`, `source_line` is the one-based row of `scores.jsonl` and `prediction_line` is the one-based row of `predictions.jsonl`. The `log_file` path starts at the repository root and `log_lines` locates the two model fields in that file. The `execution` column uses the [final paper verdict](../results/paper/ja93.jsonl).
+
+Run `python3 scripts/audit_paper_evidence.py` from the repository root to verify both tables offline. To regenerate them and the diagnostic CSVs from the source records alone, use a new directory.
 
 ```bash
 audit_dir=$(mktemp -d) &&
 python3 scripts/audit_paper_evidence.py --out "$audit_dir"
 ```
-
-Use `model-identifiers.csv` to find the row in `results/runs/<agent>/<protection>/scores.jsonl`. The script joins the prediction ID to `predictions.jsonl` and takes the model route before `@` in the recorded `system` field, stripping the provider prefix and any leading `~`. The client-side `model` field can contain a different alias. The script uses [final Execution verdicts](../results/paper/ja93.jsonl) for comparisons.
 
 | Agent | JSO/full latest | VM latest | Total latest / runs |
 |---|---:|---:|---:|
